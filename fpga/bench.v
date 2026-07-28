@@ -11,7 +11,9 @@ assign rst = 0;
 always clock = #5 !clock;
 
 reg reset = 0;
-always reset = #400000 !reset;
+
+initial reset = #100 1;
+initial reset = #200 0;
 
 initial
 begin
@@ -25,6 +27,9 @@ end
 assign clk = clock;
 
 led_counter sim(clock, tx);
+
+//uart_test good(clock, reset, rx_good, tx_good);
+
 
 initial $monitor("clock is now %d \ntx is now %d", clock, tx);
 

@@ -18400,7 +18400,7 @@
       "attributes": {
         "hdlname": "led_counter",
         "top": "00000000000000000000000000000001",
-        "src": "_build_fpga/led_test.v:1.1-111.10"
+        "src": "_build_fpga/led_test.v:1.1-136.10"
       },
       "ports": {
         "clock": {
@@ -18437,7 +18437,7 @@
           },
           "attributes": {
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "_build_fpga/led_test.v:77.5-82.8|/usr/bin/../share/yosys/gowin/cells_map.v:31.7-31.59"
+            "src": "_build_fpga/led_test.v:102.5-107.8|/usr/bin/../share/yosys/gowin/cells_map.v:31.7-31.59"
           },
           "port_directions": {
             "CLK": "input",
@@ -18459,7 +18459,7 @@
           },
           "attributes": {
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "_build_fpga/led_test.v:77.5-82.8|/usr/bin/../share/yosys/gowin/cells_map.v:31.7-31.59"
+            "src": "_build_fpga/led_test.v:102.5-107.8|/usr/bin/../share/yosys/gowin/cells_map.v:31.7-31.59"
           },
           "port_directions": {
             "CLK": "input",
@@ -19352,7 +19352,7 @@
           },
           "attributes": {
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "_build_fpga/led_test.v:77.5-82.8|/usr/bin/../share/yosys/gowin/cells_map.v:31.7-31.59"
+            "src": "_build_fpga/led_test.v:102.5-107.8|/usr/bin/../share/yosys/gowin/cells_map.v:31.7-31.59"
           },
           "port_directions": {
             "CLK": "input",
@@ -19440,7 +19440,7 @@
           },
           "attributes": {
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "_build_fpga/led_test.v:77.5-82.8|/usr/bin/../share/yosys/gowin/cells_map.v:31.7-31.59"
+            "src": "_build_fpga/led_test.v:102.5-107.8|/usr/bin/../share/yosys/gowin/cells_map.v:31.7-31.59"
           },
           "port_directions": {
             "CLK": "input",
@@ -19512,7 +19512,7 @@
           },
           "attributes": {
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "_build_fpga/led_test.v:77.5-82.8|/usr/bin/../share/yosys/gowin/cells_map.v:31.7-31.59"
+            "src": "_build_fpga/led_test.v:102.5-107.8|/usr/bin/../share/yosys/gowin/cells_map.v:31.7-31.59"
           },
           "port_directions": {
             "CLK": "input",
@@ -19557,7 +19557,7 @@
           },
           "attributes": {
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "_build_fpga/led_test.v:77.5-82.8|/usr/bin/../share/yosys/gowin/cells_map.v:31.7-31.59"
+            "src": "_build_fpga/led_test.v:102.5-107.8|/usr/bin/../share/yosys/gowin/cells_map.v:31.7-31.59"
           },
           "port_directions": {
             "CLK": "input",
@@ -19600,7 +19600,7 @@
           },
           "attributes": {
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "_build_fpga/led_test.v:77.5-82.8|/usr/bin/../share/yosys/gowin/cells_map.v:31.7-31.59"
+            "src": "_build_fpga/led_test.v:102.5-107.8|/usr/bin/../share/yosys/gowin/cells_map.v:31.7-31.59"
           },
           "port_directions": {
             "CLK": "input",
@@ -19647,7 +19647,7 @@
           },
           "attributes": {
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "_build_fpga/led_test.v:77.5-82.8|/usr/bin/../share/yosys/gowin/cells_map.v:31.7-31.59"
+            "src": "_build_fpga/led_test.v:102.5-107.8|/usr/bin/../share/yosys/gowin/cells_map.v:31.7-31.59"
           },
           "port_directions": {
             "CLK": "input",
@@ -19692,7 +19692,7 @@
           },
           "attributes": {
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "_build_fpga/led_test.v:77.5-82.8|/usr/bin/../share/yosys/gowin/cells_map.v:31.7-31.59"
+            "src": "_build_fpga/led_test.v:102.5-107.8|/usr/bin/../share/yosys/gowin/cells_map.v:31.7-31.59"
           },
           "port_directions": {
             "CLK": "input",
@@ -19735,7 +19735,7 @@
           },
           "attributes": {
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "_build_fpga/led_test.v:77.5-82.8|/usr/bin/../share/yosys/gowin/cells_map.v:31.7-31.59"
+            "src": "_build_fpga/led_test.v:102.5-107.8|/usr/bin/../share/yosys/gowin/cells_map.v:31.7-31.59"
           },
           "port_directions": {
             "CLK": "input",
@@ -19908,7 +19908,7 @@
           },
           "attributes": {
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "_build_fpga/led_test.v:91.5-97.8|/usr/bin/../share/yosys/gowin/cells_map.v:43.8-43.68"
+            "src": "_build_fpga/led_test.v:116.5-122.8|/usr/bin/../share/yosys/gowin/cells_map.v:43.8-43.68"
           },
           "port_directions": {
             "CE": "input",
@@ -19932,7 +19932,7 @@
           },
           "attributes": {
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "_build_fpga/led_test.v:91.5-97.8|/usr/bin/../share/yosys/gowin/cells_map.v:43.8-43.68"
+            "src": "_build_fpga/led_test.v:116.5-122.8|/usr/bin/../share/yosys/gowin/cells_map.v:43.8-43.68"
           },
           "port_directions": {
             "CE": "input",
@@ -19956,7 +19956,7 @@
           },
           "attributes": {
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "_build_fpga/led_test.v:91.5-97.8|/usr/bin/../share/yosys/gowin/cells_map.v:43.8-43.68"
+            "src": "_build_fpga/led_test.v:116.5-122.8|/usr/bin/../share/yosys/gowin/cells_map.v:43.8-43.68"
           },
           "port_directions": {
             "CE": "input",
@@ -20311,7 +20311,7 @@
           },
           "attributes": {
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "_build_fpga/led_test.v:91.5-97.8|/usr/bin/../share/yosys/gowin/cells_map.v:43.8-43.68"
+            "src": "_build_fpga/led_test.v:116.5-122.8|/usr/bin/../share/yosys/gowin/cells_map.v:43.8-43.68"
           },
           "port_directions": {
             "CE": "input",
@@ -20483,7 +20483,7 @@
           },
           "attributes": {
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "_build_fpga/led_test.v:91.5-97.8|/usr/bin/../share/yosys/gowin/cells_map.v:43.8-43.68"
+            "src": "_build_fpga/led_test.v:116.5-122.8|/usr/bin/../share/yosys/gowin/cells_map.v:43.8-43.68"
           },
           "port_directions": {
             "CE": "input",
@@ -20573,7 +20573,7 @@
           },
           "attributes": {
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "_build_fpga/led_test.v:91.5-97.8|/usr/bin/../share/yosys/gowin/cells_map.v:43.8-43.68"
+            "src": "_build_fpga/led_test.v:116.5-122.8|/usr/bin/../share/yosys/gowin/cells_map.v:43.8-43.68"
           },
           "port_directions": {
             "CE": "input",
@@ -20647,7 +20647,7 @@
           },
           "attributes": {
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "_build_fpga/led_test.v:91.5-97.8|/usr/bin/../share/yosys/gowin/cells_map.v:43.8-43.68"
+            "src": "_build_fpga/led_test.v:116.5-122.8|/usr/bin/../share/yosys/gowin/cells_map.v:43.8-43.68"
           },
           "port_directions": {
             "CE": "input",
@@ -20694,7 +20694,7 @@
           },
           "attributes": {
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "_build_fpga/led_test.v:91.5-97.8|/usr/bin/../share/yosys/gowin/cells_map.v:43.8-43.68"
+            "src": "_build_fpga/led_test.v:116.5-122.8|/usr/bin/../share/yosys/gowin/cells_map.v:43.8-43.68"
           },
           "port_directions": {
             "CE": "input",
@@ -20739,7 +20739,7 @@
           },
           "attributes": {
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "_build_fpga/led_test.v:91.5-97.8|/usr/bin/../share/yosys/gowin/cells_map.v:43.8-43.68"
+            "src": "_build_fpga/led_test.v:116.5-122.8|/usr/bin/../share/yosys/gowin/cells_map.v:43.8-43.68"
           },
           "port_directions": {
             "CE": "input",
@@ -20788,7 +20788,7 @@
           },
           "attributes": {
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "_build_fpga/led_test.v:91.5-97.8|/usr/bin/../share/yosys/gowin/cells_map.v:43.8-43.68"
+            "src": "_build_fpga/led_test.v:116.5-122.8|/usr/bin/../share/yosys/gowin/cells_map.v:43.8-43.68"
           },
           "port_directions": {
             "CE": "input",
@@ -20835,7 +20835,7 @@
           },
           "attributes": {
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "_build_fpga/led_test.v:91.5-97.8|/usr/bin/../share/yosys/gowin/cells_map.v:43.8-43.68"
+            "src": "_build_fpga/led_test.v:116.5-122.8|/usr/bin/../share/yosys/gowin/cells_map.v:43.8-43.68"
           },
           "port_directions": {
             "CE": "input",
@@ -21520,7 +21520,7 @@
           },
           "attributes": {
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "_build_fpga/led_test.v:54.5-60.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56"
+            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56"
           },
           "port_directions": {
             "CE": "input",
@@ -21542,7 +21542,7 @@
           },
           "attributes": {
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "_build_fpga/led_test.v:54.5-60.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56"
+            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56"
           },
           "port_directions": {
             "CE": "input",
@@ -21564,117 +21564,7 @@
           },
           "attributes": {
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "_build_fpga/led_test.v:54.5-60.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56"
-          },
-          "port_directions": {
-            "CE": "input",
-            "CLK": "input",
-            "D": "input",
-            "Q": "output"
-          },
-          "connections": {
-            "CE": [ 72 ],
-            "CLK": [ 5 ],
-            "D": [ 155 ],
-            "Q": [ 156 ]
-          }
-        },
-        "_18_DFFE_Q_11": {
-          "hide_name": 0,
-          "type": "DFFE",
-          "parameters": {
-          },
-          "attributes": {
-            "module_not_derived": "00000000000000000000000000000001",
-            "src": "_build_fpga/led_test.v:54.5-60.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56"
-          },
-          "port_directions": {
-            "CE": "input",
-            "CLK": "input",
-            "D": "input",
-            "Q": "output"
-          },
-          "connections": {
-            "CE": [ 72 ],
-            "CLK": [ 5 ],
-            "D": [ 157 ],
-            "Q": [ 158 ]
-          }
-        },
-        "_18_DFFE_Q_12": {
-          "hide_name": 0,
-          "type": "DFFE",
-          "parameters": {
-          },
-          "attributes": {
-            "module_not_derived": "00000000000000000000000000000001",
-            "src": "_build_fpga/led_test.v:54.5-60.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56"
-          },
-          "port_directions": {
-            "CE": "input",
-            "CLK": "input",
-            "D": "input",
-            "Q": "output"
-          },
-          "connections": {
-            "CE": [ 72 ],
-            "CLK": [ 5 ],
-            "D": [ 159 ],
-            "Q": [ 160 ]
-          }
-        },
-        "_18_DFFE_Q_13": {
-          "hide_name": 0,
-          "type": "DFFE",
-          "parameters": {
-          },
-          "attributes": {
-            "module_not_derived": "00000000000000000000000000000001",
-            "src": "_build_fpga/led_test.v:54.5-60.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56"
-          },
-          "port_directions": {
-            "CE": "input",
-            "CLK": "input",
-            "D": "input",
-            "Q": "output"
-          },
-          "connections": {
-            "CE": [ 72 ],
-            "CLK": [ 5 ],
-            "D": [ 161 ],
-            "Q": [ 162 ]
-          }
-        },
-        "_18_DFFE_Q_14": {
-          "hide_name": 0,
-          "type": "DFFE",
-          "parameters": {
-          },
-          "attributes": {
-            "module_not_derived": "00000000000000000000000000000001",
-            "src": "_build_fpga/led_test.v:54.5-60.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56"
-          },
-          "port_directions": {
-            "CE": "input",
-            "CLK": "input",
-            "D": "input",
-            "Q": "output"
-          },
-          "connections": {
-            "CE": [ 72 ],
-            "CLK": [ 5 ],
-            "D": [ 163 ],
-            "Q": [ 155 ]
-          }
-        },
-        "_18_DFFE_Q_15": {
-          "hide_name": 0,
-          "type": "DFFE",
-          "parameters": {
-          },
-          "attributes": {
-            "module_not_derived": "00000000000000000000000000000001",
-            "src": "_build_fpga/led_test.v:54.5-60.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56"
+            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56"
           },
           "port_directions": {
             "CE": "input",
@@ -21686,83 +21576,17 @@
             "CE": [ 72 ],
             "CLK": [ 5 ],
             "D": [ 152 ],
-            "Q": [ 157 ]
+            "Q": [ 155 ]
           }
         },
-        "_18_DFFE_Q_16": {
+        "_18_DFFE_Q_11": {
           "hide_name": 0,
           "type": "DFFE",
           "parameters": {
           },
           "attributes": {
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "_build_fpga/led_test.v:54.5-60.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56"
-          },
-          "port_directions": {
-            "CE": "input",
-            "CLK": "input",
-            "D": "input",
-            "Q": "output"
-          },
-          "connections": {
-            "CE": [ 72 ],
-            "CLK": [ 5 ],
-            "D": [ 164 ],
-            "Q": [ 159 ]
-          }
-        },
-        "_18_DFFE_Q_17": {
-          "hide_name": 0,
-          "type": "DFFE",
-          "parameters": {
-          },
-          "attributes": {
-            "module_not_derived": "00000000000000000000000000000001",
-            "src": "_build_fpga/led_test.v:54.5-60.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56"
-          },
-          "port_directions": {
-            "CE": "input",
-            "CLK": "input",
-            "D": "input",
-            "Q": "output"
-          },
-          "connections": {
-            "CE": [ 72 ],
-            "CLK": [ 5 ],
-            "D": [ 165 ],
-            "Q": [ 161 ]
-          }
-        },
-        "_18_DFFE_Q_18": {
-          "hide_name": 0,
-          "type": "DFFE",
-          "parameters": {
-          },
-          "attributes": {
-            "module_not_derived": "00000000000000000000000000000001",
-            "src": "_build_fpga/led_test.v:54.5-60.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56"
-          },
-          "port_directions": {
-            "CE": "input",
-            "CLK": "input",
-            "D": "input",
-            "Q": "output"
-          },
-          "connections": {
-            "CE": [ 72 ],
-            "CLK": [ 5 ],
-            "D": [ 166 ],
-            "Q": [ 163 ]
-          }
-        },
-        "_18_DFFE_Q_19": {
-          "hide_name": 0,
-          "type": "DFFE",
-          "parameters": {
-          },
-          "attributes": {
-            "module_not_derived": "00000000000000000000000000000001",
-            "src": "_build_fpga/led_test.v:54.5-60.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56"
+            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56"
           },
           "port_directions": {
             "CE": "input",
@@ -21774,17 +21598,127 @@
             "CE": [ 72 ],
             "CLK": [ 5 ],
             "D": [ 156 ],
-            "Q": [ 167 ]
+            "Q": [ 157 ]
           }
         },
-        "_18_DFFE_Q_2": {
+        "_18_DFFE_Q_12": {
           "hide_name": 0,
           "type": "DFFE",
           "parameters": {
           },
           "attributes": {
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "_build_fpga/led_test.v:54.5-60.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56"
+            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56"
+          },
+          "port_directions": {
+            "CE": "input",
+            "CLK": "input",
+            "D": "input",
+            "Q": "output"
+          },
+          "connections": {
+            "CE": [ 72 ],
+            "CLK": [ 5 ],
+            "D": [ 158 ],
+            "Q": [ 159 ]
+          }
+        },
+        "_18_DFFE_Q_13": {
+          "hide_name": 0,
+          "type": "DFFE",
+          "parameters": {
+          },
+          "attributes": {
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56"
+          },
+          "port_directions": {
+            "CE": "input",
+            "CLK": "input",
+            "D": "input",
+            "Q": "output"
+          },
+          "connections": {
+            "CE": [ 72 ],
+            "CLK": [ 5 ],
+            "D": [ 160 ],
+            "Q": [ 161 ]
+          }
+        },
+        "_18_DFFE_Q_14": {
+          "hide_name": 0,
+          "type": "DFFE",
+          "parameters": {
+          },
+          "attributes": {
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56"
+          },
+          "port_directions": {
+            "CE": "input",
+            "CLK": "input",
+            "D": "input",
+            "Q": "output"
+          },
+          "connections": {
+            "CE": [ 72 ],
+            "CLK": [ 5 ],
+            "D": [ 162 ],
+            "Q": [ 163 ]
+          }
+        },
+        "_18_DFFE_Q_15": {
+          "hide_name": 0,
+          "type": "DFFE",
+          "parameters": {
+          },
+          "attributes": {
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56"
+          },
+          "port_directions": {
+            "CE": "input",
+            "CLK": "input",
+            "D": "input",
+            "Q": "output"
+          },
+          "connections": {
+            "CE": [ 72 ],
+            "CLK": [ 5 ],
+            "D": [ 164 ],
+            "Q": [ 165 ]
+          }
+        },
+        "_18_DFFE_Q_16": {
+          "hide_name": 0,
+          "type": "DFFE",
+          "parameters": {
+          },
+          "attributes": {
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56"
+          },
+          "port_directions": {
+            "CE": "input",
+            "CLK": "input",
+            "D": "input",
+            "Q": "output"
+          },
+          "connections": {
+            "CE": [ 72 ],
+            "CLK": [ 5 ],
+            "D": [ 166 ],
+            "Q": [ 167 ]
+          }
+        },
+        "_18_DFFE_Q_17": {
+          "hide_name": 0,
+          "type": "DFFE",
+          "parameters": {
+          },
+          "attributes": {
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56"
           },
           "port_directions": {
             "CE": "input",
@@ -21796,7 +21730,73 @@
             "CE": [ 72 ],
             "CLK": [ 5 ],
             "D": [ 168 ],
-            "Q": [ 164 ]
+            "Q": [ 169 ]
+          }
+        },
+        "_18_DFFE_Q_18": {
+          "hide_name": 0,
+          "type": "DFFE",
+          "parameters": {
+          },
+          "attributes": {
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56"
+          },
+          "port_directions": {
+            "CE": "input",
+            "CLK": "input",
+            "D": "input",
+            "Q": "output"
+          },
+          "connections": {
+            "CE": [ 72 ],
+            "CLK": [ 5 ],
+            "D": [ 170 ],
+            "Q": [ 171 ]
+          }
+        },
+        "_18_DFFE_Q_19": {
+          "hide_name": 0,
+          "type": "DFFE",
+          "parameters": {
+          },
+          "attributes": {
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56"
+          },
+          "port_directions": {
+            "CE": "input",
+            "CLK": "input",
+            "D": "input",
+            "Q": "output"
+          },
+          "connections": {
+            "CE": [ 72 ],
+            "CLK": [ 5 ],
+            "D": [ 172 ],
+            "Q": [ 173 ]
+          }
+        },
+        "_18_DFFE_Q_2": {
+          "hide_name": 0,
+          "type": "DFFE",
+          "parameters": {
+          },
+          "attributes": {
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56"
+          },
+          "port_directions": {
+            "CE": "input",
+            "CLK": "input",
+            "D": "input",
+            "Q": "output"
+          },
+          "connections": {
+            "CE": [ 72 ],
+            "CLK": [ 5 ],
+            "D": [ 174 ],
+            "Q": [ 156 ]
           }
         },
         "_18_DFFE_Q_20": {
@@ -21806,73 +21806,7 @@
           },
           "attributes": {
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "_build_fpga/led_test.v:54.5-60.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56"
-          },
-          "port_directions": {
-            "CE": "input",
-            "CLK": "input",
-            "D": "input",
-            "Q": "output"
-          },
-          "connections": {
-            "CE": [ 72 ],
-            "CLK": [ 5 ],
-            "D": [ 169 ],
-            "Q": [ 170 ]
-          }
-        },
-        "_18_DFFE_Q_21": {
-          "hide_name": 0,
-          "type": "DFFE",
-          "parameters": {
-          },
-          "attributes": {
-            "module_not_derived": "00000000000000000000000000000001",
-            "src": "_build_fpga/led_test.v:54.5-60.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56"
-          },
-          "port_directions": {
-            "CE": "input",
-            "CLK": "input",
-            "D": "input",
-            "Q": "output"
-          },
-          "connections": {
-            "CE": [ 72 ],
-            "CLK": [ 5 ],
-            "D": [ 171 ],
-            "Q": [ 172 ]
-          }
-        },
-        "_18_DFFE_Q_22": {
-          "hide_name": 0,
-          "type": "DFFE",
-          "parameters": {
-          },
-          "attributes": {
-            "module_not_derived": "00000000000000000000000000000001",
-            "src": "_build_fpga/led_test.v:54.5-60.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56"
-          },
-          "port_directions": {
-            "CE": "input",
-            "CLK": "input",
-            "D": "input",
-            "Q": "output"
-          },
-          "connections": {
-            "CE": [ 72 ],
-            "CLK": [ 5 ],
-            "D": [ 173 ],
-            "Q": [ 174 ]
-          }
-        },
-        "_18_DFFE_Q_23": {
-          "hide_name": 0,
-          "type": "DFFE",
-          "parameters": {
-          },
-          "attributes": {
-            "module_not_derived": "00000000000000000000000000000001",
-            "src": "_build_fpga/led_test.v:54.5-60.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56"
+            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56"
           },
           "port_directions": {
             "CE": "input",
@@ -21887,14 +21821,14 @@
             "Q": [ 176 ]
           }
         },
-        "_18_DFFE_Q_24": {
+        "_18_DFFE_Q_21": {
           "hide_name": 0,
           "type": "DFFE",
           "parameters": {
           },
           "attributes": {
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "_build_fpga/led_test.v:54.5-60.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56"
+            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56"
           },
           "port_directions": {
             "CE": "input",
@@ -21906,17 +21840,39 @@
             "CE": [ 72 ],
             "CLK": [ 5 ],
             "D": [ 177 ],
-            "Q": [ 178 ]
+            "Q": [ 164 ]
           }
         },
-        "_18_DFFE_Q_25": {
+        "_18_DFFE_Q_22": {
           "hide_name": 0,
           "type": "DFFE",
           "parameters": {
           },
           "attributes": {
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "_build_fpga/led_test.v:54.5-60.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56"
+            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56"
+          },
+          "port_directions": {
+            "CE": "input",
+            "CLK": "input",
+            "D": "input",
+            "Q": "output"
+          },
+          "connections": {
+            "CE": [ 72 ],
+            "CLK": [ 5 ],
+            "D": [ 178 ],
+            "Q": [ 168 ]
+          }
+        },
+        "_18_DFFE_Q_23": {
+          "hide_name": 0,
+          "type": "DFFE",
+          "parameters": {
+          },
+          "attributes": {
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56"
           },
           "port_directions": {
             "CE": "input",
@@ -21931,14 +21887,14 @@
             "Q": [ 180 ]
           }
         },
-        "_18_DFFE_Q_26": {
+        "_18_DFFE_Q_24": {
           "hide_name": 0,
           "type": "DFFE",
           "parameters": {
           },
           "attributes": {
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "_build_fpga/led_test.v:54.5-60.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56"
+            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56"
           },
           "port_directions": {
             "CE": "input",
@@ -21950,17 +21906,17 @@
             "CE": [ 72 ],
             "CLK": [ 5 ],
             "D": [ 181 ],
-            "Q": [ 169 ]
+            "Q": [ 172 ]
           }
         },
-        "_18_DFFE_Q_27": {
+        "_18_DFFE_Q_25": {
           "hide_name": 0,
           "type": "DFFE",
           "parameters": {
           },
           "attributes": {
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "_build_fpga/led_test.v:54.5-60.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56"
+            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56"
           },
           "port_directions": {
             "CE": "input",
@@ -21972,17 +21928,17 @@
             "CE": [ 72 ],
             "CLK": [ 5 ],
             "D": [ 182 ],
-            "Q": [ 173 ]
+            "Q": [ 177 ]
           }
         },
-        "_18_DFFE_Q_28": {
+        "_18_DFFE_Q_26": {
           "hide_name": 0,
           "type": "DFFE",
           "parameters": {
           },
           "attributes": {
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "_build_fpga/led_test.v:54.5-60.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56"
+            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56"
           },
           "port_directions": {
             "CE": "input",
@@ -21994,17 +21950,17 @@
             "CE": [ 72 ],
             "CLK": [ 5 ],
             "D": [ 183 ],
-            "Q": [ 175 ]
+            "Q": [ 178 ]
           }
         },
-        "_18_DFFE_Q_29": {
+        "_18_DFFE_Q_27": {
           "hide_name": 0,
           "type": "DFFE",
           "parameters": {
           },
           "attributes": {
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "_build_fpga/led_test.v:54.5-60.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56"
+            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56"
           },
           "port_directions": {
             "CE": "input",
@@ -22016,39 +21972,17 @@
             "CE": [ 72 ],
             "CLK": [ 5 ],
             "D": [ 184 ],
-            "Q": [ 179 ]
+            "Q": [ 181 ]
           }
         },
-        "_18_DFFE_Q_3": {
+        "_18_DFFE_Q_28": {
           "hide_name": 0,
           "type": "DFFE",
           "parameters": {
           },
           "attributes": {
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "_build_fpga/led_test.v:54.5-60.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56"
-          },
-          "port_directions": {
-            "CE": "input",
-            "CLK": "input",
-            "D": "input",
-            "Q": "output"
-          },
-          "connections": {
-            "CE": [ 72 ],
-            "CLK": [ 5 ],
-            "D": [ 170 ],
-            "Q": [ 166 ]
-          }
-        },
-        "_18_DFFE_Q_30": {
-          "hide_name": 0,
-          "type": "DFFE",
-          "parameters": {
-          },
-          "attributes": {
-            "module_not_derived": "00000000000000000000000000000001",
-            "src": "_build_fpga/led_test.v:54.5-60.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56"
+            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56"
           },
           "port_directions": {
             "CE": "input",
@@ -22063,14 +21997,14 @@
             "Q": [ 186 ]
           }
         },
-        "_18_DFFE_Q_31": {
+        "_18_DFFE_Q_29": {
           "hide_name": 0,
           "type": "DFFE",
           "parameters": {
           },
           "attributes": {
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "_build_fpga/led_test.v:54.5-60.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56"
+            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56"
           },
           "port_directions": {
             "CE": "input",
@@ -22082,17 +22016,17 @@
             "CE": [ 72 ],
             "CLK": [ 5 ],
             "D": [ 187 ],
-            "Q": [ 181 ]
+            "Q": [ 182 ]
           }
         },
-        "_18_DFFE_Q_32": {
+        "_18_DFFE_Q_3": {
           "hide_name": 0,
           "type": "DFFE",
           "parameters": {
           },
           "attributes": {
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "_build_fpga/led_test.v:54.5-60.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56"
+            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56"
           },
           "port_directions": {
             "CE": "input",
@@ -22104,17 +22038,17 @@
             "CE": [ 72 ],
             "CLK": [ 5 ],
             "D": [ 188 ],
-            "Q": [ 182 ]
+            "Q": [ 158 ]
           }
         },
-        "_18_DFFE_Q_33": {
+        "_18_DFFE_Q_30": {
           "hide_name": 0,
           "type": "DFFE",
           "parameters": {
           },
           "attributes": {
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "_build_fpga/led_test.v:54.5-60.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56"
+            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56"
           },
           "port_directions": {
             "CE": "input",
@@ -22126,17 +22060,17 @@
             "CE": [ 72 ],
             "CLK": [ 5 ],
             "D": [ 189 ],
-            "Q": [ 184 ]
+            "Q": [ 183 ]
           }
         },
-        "_18_DFFE_Q_34": {
+        "_18_DFFE_Q_31": {
           "hide_name": 0,
           "type": "DFFE",
           "parameters": {
           },
           "attributes": {
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "_build_fpga/led_test.v:54.5-60.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56"
+            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56"
           },
           "port_directions": {
             "CE": "input",
@@ -22148,17 +22082,17 @@
             "CE": [ 72 ],
             "CLK": [ 5 ],
             "D": [ 190 ],
-            "Q": [ 185 ]
+            "Q": [ 184 ]
           }
         },
-        "_18_DFFE_Q_35": {
+        "_18_DFFE_Q_32": {
           "hide_name": 0,
           "type": "DFFE",
           "parameters": {
           },
           "attributes": {
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "_build_fpga/led_test.v:54.5-60.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56"
+            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56"
           },
           "port_directions": {
             "CE": "input",
@@ -22170,17 +22104,17 @@
             "CE": [ 72 ],
             "CLK": [ 5 ],
             "D": [ 191 ],
-            "Q": [ 187 ]
+            "Q": [ 185 ]
           }
         },
-        "_18_DFFE_Q_36": {
+        "_18_DFFE_Q_33": {
           "hide_name": 0,
           "type": "DFFE",
           "parameters": {
           },
           "attributes": {
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "_build_fpga/led_test.v:54.5-60.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56"
+            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56"
           },
           "port_directions": {
             "CE": "input",
@@ -22192,17 +22126,39 @@
             "CE": [ 72 ],
             "CLK": [ 5 ],
             "D": [ 192 ],
-            "Q": [ 193 ]
+            "Q": [ 187 ]
           }
         },
-        "_18_DFFE_Q_37": {
+        "_18_DFFE_Q_34": {
           "hide_name": 0,
           "type": "DFFE",
           "parameters": {
           },
           "attributes": {
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "_build_fpga/led_test.v:54.5-60.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56"
+            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56"
+          },
+          "port_directions": {
+            "CE": "input",
+            "CLK": "input",
+            "D": "input",
+            "Q": "output"
+          },
+          "connections": {
+            "CE": [ 72 ],
+            "CLK": [ 5 ],
+            "D": [ 193 ],
+            "Q": [ 189 ]
+          }
+        },
+        "_18_DFFE_Q_35": {
+          "hide_name": 0,
+          "type": "DFFE",
+          "parameters": {
+          },
+          "attributes": {
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56"
           },
           "port_directions": {
             "CE": "input",
@@ -22214,17 +22170,17 @@
             "CE": [ 72 ],
             "CLK": [ 5 ],
             "D": [ 194 ],
-            "Q": [ 195 ]
+            "Q": [ 192 ]
           }
         },
-        "_18_DFFE_Q_38": {
+        "_18_DFFE_Q_36": {
           "hide_name": 0,
           "type": "DFFE",
           "parameters": {
           },
           "attributes": {
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "_build_fpga/led_test.v:54.5-60.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56"
+            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56"
           },
           "port_directions": {
             "CE": "input",
@@ -22235,18 +22191,18 @@
           "connections": {
             "CE": [ 72 ],
             "CLK": [ 5 ],
-            "D": [ 196 ],
-            "Q": [ 190 ]
+            "D": [ 195 ],
+            "Q": [ 196 ]
           }
         },
-        "_18_DFFE_Q_39": {
+        "_18_DFFE_Q_37": {
           "hide_name": 0,
           "type": "DFFE",
           "parameters": {
           },
           "attributes": {
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "_build_fpga/led_test.v:54.5-60.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56"
+            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56"
           },
           "port_directions": {
             "CE": "input",
@@ -22258,17 +22214,17 @@
             "CE": [ 72 ],
             "CLK": [ 5 ],
             "D": [ 197 ],
-            "Q": [ 191 ]
+            "Q": [ 193 ]
           }
         },
-        "_18_DFFE_Q_4": {
+        "_18_DFFE_Q_38": {
           "hide_name": 0,
           "type": "DFFE",
           "parameters": {
           },
           "attributes": {
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "_build_fpga/led_test.v:54.5-60.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56"
+            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56"
           },
           "port_directions": {
             "CE": "input",
@@ -22283,14 +22239,14 @@
             "Q": [ 199 ]
           }
         },
-        "_18_DFFE_Q_40": {
+        "_18_DFFE_Q_39": {
           "hide_name": 0,
           "type": "DFFE",
           "parameters": {
           },
           "attributes": {
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "_build_fpga/led_test.v:54.5-60.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56"
+            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56"
           },
           "port_directions": {
             "CE": "input",
@@ -22305,14 +22261,14 @@
             "Q": [ 201 ]
           }
         },
-        "_18_DFFE_Q_41": {
+        "_18_DFFE_Q_4": {
           "hide_name": 0,
           "type": "DFFE",
           "parameters": {
           },
           "attributes": {
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "_build_fpga/led_test.v:54.5-60.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56"
+            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56"
           },
           "port_directions": {
             "CE": "input",
@@ -22324,7 +22280,51 @@
             "CE": [ 72 ],
             "CLK": [ 5 ],
             "D": [ 202 ],
-            "Q": [ 197 ]
+            "Q": [ 203 ]
+          }
+        },
+        "_18_DFFE_Q_40": {
+          "hide_name": 0,
+          "type": "DFFE",
+          "parameters": {
+          },
+          "attributes": {
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56"
+          },
+          "port_directions": {
+            "CE": "input",
+            "CLK": "input",
+            "D": "input",
+            "Q": "output"
+          },
+          "connections": {
+            "CE": [ 72 ],
+            "CLK": [ 5 ],
+            "D": [ 204 ],
+            "Q": [ 205 ]
+          }
+        },
+        "_18_DFFE_Q_41": {
+          "hide_name": 0,
+          "type": "DFFE",
+          "parameters": {
+          },
+          "attributes": {
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56"
+          },
+          "port_directions": {
+            "CE": "input",
+            "CLK": "input",
+            "D": "input",
+            "Q": "output"
+          },
+          "connections": {
+            "CE": [ 72 ],
+            "CLK": [ 5 ],
+            "D": [ 206 ],
+            "Q": [ 207 ]
           }
         },
         "_18_DFFE_Q_42": {
@@ -22334,7 +22334,7 @@
           },
           "attributes": {
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "_build_fpga/led_test.v:54.5-60.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56"
+            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56"
           },
           "port_directions": {
             "CE": "input",
@@ -22345,8 +22345,8 @@
           "connections": {
             "CE": [ 72 ],
             "CLK": [ 5 ],
-            "D": [ 203 ],
-            "Q": [ 204 ]
+            "D": [ 163 ],
+            "Q": [ 194 ]
           }
         },
         "_18_DFFE_Q_43": {
@@ -22356,7 +22356,7 @@
           },
           "attributes": {
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "_build_fpga/led_test.v:54.5-60.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56"
+            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56"
           },
           "port_directions": {
             "CE": "input",
@@ -22367,8 +22367,8 @@
           "connections": {
             "CE": [ 72 ],
             "CLK": [ 5 ],
-            "D": [ 205 ],
-            "Q": [ 206 ]
+            "D": [ 208 ],
+            "Q": [ 209 ]
           }
         },
         "_18_DFFE_Q_44": {
@@ -22378,7 +22378,7 @@
           },
           "attributes": {
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "_build_fpga/led_test.v:54.5-60.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56"
+            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56"
           },
           "port_directions": {
             "CE": "input",
@@ -22389,62 +22389,18 @@
           "connections": {
             "CE": [ 72 ],
             "CLK": [ 5 ],
-            "D": [ 167 ],
-            "Q": [ 202 ]
+            "D": [ 210 ],
+            "Q": [ 198 ]
           }
         },
-        "_18_DFFE_Q_45": {
+        "_18_DFFE_Q_5": {
           "hide_name": 0,
           "type": "DFFE",
           "parameters": {
           },
           "attributes": {
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "_build_fpga/led_test.v:54.5-60.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56"
-          },
-          "port_directions": {
-            "CE": "input",
-            "CLK": "input",
-            "D": "input",
-            "Q": "output"
-          },
-          "connections": {
-            "CE": [ 72 ],
-            "CLK": [ 5 ],
-            "D": [ 207 ],
-            "Q": [ 208 ]
-          }
-        },
-        "_18_DFFE_Q_46": {
-          "hide_name": 0,
-          "type": "DFFE",
-          "parameters": {
-          },
-          "attributes": {
-            "module_not_derived": "00000000000000000000000000000001",
-            "src": "_build_fpga/led_test.v:54.5-60.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56"
-          },
-          "port_directions": {
-            "CE": "input",
-            "CLK": "input",
-            "D": "input",
-            "Q": "output"
-          },
-          "connections": {
-            "CE": [ 72 ],
-            "CLK": [ 5 ],
-            "D": [ 209 ],
-            "Q": [ 210 ]
-          }
-        },
-        "_18_DFFE_Q_47": {
-          "hide_name": 0,
-          "type": "DFFE",
-          "parameters": {
-          },
-          "attributes": {
-            "module_not_derived": "00000000000000000000000000000001",
-            "src": "_build_fpga/led_test.v:54.5-60.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56"
+            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56"
           },
           "port_directions": {
             "CE": "input",
@@ -22456,17 +22412,17 @@
             "CE": [ 72 ],
             "CLK": [ 5 ],
             "D": [ 211 ],
-            "Q": [ 205 ]
+            "Q": [ 162 ]
           }
         },
-        "_18_DFFE_Q_48": {
+        "_18_DFFE_Q_6": {
           "hide_name": 0,
           "type": "DFFE",
           "parameters": {
           },
           "attributes": {
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "_build_fpga/led_test.v:54.5-60.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56"
+            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56"
           },
           "port_directions": {
             "CE": "input",
@@ -22481,14 +22437,14 @@
             "Q": [ 213 ]
           }
         },
-        "_18_DFFE_Q_49": {
+        "_18_DFFE_Q_7": {
           "hide_name": 0,
           "type": "DFFE",
           "parameters": {
           },
           "attributes": {
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "_build_fpga/led_test.v:54.5-60.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56"
+            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56"
           },
           "port_directions": {
             "CE": "input",
@@ -22503,94 +22459,6 @@
             "Q": [ 215 ]
           }
         },
-        "_18_DFFE_Q_5": {
-          "hide_name": 0,
-          "type": "DFFE",
-          "parameters": {
-          },
-          "attributes": {
-            "module_not_derived": "00000000000000000000000000000001",
-            "src": "_build_fpga/led_test.v:54.5-60.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56"
-          },
-          "port_directions": {
-            "CE": "input",
-            "CLK": "input",
-            "D": "input",
-            "Q": "output"
-          },
-          "connections": {
-            "CE": [ 72 ],
-            "CLK": [ 5 ],
-            "D": [ 174 ],
-            "Q": [ 151 ]
-          }
-        },
-        "_18_DFFE_Q_50": {
-          "hide_name": 0,
-          "type": "DFFE",
-          "parameters": {
-          },
-          "attributes": {
-            "module_not_derived": "00000000000000000000000000000001",
-            "src": "_build_fpga/led_test.v:54.5-60.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56"
-          },
-          "port_directions": {
-            "CE": "input",
-            "CLK": "input",
-            "D": "input",
-            "Q": "output"
-          },
-          "connections": {
-            "CE": [ 72 ],
-            "CLK": [ 5 ],
-            "D": [ 216 ],
-            "Q": [ 217 ]
-          }
-        },
-        "_18_DFFE_Q_6": {
-          "hide_name": 0,
-          "type": "DFFE",
-          "parameters": {
-          },
-          "attributes": {
-            "module_not_derived": "00000000000000000000000000000001",
-            "src": "_build_fpga/led_test.v:54.5-60.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56"
-          },
-          "port_directions": {
-            "CE": "input",
-            "CLK": "input",
-            "D": "input",
-            "Q": "output"
-          },
-          "connections": {
-            "CE": [ 72 ],
-            "CLK": [ 5 ],
-            "D": [ 178 ],
-            "Q": [ 218 ]
-          }
-        },
-        "_18_DFFE_Q_7": {
-          "hide_name": 0,
-          "type": "DFFE",
-          "parameters": {
-          },
-          "attributes": {
-            "module_not_derived": "00000000000000000000000000000001",
-            "src": "_build_fpga/led_test.v:54.5-60.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56"
-          },
-          "port_directions": {
-            "CE": "input",
-            "CLK": "input",
-            "D": "input",
-            "Q": "output"
-          },
-          "connections": {
-            "CE": [ 72 ],
-            "CLK": [ 5 ],
-            "D": [ 180 ],
-            "Q": [ 168 ]
-          }
-        },
         "_18_DFFE_Q_8": {
           "hide_name": 0,
           "type": "DFFE",
@@ -22598,7 +22466,7 @@
           },
           "attributes": {
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "_build_fpga/led_test.v:54.5-60.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56"
+            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56"
           },
           "port_directions": {
             "CE": "input",
@@ -22609,8 +22477,8 @@
           "connections": {
             "CE": [ 72 ],
             "CLK": [ 5 ],
-            "D": [ 219 ],
-            "Q": [ 220 ]
+            "D": [ 159 ],
+            "Q": [ 216 ]
           }
         },
         "_18_DFFE_Q_9": {
@@ -22620,7 +22488,7 @@
           },
           "attributes": {
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "_build_fpga/led_test.v:54.5-60.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56"
+            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56"
           },
           "port_directions": {
             "CE": "input",
@@ -22631,8 +22499,8 @@
           "connections": {
             "CE": [ 72 ],
             "CLK": [ 5 ],
-            "D": [ 158 ],
-            "Q": [ 209 ]
+            "D": [ 161 ],
+            "Q": [ 211 ]
           }
         },
         "_18_DFFSE_Q": {
@@ -22642,7 +22510,7 @@
           },
           "attributes": {
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "_build_fpga/led_test.v:54.5-60.8|/usr/bin/../share/yosys/gowin/cells_map.v:67.8-67.66"
+            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:67.8-67.66"
           },
           "port_directions": {
             "CE": "input",
@@ -22654,8 +22522,8 @@
           "connections": {
             "CE": [ 72 ],
             "CLK": [ 5 ],
-            "D": [ 218 ],
-            "Q": [ 221 ],
+            "D": [ 217 ],
+            "Q": [ 218 ],
             "SET": [ 34 ]
           }
         },
@@ -22666,7 +22534,7 @@
           },
           "attributes": {
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "_build_fpga/led_test.v:54.5-60.8|/usr/bin/../share/yosys/gowin/cells_map.v:67.8-67.66"
+            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:67.8-67.66"
           },
           "port_directions": {
             "CE": "input",
@@ -22678,8 +22546,8 @@
           "connections": {
             "CE": [ 72 ],
             "CLK": [ 5 ],
-            "D": [ 220 ],
-            "Q": [ 165 ],
+            "D": [ 219 ],
+            "Q": [ 220 ],
             "SET": [ 34 ]
           }
         },
@@ -22690,7 +22558,31 @@
           },
           "attributes": {
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "_build_fpga/led_test.v:54.5-60.8|/usr/bin/../share/yosys/gowin/cells_map.v:67.8-67.66"
+            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:67.8-67.66"
+          },
+          "port_directions": {
+            "CE": "input",
+            "CLK": "input",
+            "D": "input",
+            "Q": "output",
+            "SET": "input"
+          },
+          "connections": {
+            "CE": [ 72 ],
+            "CLK": [ 5 ],
+            "D": [ 157 ],
+            "Q": [ 221 ],
+            "SET": [ 34 ]
+          }
+        },
+        "_18_DFFSE_Q_11": {
+          "hide_name": 0,
+          "type": "DFFSE",
+          "parameters": {
+          },
+          "attributes": {
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:67.8-67.66"
           },
           "port_directions": {
             "CE": "input",
@@ -22707,14 +22599,14 @@
             "SET": [ 34 ]
           }
         },
-        "_18_DFFSE_Q_11": {
+        "_18_DFFSE_Q_12": {
           "hide_name": 0,
           "type": "DFFSE",
           "parameters": {
           },
           "attributes": {
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "_build_fpga/led_test.v:54.5-60.8|/usr/bin/../share/yosys/gowin/cells_map.v:67.8-67.66"
+            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:67.8-67.66"
           },
           "port_directions": {
             "CE": "input",
@@ -22731,14 +22623,62 @@
             "SET": [ 34 ]
           }
         },
-        "_18_DFFSE_Q_12": {
+        "_18_DFFSE_Q_13": {
           "hide_name": 0,
           "type": "DFFSE",
           "parameters": {
           },
           "attributes": {
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "_build_fpga/led_test.v:54.5-60.8|/usr/bin/../share/yosys/gowin/cells_map.v:67.8-67.66"
+            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:67.8-67.66"
+          },
+          "port_directions": {
+            "CE": "input",
+            "CLK": "input",
+            "D": "input",
+            "Q": "output",
+            "SET": "input"
+          },
+          "connections": {
+            "CE": [ 72 ],
+            "CLK": [ 5 ],
+            "D": [ 154 ],
+            "Q": [ 212 ],
+            "SET": [ 34 ]
+          }
+        },
+        "_18_DFFSE_Q_14": {
+          "hide_name": 0,
+          "type": "DFFSE",
+          "parameters": {
+          },
+          "attributes": {
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:67.8-67.66"
+          },
+          "port_directions": {
+            "CE": "input",
+            "CLK": "input",
+            "D": "input",
+            "Q": "output",
+            "SET": "input"
+          },
+          "connections": {
+            "CE": [ 72 ],
+            "CLK": [ 5 ],
+            "D": [ 218 ],
+            "Q": [ 214 ],
+            "SET": [ 34 ]
+          }
+        },
+        "_18_DFFSE_Q_15": {
+          "hide_name": 0,
+          "type": "DFFSE",
+          "parameters": {
+          },
+          "attributes": {
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:67.8-67.66"
           },
           "port_directions": {
             "CE": "input",
@@ -22751,18 +22691,42 @@
             "CE": [ 72 ],
             "CLK": [ 5 ],
             "D": [ 226 ],
-            "Q": [ 227 ],
+            "Q": [ 222 ],
             "SET": [ 34 ]
           }
         },
-        "_18_DFFSE_Q_13": {
+        "_18_DFFSE_Q_16": {
           "hide_name": 0,
           "type": "DFFSE",
           "parameters": {
           },
           "attributes": {
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "_build_fpga/led_test.v:54.5-60.8|/usr/bin/../share/yosys/gowin/cells_map.v:67.8-67.66"
+            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:67.8-67.66"
+          },
+          "port_directions": {
+            "CE": "input",
+            "CLK": "input",
+            "D": "input",
+            "Q": "output",
+            "SET": "input"
+          },
+          "connections": {
+            "CE": [ 72 ],
+            "CLK": [ 5 ],
+            "D": [ 227 ],
+            "Q": [ 224 ],
+            "SET": [ 34 ]
+          }
+        },
+        "_18_DFFSE_Q_17": {
+          "hide_name": 0,
+          "type": "DFFSE",
+          "parameters": {
+          },
+          "attributes": {
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:67.8-67.66"
           },
           "port_directions": {
             "CE": "input",
@@ -22779,14 +22743,14 @@
             "SET": [ 34 ]
           }
         },
-        "_18_DFFSE_Q_14": {
+        "_18_DFFSE_Q_18": {
           "hide_name": 0,
           "type": "DFFSE",
           "parameters": {
           },
           "attributes": {
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "_build_fpga/led_test.v:54.5-60.8|/usr/bin/../share/yosys/gowin/cells_map.v:67.8-67.66"
+            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:67.8-67.66"
           },
           "port_directions": {
             "CE": "input",
@@ -22798,19 +22762,19 @@
           "connections": {
             "CE": [ 72 ],
             "CLK": [ 5 ],
-            "D": [ 230 ],
-            "Q": [ 222 ],
+            "D": [ 180 ],
+            "Q": [ 230 ],
             "SET": [ 34 ]
           }
         },
-        "_18_DFFSE_Q_15": {
+        "_18_DFFSE_Q_19": {
           "hide_name": 0,
           "type": "DFFSE",
           "parameters": {
           },
           "attributes": {
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "_build_fpga/led_test.v:54.5-60.8|/usr/bin/../share/yosys/gowin/cells_map.v:67.8-67.66"
+            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:67.8-67.66"
           },
           "port_directions": {
             "CE": "input",
@@ -22823,66 +22787,18 @@
             "CE": [ 72 ],
             "CLK": [ 5 ],
             "D": [ 231 ],
-            "Q": [ 224 ],
-            "SET": [ 34 ]
-          }
-        },
-        "_18_DFFSE_Q_16": {
-          "hide_name": 0,
-          "type": "DFFSE",
-          "parameters": {
-          },
-          "attributes": {
-            "module_not_derived": "00000000000000000000000000000001",
-            "src": "_build_fpga/led_test.v:54.5-60.8|/usr/bin/../share/yosys/gowin/cells_map.v:67.8-67.66"
-          },
-          "port_directions": {
-            "CE": "input",
-            "CLK": "input",
-            "D": "input",
-            "Q": "output",
-            "SET": "input"
-          },
-          "connections": {
-            "CE": [ 72 ],
-            "CLK": [ 5 ],
-            "D": [ 154 ],
-            "Q": [ 226 ],
-            "SET": [ 34 ]
-          }
-        },
-        "_18_DFFSE_Q_17": {
-          "hide_name": 0,
-          "type": "DFFSE",
-          "parameters": {
-          },
-          "attributes": {
-            "module_not_derived": "00000000000000000000000000000001",
-            "src": "_build_fpga/led_test.v:54.5-60.8|/usr/bin/../share/yosys/gowin/cells_map.v:67.8-67.66"
-          },
-          "port_directions": {
-            "CE": "input",
-            "CLK": "input",
-            "D": "input",
-            "Q": "output",
-            "SET": "input"
-          },
-          "connections": {
-            "CE": [ 72 ],
-            "CLK": [ 5 ],
-            "D": [ 221 ],
             "Q": [ 228 ],
             "SET": [ 34 ]
           }
         },
-        "_18_DFFSE_Q_18": {
+        "_18_DFFSE_Q_2": {
           "hide_name": 0,
           "type": "DFFSE",
           "parameters": {
           },
           "attributes": {
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "_build_fpga/led_test.v:54.5-60.8|/usr/bin/../share/yosys/gowin/cells_map.v:67.8-67.66"
+            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:67.8-67.66"
           },
           "port_directions": {
             "CE": "input",
@@ -22895,55 +22811,7 @@
             "CE": [ 72 ],
             "CLK": [ 5 ],
             "D": [ 232 ],
-            "Q": [ 230 ],
-            "SET": [ 34 ]
-          }
-        },
-        "_18_DFFSE_Q_19": {
-          "hide_name": 0,
-          "type": "DFFSE",
-          "parameters": {
-          },
-          "attributes": {
-            "module_not_derived": "00000000000000000000000000000001",
-            "src": "_build_fpga/led_test.v:54.5-60.8|/usr/bin/../share/yosys/gowin/cells_map.v:67.8-67.66"
-          },
-          "port_directions": {
-            "CE": "input",
-            "CLK": "input",
-            "D": "input",
-            "Q": "output",
-            "SET": "input"
-          },
-          "connections": {
-            "CE": [ 72 ],
-            "CLK": [ 5 ],
-            "D": [ 199 ],
-            "Q": [ 231 ],
-            "SET": [ 34 ]
-          }
-        },
-        "_18_DFFSE_Q_2": {
-          "hide_name": 0,
-          "type": "DFFSE",
-          "parameters": {
-          },
-          "attributes": {
-            "module_not_derived": "00000000000000000000000000000001",
-            "src": "_build_fpga/led_test.v:54.5-60.8|/usr/bin/../share/yosys/gowin/cells_map.v:67.8-67.66"
-          },
-          "port_directions": {
-            "CE": "input",
-            "CLK": "input",
-            "D": "input",
-            "Q": "output",
-            "SET": "input"
-          },
-          "connections": {
-            "CE": [ 72 ],
-            "CLK": [ 5 ],
-            "D": [ 172 ],
-            "Q": [ 232 ],
+            "Q": [ 208 ],
             "SET": [ 34 ]
           }
         },
@@ -22954,7 +22822,7 @@
           },
           "attributes": {
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "_build_fpga/led_test.v:54.5-60.8|/usr/bin/../share/yosys/gowin/cells_map.v:67.8-67.66"
+            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:67.8-67.66"
           },
           "port_directions": {
             "CE": "input",
@@ -22967,7 +22835,7 @@
             "CE": [ 72 ],
             "CLK": [ 5 ],
             "D": [ 233 ],
-            "Q": [ 198 ],
+            "Q": [ 166 ],
             "SET": [ 34 ]
           }
         },
@@ -22978,31 +22846,7 @@
           },
           "attributes": {
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "_build_fpga/led_test.v:54.5-60.8|/usr/bin/../share/yosys/gowin/cells_map.v:67.8-67.66"
-          },
-          "port_directions": {
-            "CE": "input",
-            "CLK": "input",
-            "D": "input",
-            "Q": "output",
-            "SET": "input"
-          },
-          "connections": {
-            "CE": [ 72 ],
-            "CLK": [ 5 ],
-            "D": [ 186 ],
-            "Q": [ 219 ],
-            "SET": [ 34 ]
-          }
-        },
-        "_18_DFFSE_Q_22": {
-          "hide_name": 0,
-          "type": "DFFSE",
-          "parameters": {
-          },
-          "attributes": {
-            "module_not_derived": "00000000000000000000000000000001",
-            "src": "_build_fpga/led_test.v:54.5-60.8|/usr/bin/../share/yosys/gowin/cells_map.v:67.8-67.66"
+            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:67.8-67.66"
           },
           "port_directions": {
             "CE": "input",
@@ -23015,7 +22859,31 @@
             "CE": [ 72 ],
             "CLK": [ 5 ],
             "D": [ 234 ],
-            "Q": [ 171 ],
+            "Q": [ 170 ],
+            "SET": [ 34 ]
+          }
+        },
+        "_18_DFFSE_Q_22": {
+          "hide_name": 0,
+          "type": "DFFSE",
+          "parameters": {
+          },
+          "attributes": {
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:67.8-67.66"
+          },
+          "port_directions": {
+            "CE": "input",
+            "CLK": "input",
+            "D": "input",
+            "Q": "output",
+            "SET": "input"
+          },
+          "connections": {
+            "CE": [ 72 ],
+            "CLK": [ 5 ],
+            "D": [ 186 ],
+            "Q": [ 175 ],
             "SET": [ 34 ]
           }
         },
@@ -23026,7 +22894,7 @@
           },
           "attributes": {
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "_build_fpga/led_test.v:54.5-60.8|/usr/bin/../share/yosys/gowin/cells_map.v:67.8-67.66"
+            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:67.8-67.66"
           },
           "port_directions": {
             "CE": "input",
@@ -23039,7 +22907,7 @@
             "CE": [ 72 ],
             "CLK": [ 5 ],
             "D": [ 235 ],
-            "Q": [ 233 ],
+            "Q": [ 231 ],
             "SET": [ 34 ]
           }
         },
@@ -23050,7 +22918,7 @@
           },
           "attributes": {
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "_build_fpga/led_test.v:54.5-60.8|/usr/bin/../share/yosys/gowin/cells_map.v:67.8-67.66"
+            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:67.8-67.66"
           },
           "port_directions": {
             "CE": "input",
@@ -23063,7 +22931,7 @@
             "CE": [ 72 ],
             "CLK": [ 5 ],
             "D": [ 236 ],
-            "Q": [ 177 ],
+            "Q": [ 233 ],
             "SET": [ 34 ]
           }
         },
@@ -23074,7 +22942,7 @@
           },
           "attributes": {
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "_build_fpga/led_test.v:54.5-60.8|/usr/bin/../share/yosys/gowin/cells_map.v:67.8-67.66"
+            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:67.8-67.66"
           },
           "port_directions": {
             "CE": "input",
@@ -23087,7 +22955,7 @@
             "CE": [ 72 ],
             "CLK": [ 5 ],
             "D": [ 237 ],
-            "Q": [ 234 ],
+            "Q": [ 179 ],
             "SET": [ 34 ]
           }
         },
@@ -23098,7 +22966,7 @@
           },
           "attributes": {
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "_build_fpga/led_test.v:54.5-60.8|/usr/bin/../share/yosys/gowin/cells_map.v:67.8-67.66"
+            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:67.8-67.66"
           },
           "port_directions": {
             "CE": "input",
@@ -23111,7 +22979,7 @@
             "CE": [ 72 ],
             "CLK": [ 5 ],
             "D": [ 238 ],
-            "Q": [ 235 ],
+            "Q": [ 234 ],
             "SET": [ 34 ]
           }
         },
@@ -23122,55 +22990,7 @@
           },
           "attributes": {
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "_build_fpga/led_test.v:54.5-60.8|/usr/bin/../share/yosys/gowin/cells_map.v:67.8-67.66"
-          },
-          "port_directions": {
-            "CE": "input",
-            "CLK": "input",
-            "D": "input",
-            "Q": "output",
-            "SET": "input"
-          },
-          "connections": {
-            "CE": [ 72 ],
-            "CLK": [ 5 ],
-            "D": [ 193 ],
-            "Q": [ 183 ],
-            "SET": [ 34 ]
-          }
-        },
-        "_18_DFFSE_Q_28": {
-          "hide_name": 0,
-          "type": "DFFSE",
-          "parameters": {
-          },
-          "attributes": {
-            "module_not_derived": "00000000000000000000000000000001",
-            "src": "_build_fpga/led_test.v:54.5-60.8|/usr/bin/../share/yosys/gowin/cells_map.v:67.8-67.66"
-          },
-          "port_directions": {
-            "CE": "input",
-            "CLK": "input",
-            "D": "input",
-            "Q": "output",
-            "SET": "input"
-          },
-          "connections": {
-            "CE": [ 72 ],
-            "CLK": [ 5 ],
-            "D": [ 195 ],
-            "Q": [ 236 ],
-            "SET": [ 34 ]
-          }
-        },
-        "_18_DFFSE_Q_29": {
-          "hide_name": 0,
-          "type": "DFFSE",
-          "parameters": {
-          },
-          "attributes": {
-            "module_not_derived": "00000000000000000000000000000001",
-            "src": "_build_fpga/led_test.v:54.5-60.8|/usr/bin/../share/yosys/gowin/cells_map.v:67.8-67.66"
+            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:67.8-67.66"
           },
           "port_directions": {
             "CE": "input",
@@ -23183,42 +23003,18 @@
             "CE": [ 72 ],
             "CLK": [ 5 ],
             "D": [ 239 ],
-            "Q": [ 237 ],
+            "Q": [ 235 ],
             "SET": [ 34 ]
           }
         },
-        "_18_DFFSE_Q_3": {
+        "_18_DFFSE_Q_28": {
           "hide_name": 0,
           "type": "DFFSE",
           "parameters": {
           },
           "attributes": {
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "_build_fpga/led_test.v:54.5-60.8|/usr/bin/../share/yosys/gowin/cells_map.v:67.8-67.66"
-          },
-          "port_directions": {
-            "CE": "input",
-            "CLK": "input",
-            "D": "input",
-            "Q": "output",
-            "SET": "input"
-          },
-          "connections": {
-            "CE": [ 72 ],
-            "CLK": [ 5 ],
-            "D": [ 176 ],
-            "Q": [ 153 ],
-            "SET": [ 34 ]
-          }
-        },
-        "_18_DFFSE_Q_30": {
-          "hide_name": 0,
-          "type": "DFFSE",
-          "parameters": {
-          },
-          "attributes": {
-            "module_not_derived": "00000000000000000000000000000001",
-            "src": "_build_fpga/led_test.v:54.5-60.8|/usr/bin/../share/yosys/gowin/cells_map.v:67.8-67.66"
+            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:67.8-67.66"
           },
           "port_directions": {
             "CE": "input",
@@ -23231,42 +23027,18 @@
             "CE": [ 72 ],
             "CLK": [ 5 ],
             "D": [ 240 ],
-            "Q": [ 238 ],
+            "Q": [ 236 ],
             "SET": [ 34 ]
           }
         },
-        "_18_DFFSE_Q_31": {
+        "_18_DFFSE_Q_29": {
           "hide_name": 0,
           "type": "DFFSE",
           "parameters": {
           },
           "attributes": {
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "_build_fpga/led_test.v:54.5-60.8|/usr/bin/../share/yosys/gowin/cells_map.v:67.8-67.66"
-          },
-          "port_directions": {
-            "CE": "input",
-            "CLK": "input",
-            "D": "input",
-            "Q": "output",
-            "SET": "input"
-          },
-          "connections": {
-            "CE": [ 72 ],
-            "CLK": [ 5 ],
-            "D": [ 201 ],
-            "Q": [ 188 ],
-            "SET": [ 34 ]
-          }
-        },
-        "_18_DFFSE_Q_32": {
-          "hide_name": 0,
-          "type": "DFFSE",
-          "parameters": {
-          },
-          "attributes": {
-            "module_not_derived": "00000000000000000000000000000001",
-            "src": "_build_fpga/led_test.v:54.5-60.8|/usr/bin/../share/yosys/gowin/cells_map.v:67.8-67.66"
+            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:67.8-67.66"
           },
           "port_directions": {
             "CE": "input",
@@ -23279,234 +23051,18 @@
             "CE": [ 72 ],
             "CLK": [ 5 ],
             "D": [ 241 ],
-            "Q": [ 189 ],
+            "Q": [ 237 ],
             "SET": [ 34 ]
           }
         },
-        "_18_DFFSE_Q_33": {
+        "_18_DFFSE_Q_3": {
           "hide_name": 0,
           "type": "DFFSE",
           "parameters": {
           },
           "attributes": {
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "_build_fpga/led_test.v:54.5-60.8|/usr/bin/../share/yosys/gowin/cells_map.v:67.8-67.66"
-          },
-          "port_directions": {
-            "CE": "input",
-            "CLK": "input",
-            "D": "input",
-            "Q": "output",
-            "SET": "input"
-          },
-          "connections": {
-            "CE": [ 72 ],
-            "CLK": [ 5 ],
-            "D": [ 242 ],
-            "Q": [ 239 ],
-            "SET": [ 34 ]
-          }
-        },
-        "_18_DFFSE_Q_34": {
-          "hide_name": 0,
-          "type": "DFFSE",
-          "parameters": {
-          },
-          "attributes": {
-            "module_not_derived": "00000000000000000000000000000001",
-            "src": "_build_fpga/led_test.v:54.5-60.8|/usr/bin/../share/yosys/gowin/cells_map.v:67.8-67.66"
-          },
-          "port_directions": {
-            "CE": "input",
-            "CLK": "input",
-            "D": "input",
-            "Q": "output",
-            "SET": "input"
-          },
-          "connections": {
-            "CE": [ 72 ],
-            "CLK": [ 5 ],
-            "D": [ 204 ],
-            "Q": [ 240 ],
-            "SET": [ 34 ]
-          }
-        },
-        "_18_DFFSE_Q_35": {
-          "hide_name": 0,
-          "type": "DFFSE",
-          "parameters": {
-          },
-          "attributes": {
-            "module_not_derived": "00000000000000000000000000000001",
-            "src": "_build_fpga/led_test.v:54.5-60.8|/usr/bin/../share/yosys/gowin/cells_map.v:67.8-67.66"
-          },
-          "port_directions": {
-            "CE": "input",
-            "CLK": "input",
-            "D": "input",
-            "Q": "output",
-            "SET": "input"
-          },
-          "connections": {
-            "CE": [ 72 ],
-            "CLK": [ 5 ],
-            "D": [ 206 ],
-            "Q": [ 192 ],
-            "SET": [ 34 ]
-          }
-        },
-        "_18_DFFSE_Q_36": {
-          "hide_name": 0,
-          "type": "DFFSE",
-          "parameters": {
-          },
-          "attributes": {
-            "module_not_derived": "00000000000000000000000000000001",
-            "src": "_build_fpga/led_test.v:54.5-60.8|/usr/bin/../share/yosys/gowin/cells_map.v:67.8-67.66"
-          },
-          "port_directions": {
-            "CE": "input",
-            "CLK": "input",
-            "D": "input",
-            "Q": "output",
-            "SET": "input"
-          },
-          "connections": {
-            "CE": [ 72 ],
-            "CLK": [ 5 ],
-            "D": [ 243 ],
-            "Q": [ 194 ],
-            "SET": [ 34 ]
-          }
-        },
-        "_18_DFFSE_Q_37": {
-          "hide_name": 0,
-          "type": "DFFSE",
-          "parameters": {
-          },
-          "attributes": {
-            "module_not_derived": "00000000000000000000000000000001",
-            "src": "_build_fpga/led_test.v:54.5-60.8|/usr/bin/../share/yosys/gowin/cells_map.v:67.8-67.66"
-          },
-          "port_directions": {
-            "CE": "input",
-            "CLK": "input",
-            "D": "input",
-            "Q": "output",
-            "SET": "input"
-          },
-          "connections": {
-            "CE": [ 72 ],
-            "CLK": [ 5 ],
-            "D": [ 244 ],
-            "Q": [ 241 ],
-            "SET": [ 34 ]
-          }
-        },
-        "_18_DFFSE_Q_38": {
-          "hide_name": 0,
-          "type": "DFFSE",
-          "parameters": {
-          },
-          "attributes": {
-            "module_not_derived": "00000000000000000000000000000001",
-            "src": "_build_fpga/led_test.v:54.5-60.8|/usr/bin/../share/yosys/gowin/cells_map.v:67.8-67.66"
-          },
-          "port_directions": {
-            "CE": "input",
-            "CLK": "input",
-            "D": "input",
-            "Q": "output",
-            "SET": "input"
-          },
-          "connections": {
-            "CE": [ 72 ],
-            "CLK": [ 5 ],
-            "D": [ 245 ],
-            "Q": [ 196 ],
-            "SET": [ 34 ]
-          }
-        },
-        "_18_DFFSE_Q_39": {
-          "hide_name": 0,
-          "type": "DFFSE",
-          "parameters": {
-          },
-          "attributes": {
-            "module_not_derived": "00000000000000000000000000000001",
-            "src": "_build_fpga/led_test.v:54.5-60.8|/usr/bin/../share/yosys/gowin/cells_map.v:67.8-67.66"
-          },
-          "port_directions": {
-            "CE": "input",
-            "CLK": "input",
-            "D": "input",
-            "Q": "output",
-            "SET": "input"
-          },
-          "connections": {
-            "CE": [ 72 ],
-            "CLK": [ 5 ],
-            "D": [ 208 ],
-            "Q": [ 242 ],
-            "SET": [ 34 ]
-          }
-        },
-        "_18_DFFSE_Q_4": {
-          "hide_name": 0,
-          "type": "DFFSE",
-          "parameters": {
-          },
-          "attributes": {
-            "module_not_derived": "00000000000000000000000000000001",
-            "src": "_build_fpga/led_test.v:54.5-60.8|/usr/bin/../share/yosys/gowin/cells_map.v:67.8-67.66"
-          },
-          "port_directions": {
-            "CE": "input",
-            "CLK": "input",
-            "D": "input",
-            "Q": "output",
-            "SET": "input"
-          },
-          "connections": {
-            "CE": [ 72 ],
-            "CLK": [ 5 ],
-            "D": [ 223 ],
-            "Q": [ 207 ],
-            "SET": [ 34 ]
-          }
-        },
-        "_18_DFFSE_Q_40": {
-          "hide_name": 0,
-          "type": "DFFSE",
-          "parameters": {
-          },
-          "attributes": {
-            "module_not_derived": "00000000000000000000000000000001",
-            "src": "_build_fpga/led_test.v:54.5-60.8|/usr/bin/../share/yosys/gowin/cells_map.v:67.8-67.66"
-          },
-          "port_directions": {
-            "CE": "input",
-            "CLK": "input",
-            "D": "input",
-            "Q": "output",
-            "SET": "input"
-          },
-          "connections": {
-            "CE": [ 72 ],
-            "CLK": [ 5 ],
-            "D": [ 210 ],
-            "Q": [ 200 ],
-            "SET": [ 34 ]
-          }
-        },
-        "_18_DFFSE_Q_41": {
-          "hide_name": 0,
-          "type": "DFFSE",
-          "parameters": {
-          },
-          "attributes": {
-            "module_not_derived": "00000000000000000000000000000001",
-            "src": "_build_fpga/led_test.v:54.5-60.8|/usr/bin/../share/yosys/gowin/cells_map.v:67.8-67.66"
+            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:67.8-67.66"
           },
           "port_directions": {
             "CE": "input",
@@ -23519,18 +23075,258 @@
             "CE": [ 72 ],
             "CLK": [ 5 ],
             "D": [ 213 ],
-            "Q": [ 243 ],
+            "Q": [ 210 ],
             "SET": [ 34 ]
           }
         },
-        "_18_DFFSE_Q_42": {
+        "_18_DFFSE_Q_30": {
           "hide_name": 0,
           "type": "DFFSE",
           "parameters": {
           },
           "attributes": {
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "_build_fpga/led_test.v:54.5-60.8|/usr/bin/../share/yosys/gowin/cells_map.v:67.8-67.66"
+            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:67.8-67.66"
+          },
+          "port_directions": {
+            "CE": "input",
+            "CLK": "input",
+            "D": "input",
+            "Q": "output",
+            "SET": "input"
+          },
+          "connections": {
+            "CE": [ 72 ],
+            "CLK": [ 5 ],
+            "D": [ 242 ],
+            "Q": [ 238 ],
+            "SET": [ 34 ]
+          }
+        },
+        "_18_DFFSE_Q_31": {
+          "hide_name": 0,
+          "type": "DFFSE",
+          "parameters": {
+          },
+          "attributes": {
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:67.8-67.66"
+          },
+          "port_directions": {
+            "CE": "input",
+            "CLK": "input",
+            "D": "input",
+            "Q": "output",
+            "SET": "input"
+          },
+          "connections": {
+            "CE": [ 72 ],
+            "CLK": [ 5 ],
+            "D": [ 196 ],
+            "Q": [ 239 ],
+            "SET": [ 34 ]
+          }
+        },
+        "_18_DFFSE_Q_32": {
+          "hide_name": 0,
+          "type": "DFFSE",
+          "parameters": {
+          },
+          "attributes": {
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:67.8-67.66"
+          },
+          "port_directions": {
+            "CE": "input",
+            "CLK": "input",
+            "D": "input",
+            "Q": "output",
+            "SET": "input"
+          },
+          "connections": {
+            "CE": [ 72 ],
+            "CLK": [ 5 ],
+            "D": [ 243 ],
+            "Q": [ 240 ],
+            "SET": [ 34 ]
+          }
+        },
+        "_18_DFFSE_Q_33": {
+          "hide_name": 0,
+          "type": "DFFSE",
+          "parameters": {
+          },
+          "attributes": {
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:67.8-67.66"
+          },
+          "port_directions": {
+            "CE": "input",
+            "CLK": "input",
+            "D": "input",
+            "Q": "output",
+            "SET": "input"
+          },
+          "connections": {
+            "CE": [ 72 ],
+            "CLK": [ 5 ],
+            "D": [ 199 ],
+            "Q": [ 241 ],
+            "SET": [ 34 ]
+          }
+        },
+        "_18_DFFSE_Q_34": {
+          "hide_name": 0,
+          "type": "DFFSE",
+          "parameters": {
+          },
+          "attributes": {
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:67.8-67.66"
+          },
+          "port_directions": {
+            "CE": "input",
+            "CLK": "input",
+            "D": "input",
+            "Q": "output",
+            "SET": "input"
+          },
+          "connections": {
+            "CE": [ 72 ],
+            "CLK": [ 5 ],
+            "D": [ 201 ],
+            "Q": [ 242 ],
+            "SET": [ 34 ]
+          }
+        },
+        "_18_DFFSE_Q_35": {
+          "hide_name": 0,
+          "type": "DFFSE",
+          "parameters": {
+          },
+          "attributes": {
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:67.8-67.66"
+          },
+          "port_directions": {
+            "CE": "input",
+            "CLK": "input",
+            "D": "input",
+            "Q": "output",
+            "SET": "input"
+          },
+          "connections": {
+            "CE": [ 72 ],
+            "CLK": [ 5 ],
+            "D": [ 205 ],
+            "Q": [ 190 ],
+            "SET": [ 34 ]
+          }
+        },
+        "_18_DFFSE_Q_36": {
+          "hide_name": 0,
+          "type": "DFFSE",
+          "parameters": {
+          },
+          "attributes": {
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:67.8-67.66"
+          },
+          "port_directions": {
+            "CE": "input",
+            "CLK": "input",
+            "D": "input",
+            "Q": "output",
+            "SET": "input"
+          },
+          "connections": {
+            "CE": [ 72 ],
+            "CLK": [ 5 ],
+            "D": [ 207 ],
+            "Q": [ 191 ],
+            "SET": [ 34 ]
+          }
+        },
+        "_18_DFFSE_Q_37": {
+          "hide_name": 0,
+          "type": "DFFSE",
+          "parameters": {
+          },
+          "attributes": {
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:67.8-67.66"
+          },
+          "port_directions": {
+            "CE": "input",
+            "CLK": "input",
+            "D": "input",
+            "Q": "output",
+            "SET": "input"
+          },
+          "connections": {
+            "CE": [ 72 ],
+            "CLK": [ 5 ],
+            "D": [ 209 ],
+            "Q": [ 243 ],
+            "SET": [ 34 ]
+          }
+        },
+        "_18_DFFSE_Q_38": {
+          "hide_name": 0,
+          "type": "DFFSE",
+          "parameters": {
+          },
+          "attributes": {
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:67.8-67.66"
+          },
+          "port_directions": {
+            "CE": "input",
+            "CLK": "input",
+            "D": "input",
+            "Q": "output",
+            "SET": "input"
+          },
+          "connections": {
+            "CE": [ 72 ],
+            "CLK": [ 5 ],
+            "D": [ 220 ],
+            "Q": [ 195 ],
+            "SET": [ 34 ]
+          }
+        },
+        "_18_DFFSE_Q_39": {
+          "hide_name": 0,
+          "type": "DFFSE",
+          "parameters": {
+          },
+          "attributes": {
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:67.8-67.66"
+          },
+          "port_directions": {
+            "CE": "input",
+            "CLK": "input",
+            "D": "input",
+            "Q": "output",
+            "SET": "input"
+          },
+          "connections": {
+            "CE": [ 72 ],
+            "CLK": [ 5 ],
+            "D": [ 203 ],
+            "Q": [ 197 ],
+            "SET": [ 34 ]
+          }
+        },
+        "_18_DFFSE_Q_4": {
+          "hide_name": 0,
+          "type": "DFFSE",
+          "parameters": {
+          },
+          "attributes": {
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:67.8-67.66"
           },
           "port_directions": {
             "CE": "input",
@@ -23547,14 +23343,14 @@
             "SET": [ 34 ]
           }
         },
-        "_18_DFFSE_Q_43": {
+        "_18_DFFSE_Q_40": {
           "hide_name": 0,
           "type": "DFFSE",
           "parameters": {
           },
           "attributes": {
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "_build_fpga/led_test.v:54.5-60.8|/usr/bin/../share/yosys/gowin/cells_map.v:67.8-67.66"
+            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:67.8-67.66"
           },
           "port_directions": {
             "CE": "input",
@@ -23566,19 +23362,43 @@
           "connections": {
             "CE": [ 72 ],
             "CLK": [ 5 ],
-            "D": [ 217 ],
-            "Q": [ 245 ],
+            "D": [ 244 ],
+            "Q": [ 200 ],
             "SET": [ 34 ]
           }
         },
-        "_18_DFFSE_Q_44": {
+        "_18_DFFSE_Q_41": {
           "hide_name": 0,
           "type": "DFFSE",
           "parameters": {
           },
           "attributes": {
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "_build_fpga/led_test.v:54.5-60.8|/usr/bin/../share/yosys/gowin/cells_map.v:67.8-67.66"
+            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:67.8-67.66"
+          },
+          "port_directions": {
+            "CE": "input",
+            "CLK": "input",
+            "D": "input",
+            "Q": "output",
+            "SET": "input"
+          },
+          "connections": {
+            "CE": [ 72 ],
+            "CLK": [ 5 ],
+            "D": [ 245 ],
+            "Q": [ 204 ],
+            "SET": [ 34 ]
+          }
+        },
+        "_18_DFFSE_Q_42": {
+          "hide_name": 0,
+          "type": "DFFSE",
+          "parameters": {
+          },
+          "attributes": {
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:67.8-67.66"
           },
           "port_directions": {
             "CE": "input",
@@ -23591,7 +23411,7 @@
             "CE": [ 72 ],
             "CLK": [ 5 ],
             "D": [ 246 ],
-            "Q": [ 203 ],
+            "Q": [ 206 ],
             "SET": [ 34 ]
           }
         },
@@ -23602,7 +23422,79 @@
           },
           "attributes": {
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "_build_fpga/led_test.v:54.5-60.8|/usr/bin/../share/yosys/gowin/cells_map.v:67.8-67.66"
+            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:67.8-67.66"
+          },
+          "port_directions": {
+            "CE": "input",
+            "CLK": "input",
+            "D": "input",
+            "Q": "output",
+            "SET": "input"
+          },
+          "connections": {
+            "CE": [ 72 ],
+            "CLK": [ 5 ],
+            "D": [ 221 ],
+            "Q": [ 245 ],
+            "SET": [ 34 ]
+          }
+        },
+        "_18_DFFSE_Q_6": {
+          "hide_name": 0,
+          "type": "DFFSE",
+          "parameters": {
+          },
+          "attributes": {
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:67.8-67.66"
+          },
+          "port_directions": {
+            "CE": "input",
+            "CLK": "input",
+            "D": "input",
+            "Q": "output",
+            "SET": "input"
+          },
+          "connections": {
+            "CE": [ 72 ],
+            "CLK": [ 5 ],
+            "D": [ 216 ],
+            "Q": [ 246 ],
+            "SET": [ 34 ]
+          }
+        },
+        "_18_DFFSE_Q_7": {
+          "hide_name": 0,
+          "type": "DFFSE",
+          "parameters": {
+          },
+          "attributes": {
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:67.8-67.66"
+          },
+          "port_directions": {
+            "CE": "input",
+            "CLK": "input",
+            "D": "input",
+            "Q": "output",
+            "SET": "input"
+          },
+          "connections": {
+            "CE": [ 72 ],
+            "CLK": [ 5 ],
+            "D": [ 223 ],
+            "Q": [ 219 ],
+            "SET": [ 34 ]
+          }
+        },
+        "_18_DFFSE_Q_8": {
+          "hide_name": 0,
+          "type": "DFFSE",
+          "parameters": {
+          },
+          "attributes": {
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:67.8-67.66"
           },
           "port_directions": {
             "CE": "input",
@@ -23615,79 +23507,7 @@
             "CE": [ 72 ],
             "CLK": [ 5 ],
             "D": [ 225 ],
-            "Q": [ 246 ],
-            "SET": [ 34 ]
-          }
-        },
-        "_18_DFFSE_Q_6": {
-          "hide_name": 0,
-          "type": "DFFSE",
-          "parameters": {
-          },
-          "attributes": {
-            "module_not_derived": "00000000000000000000000000000001",
-            "src": "_build_fpga/led_test.v:54.5-60.8|/usr/bin/../share/yosys/gowin/cells_map.v:67.8-67.66"
-          },
-          "port_directions": {
-            "CE": "input",
-            "CLK": "input",
-            "D": "input",
-            "Q": "output",
-            "SET": "input"
-          },
-          "connections": {
-            "CE": [ 72 ],
-            "CLK": [ 5 ],
-            "D": [ 227 ],
-            "Q": [ 211 ],
-            "SET": [ 34 ]
-          }
-        },
-        "_18_DFFSE_Q_7": {
-          "hide_name": 0,
-          "type": "DFFSE",
-          "parameters": {
-          },
-          "attributes": {
-            "module_not_derived": "00000000000000000000000000000001",
-            "src": "_build_fpga/led_test.v:54.5-60.8|/usr/bin/../share/yosys/gowin/cells_map.v:67.8-67.66"
-          },
-          "port_directions": {
-            "CE": "input",
-            "CLK": "input",
-            "D": "input",
-            "Q": "output",
-            "SET": "input"
-          },
-          "connections": {
-            "CE": [ 72 ],
-            "CLK": [ 5 ],
-            "D": [ 229 ],
-            "Q": [ 212 ],
-            "SET": [ 34 ]
-          }
-        },
-        "_18_DFFSE_Q_8": {
-          "hide_name": 0,
-          "type": "DFFSE",
-          "parameters": {
-          },
-          "attributes": {
-            "module_not_derived": "00000000000000000000000000000001",
-            "src": "_build_fpga/led_test.v:54.5-60.8|/usr/bin/../share/yosys/gowin/cells_map.v:67.8-67.66"
-          },
-          "port_directions": {
-            "CE": "input",
-            "CLK": "input",
-            "D": "input",
-            "Q": "output",
-            "SET": "input"
-          },
-          "connections": {
-            "CE": [ 72 ],
-            "CLK": [ 5 ],
-            "D": [ 160 ],
-            "Q": [ 214 ],
+            "Q": [ 232 ],
             "SET": [ 34 ]
           }
         },
@@ -23698,7 +23518,7 @@
           },
           "attributes": {
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "_build_fpga/led_test.v:54.5-60.8|/usr/bin/../share/yosys/gowin/cells_map.v:67.8-67.66"
+            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:67.8-67.66"
           },
           "port_directions": {
             "CE": "input",
@@ -23710,8 +23530,8 @@
           "connections": {
             "CE": [ 72 ],
             "CLK": [ 5 ],
-            "D": [ 162 ],
-            "Q": [ 216 ],
+            "D": [ 155 ],
+            "Q": [ 202 ],
             "SET": [ 34 ]
           }
         },
@@ -23722,7 +23542,7 @@
           },
           "attributes": {
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "_build_fpga/led_test.v:101.5-107.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56"
+            "src": "_build_fpga/led_test.v:126.5-132.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56"
           },
           "port_directions": {
             "CE": "input",
@@ -23744,7 +23564,7 @@
           },
           "attributes": {
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "_build_fpga/led_test.v:101.5-107.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56"
+            "src": "_build_fpga/led_test.v:126.5-132.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56"
           },
           "port_directions": {
             "CE": "input",
@@ -23800,118 +23620,6 @@
             "I0": [ 254 ]
           }
         },
-        "_35_DFFE_Q_1_D_MUX2_LUT5_O_I1_LUT4_F": {
-          "hide_name": 0,
-          "type": "LUT4",
-          "parameters": {
-            "INIT": "1100101010101010"
-          },
-          "attributes": {
-            "module_not_derived": "00000000000000000000000000000001",
-            "src": "/usr/bin/../share/yosys/gowin/cells_map.v:153.41-153.66|/usr/bin/../share/yosys/gowin/cells_map.v:147.23-148.48"
-          },
-          "port_directions": {
-            "F": "output",
-            "I0": "input",
-            "I1": "input",
-            "I2": "input",
-            "I3": "input"
-          },
-          "connections": {
-            "F": [ 252 ],
-            "I0": [ 254 ],
-            "I1": [ 166 ],
-            "I2": [ 255 ],
-            "I3": [ 64 ]
-          }
-        },
-        "_35_DFFE_Q_1_D_MUX2_LUT5_O_S0_LUT2_F": {
-          "hide_name": 0,
-          "type": "LUT2",
-          "parameters": {
-            "INIT": "1000"
-          },
-          "attributes": {
-            "module_not_derived": "00000000000000000000000000000001",
-            "src": "/usr/bin/../share/yosys/gowin/cells_map.v:139.23-140.26"
-          },
-          "port_directions": {
-            "F": "output",
-            "I0": "input",
-            "I1": "input"
-          },
-          "connections": {
-            "F": [ 255 ],
-            "I0": [ 61 ],
-            "I1": [ 63 ]
-          }
-        },
-        "_35_DFFE_Q_1_D_MUX2_LUT5_O_S0_MUX2_LUT5_O": {
-          "hide_name": 0,
-          "type": "MUX2_LUT5",
-          "parameters": {
-          },
-          "attributes": {
-            "module_not_derived": "00000000000000000000000000000001",
-            "src": "/usr/bin/../share/yosys/gowin/cells_map.v:154.14-154.54"
-          },
-          "port_directions": {
-            "I0": "input",
-            "I1": "input",
-            "O": "output",
-            "S0": "input"
-          },
-          "connections": {
-            "I0": [ 256 ],
-            "I1": [ 257 ],
-            "O": [ 253 ],
-            "S0": [ 62 ]
-          }
-        },
-        "_35_DFFE_Q_1_D_MUX2_LUT5_O_S0_MUX2_LUT5_O_I0_LUT4_F": {
-          "hide_name": 0,
-          "type": "LUT4",
-          "parameters": {
-            "INIT": "0000000000000001"
-          },
-          "attributes": {
-            "module_not_derived": "00000000000000000000000000000001",
-            "src": "/usr/bin/../share/yosys/gowin/cells_map.v:152.41-152.66|/usr/bin/../share/yosys/gowin/cells_map.v:147.23-148.48"
-          },
-          "port_directions": {
-            "F": "output",
-            "I0": "input",
-            "I1": "input",
-            "I2": "input",
-            "I3": "input"
-          },
-          "connections": {
-            "F": [ 256 ],
-            "I0": [ 70 ],
-            "I1": [ 57 ],
-            "I2": [ 58 ],
-            "I3": [ 60 ]
-          }
-        },
-        "_35_DFFE_Q_1_D_MUX2_LUT5_O_S0_MUX2_LUT5_O_I1_LUT1_F": {
-          "hide_name": 0,
-          "type": "LUT1",
-          "parameters": {
-            "INIT": "00"
-          },
-          "attributes": {
-            "module_not_derived": "00000000000000000000000000000001",
-            "src": "/usr/bin/../share/yosys/gowin/cells_map.v:153.41-153.66|/usr/bin/../share/yosys/gowin/cells_map.v:147.23-148.48"
-          },
-          "port_directions": {
-            "F": "output",
-            "I0": "input"
-          },
-          "connections": {
-            "F": [ 257 ],
-            "I0": [ 34 ]
-          }
-        },
         "_35_DFFE_Q_2": {
           "hide_name": 0,
           "type": "DFFE",
@@ -23919,7 +23627,7 @@
           },
           "attributes": {
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "_build_fpga/led_test.v:101.5-107.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56"
+            "src": "_build_fpga/led_test.v:126.5-132.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56"
           },
           "port_directions": {
             "CE": "input",
@@ -23930,7 +23638,7 @@
           "connections": {
             "CE": [ 55 ],
             "CLK": [ 5 ],
-            "D": [ 258 ],
+            "D": [ 255 ],
             "Q": [ 254 ]
           }
         },
@@ -23950,9 +23658,9 @@
             "S0": "input"
           },
           "connections": {
-            "I0": [ 259 ],
-            "I1": [ 260 ],
-            "O": [ 258 ],
+            "I0": [ 256 ],
+            "I1": [ 257 ],
+            "O": [ 255 ],
             "S0": [ 253 ]
           }
         },
@@ -23971,33 +23679,8 @@
             "I0": "input"
           },
           "connections": {
-            "F": [ 259 ],
-            "I0": [ 261 ]
-          }
-        },
-        "_35_DFFE_Q_2_D_MUX2_LUT5_O_I1_LUT4_F": {
-          "hide_name": 0,
-          "type": "LUT4",
-          "parameters": {
-            "INIT": "1010110011001100"
-          },
-          "attributes": {
-            "module_not_derived": "00000000000000000000000000000001",
-            "src": "/usr/bin/../share/yosys/gowin/cells_map.v:153.41-153.66|/usr/bin/../share/yosys/gowin/cells_map.v:147.23-148.48"
-          },
-          "port_directions": {
-            "F": "output",
-            "I0": "input",
-            "I1": "input",
-            "I2": "input",
-            "I3": "input"
-          },
-          "connections": {
-            "F": [ 260 ],
-            "I0": [ 232 ],
-            "I1": [ 261 ],
-            "I2": [ 255 ],
-            "I3": [ 64 ]
+            "F": [ 256 ],
+            "I0": [ 258 ]
           }
         },
         "_35_DFFE_Q_3": {
@@ -24007,7 +23690,7 @@
           },
           "attributes": {
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "_build_fpga/led_test.v:101.5-107.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56"
+            "src": "_build_fpga/led_test.v:126.5-132.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56"
           },
           "port_directions": {
             "CE": "input",
@@ -24018,8 +23701,8 @@
           "connections": {
             "CE": [ 55 ],
             "CLK": [ 5 ],
-            "D": [ 262 ],
-            "Q": [ 261 ]
+            "D": [ 259 ],
+            "Q": [ 258 ]
           }
         },
         "_35_DFFE_Q_3_D_MUX2_LUT5_O": {
@@ -24038,9 +23721,9 @@
             "S0": "input"
           },
           "connections": {
-            "I0": [ 263 ],
-            "I1": [ 264 ],
-            "O": [ 262 ],
+            "I0": [ 260 ],
+            "I1": [ 261 ],
+            "O": [ 259 ],
             "S0": [ 253 ]
           }
         },
@@ -24059,33 +23742,8 @@
             "I0": "input"
           },
           "connections": {
-            "F": [ 263 ],
-            "I0": [ 265 ]
-          }
-        },
-        "_35_DFFE_Q_3_D_MUX2_LUT5_O_I1_LUT4_F": {
-          "hide_name": 0,
-          "type": "LUT4",
-          "parameters": {
-            "INIT": "1100101010101010"
-          },
-          "attributes": {
-            "module_not_derived": "00000000000000000000000000000001",
-            "src": "/usr/bin/../share/yosys/gowin/cells_map.v:153.41-153.66|/usr/bin/../share/yosys/gowin/cells_map.v:147.23-148.48"
-          },
-          "port_directions": {
-            "F": "output",
-            "I0": "input",
-            "I1": "input",
-            "I2": "input",
-            "I3": "input"
-          },
-          "connections": {
-            "F": [ 264 ],
-            "I0": [ 265 ],
-            "I1": [ 199 ],
-            "I2": [ 255 ],
-            "I3": [ 64 ]
+            "F": [ 260 ],
+            "I0": [ 262 ]
           }
         },
         "_35_DFFE_Q_4": {
@@ -24095,7 +23753,7 @@
           },
           "attributes": {
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "_build_fpga/led_test.v:101.5-107.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56"
+            "src": "_build_fpga/led_test.v:126.5-132.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56"
           },
           "port_directions": {
             "CE": "input",
@@ -24106,8 +23764,8 @@
           "connections": {
             "CE": [ 55 ],
             "CLK": [ 5 ],
-            "D": [ 266 ],
-            "Q": [ 265 ]
+            "D": [ 263 ],
+            "Q": [ 262 ]
           }
         },
         "_35_DFFE_Q_4_D_MUX2_LUT5_O": {
@@ -24126,9 +23784,9 @@
             "S0": "input"
           },
           "connections": {
-            "I0": [ 267 ],
-            "I1": [ 268 ],
-            "O": [ 266 ],
+            "I0": [ 264 ],
+            "I1": [ 265 ],
+            "O": [ 263 ],
             "S0": [ 253 ]
           }
         },
@@ -24147,33 +23805,8 @@
             "I0": "input"
           },
           "connections": {
-            "F": [ 267 ],
-            "I0": [ 269 ]
-          }
-        },
-        "_35_DFFE_Q_4_D_MUX2_LUT5_O_I1_LUT4_F": {
-          "hide_name": 0,
-          "type": "LUT4",
-          "parameters": {
-            "INIT": "1100101010101010"
-          },
-          "attributes": {
-            "module_not_derived": "00000000000000000000000000000001",
-            "src": "/usr/bin/../share/yosys/gowin/cells_map.v:153.41-153.66|/usr/bin/../share/yosys/gowin/cells_map.v:147.23-148.48"
-          },
-          "port_directions": {
-            "F": "output",
-            "I0": "input",
-            "I1": "input",
-            "I2": "input",
-            "I3": "input"
-          },
-          "connections": {
-            "F": [ 268 ],
-            "I0": [ 269 ],
-            "I1": [ 151 ],
-            "I2": [ 255 ],
-            "I3": [ 64 ]
+            "F": [ 264 ],
+            "I0": [ 266 ]
           }
         },
         "_35_DFFE_Q_5": {
@@ -24183,7 +23816,7 @@
           },
           "attributes": {
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "_build_fpga/led_test.v:101.5-107.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56"
+            "src": "_build_fpga/led_test.v:126.5-132.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56"
           },
           "port_directions": {
             "CE": "input",
@@ -24194,8 +23827,8 @@
           "connections": {
             "CE": [ 55 ],
             "CLK": [ 5 ],
-            "D": [ 270 ],
-            "Q": [ 269 ]
+            "D": [ 267 ],
+            "Q": [ 266 ]
           }
         },
         "_35_DFFE_Q_5_D_MUX2_LUT5_O": {
@@ -24214,9 +23847,9 @@
             "S0": "input"
           },
           "connections": {
-            "I0": [ 271 ],
-            "I1": [ 272 ],
-            "O": [ 270 ],
+            "I0": [ 268 ],
+            "I1": [ 269 ],
+            "O": [ 267 ],
             "S0": [ 253 ]
           }
         },
@@ -24235,33 +23868,8 @@
             "I0": "input"
           },
           "connections": {
-            "F": [ 271 ],
-            "I0": [ 273 ]
-          }
-        },
-        "_35_DFFE_Q_5_D_MUX2_LUT5_O_I1_LUT4_F": {
-          "hide_name": 0,
-          "type": "LUT4",
-          "parameters": {
-            "INIT": "1100101010101010"
-          },
-          "attributes": {
-            "module_not_derived": "00000000000000000000000000000001",
-            "src": "/usr/bin/../share/yosys/gowin/cells_map.v:153.41-153.66|/usr/bin/../share/yosys/gowin/cells_map.v:147.23-148.48"
-          },
-          "port_directions": {
-            "F": "output",
-            "I0": "input",
-            "I1": "input",
-            "I2": "input",
-            "I3": "input"
-          },
-          "connections": {
-            "F": [ 272 ],
-            "I0": [ 273 ],
-            "I1": [ 153 ],
-            "I2": [ 255 ],
-            "I3": [ 64 ]
+            "F": [ 268 ],
+            "I0": [ 270 ]
           }
         },
         "_35_DFFE_Q_6": {
@@ -24271,7 +23879,7 @@
           },
           "attributes": {
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "_build_fpga/led_test.v:101.5-107.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56"
+            "src": "_build_fpga/led_test.v:126.5-132.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56"
           },
           "port_directions": {
             "CE": "input",
@@ -24282,8 +23890,8 @@
           "connections": {
             "CE": [ 55 ],
             "CLK": [ 5 ],
-            "D": [ 274 ],
-            "Q": [ 273 ]
+            "D": [ 271 ],
+            "Q": [ 270 ]
           }
         },
         "_35_DFFE_Q_6_D_MUX2_LUT5_O": {
@@ -24302,9 +23910,9 @@
             "S0": "input"
           },
           "connections": {
-            "I0": [ 275 ],
-            "I1": [ 276 ],
-            "O": [ 274 ],
+            "I0": [ 272 ],
+            "I1": [ 273 ],
+            "O": [ 271 ],
             "S0": [ 253 ]
           }
         },
@@ -24323,33 +23931,8 @@
             "I0": "input"
           },
           "connections": {
-            "F": [ 275 ],
-            "I0": [ 277 ]
-          }
-        },
-        "_35_DFFE_Q_6_D_MUX2_LUT5_O_I1_LUT4_F": {
-          "hide_name": 0,
-          "type": "LUT4",
-          "parameters": {
-            "INIT": "1010110011001100"
-          },
-          "attributes": {
-            "module_not_derived": "00000000000000000000000000000001",
-            "src": "/usr/bin/../share/yosys/gowin/cells_map.v:153.41-153.66|/usr/bin/../share/yosys/gowin/cells_map.v:147.23-148.48"
-          },
-          "port_directions": {
-            "F": "output",
-            "I0": "input",
-            "I1": "input",
-            "I2": "input",
-            "I3": "input"
-          },
-          "connections": {
-            "F": [ 276 ],
-            "I0": [ 218 ],
-            "I1": [ 277 ],
-            "I2": [ 255 ],
-            "I3": [ 64 ]
+            "F": [ 272 ],
+            "I0": [ 274 ]
           }
         },
         "_35_DFFE_Q_7": {
@@ -24359,7 +23942,7 @@
           },
           "attributes": {
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "_build_fpga/led_test.v:101.5-107.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56"
+            "src": "_build_fpga/led_test.v:126.5-132.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56"
           },
           "port_directions": {
             "CE": "input",
@@ -24370,8 +23953,8 @@
           "connections": {
             "CE": [ 55 ],
             "CLK": [ 5 ],
-            "D": [ 278 ],
-            "Q": [ 277 ]
+            "D": [ 275 ],
+            "Q": [ 274 ]
           }
         },
         "_35_DFFE_Q_7_D_MUX2_LUT5_O": {
@@ -24390,9 +23973,9 @@
             "S0": "input"
           },
           "connections": {
-            "I0": [ 279 ],
-            "I1": [ 280 ],
-            "O": [ 278 ],
+            "I0": [ 276 ],
+            "I1": [ 277 ],
+            "O": [ 275 ],
             "S0": [ 253 ]
           }
         },
@@ -24411,33 +23994,8 @@
             "I0": "input"
           },
           "connections": {
-            "F": [ 279 ],
+            "F": [ 276 ],
             "I0": [ 248 ]
-          }
-        },
-        "_35_DFFE_Q_7_D_MUX2_LUT5_O_I1_LUT4_F": {
-          "hide_name": 0,
-          "type": "LUT4",
-          "parameters": {
-            "INIT": "1100101010101010"
-          },
-          "attributes": {
-            "module_not_derived": "00000000000000000000000000000001",
-            "src": "/usr/bin/../share/yosys/gowin/cells_map.v:153.41-153.66|/usr/bin/../share/yosys/gowin/cells_map.v:147.23-148.48"
-          },
-          "port_directions": {
-            "F": "output",
-            "I0": "input",
-            "I1": "input",
-            "I2": "input",
-            "I3": "input"
-          },
-          "connections": {
-            "F": [ 280 ],
-            "I0": [ 248 ],
-            "I1": [ 168 ],
-            "I2": [ 255 ],
-            "I3": [ 64 ]
           }
         },
         "_35_DFFE_Q_D_MUX2_LUT5_O": {
@@ -24456,8 +24014,8 @@
             "S0": "input"
           },
           "connections": {
-            "I0": [ 281 ],
-            "I1": [ 282 ],
+            "I0": [ 278 ],
+            "I1": [ 279 ],
             "O": [ 247 ],
             "S0": [ 64 ]
           }
@@ -24477,33 +24035,8 @@
             "I0": "input"
           },
           "connections": {
-            "F": [ 281 ],
+            "F": [ 278 ],
             "I0": [ 34 ]
-          }
-        },
-        "_35_DFFE_Q_D_MUX2_LUT5_O_I1_LUT4_F": {
-          "hide_name": 0,
-          "type": "LUT4",
-          "parameters": {
-            "INIT": "1110111111111111"
-          },
-          "attributes": {
-            "module_not_derived": "00000000000000000000000000000001",
-            "src": "/usr/bin/../share/yosys/gowin/cells_map.v:153.41-153.66|/usr/bin/../share/yosys/gowin/cells_map.v:147.23-148.48"
-          },
-          "port_directions": {
-            "F": "output",
-            "I0": "input",
-            "I1": "input",
-            "I2": "input",
-            "I3": "input"
-          },
-          "connections": {
-            "F": [ 282 ],
-            "I0": [ 220 ],
-            "I1": [ 70 ],
-            "I2": [ 56 ],
-            "I3": [ 59 ]
           }
         },
         "_39_GND_G": {
@@ -24539,14 +24072,481 @@
             "I0": [ 34 ]
           }
         },
-        "_43_DFFRE_Q": {
+        "_41_DFFSE_Q": {
+          "hide_name": 0,
+          "type": "DFFSE",
+          "parameters": {
+          },
+          "attributes": {
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:67.8-67.66"
+          },
+          "port_directions": {
+            "CE": "input",
+            "CLK": "input",
+            "D": "input",
+            "Q": "output",
+            "SET": "input"
+          },
+          "connections": {
+            "CE": [ 72 ],
+            "CLK": [ 5 ],
+            "D": [ 176 ],
+            "Q": [ 188 ],
+            "SET": [ 34 ]
+          }
+        },
+        "_41_LUT4_I0": {
+          "hide_name": 0,
+          "type": "LUT4",
+          "parameters": {
+            "INIT": "1010110011001100"
+          },
+          "attributes": {
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/usr/bin/../share/yosys/gowin/cells_map.v:153.41-153.66|/usr/bin/../share/yosys/gowin/cells_map.v:147.23-148.48"
+          },
+          "port_directions": {
+            "F": "output",
+            "I0": "input",
+            "I1": "input",
+            "I2": "input",
+            "I3": "input"
+          },
+          "connections": {
+            "F": [ 252 ],
+            "I0": [ 188 ],
+            "I1": [ 254 ],
+            "I2": [ 280 ],
+            "I3": [ 64 ]
+          }
+        },
+        "_42_DFFE_Q": {
+          "hide_name": 0,
+          "type": "DFFE",
+          "parameters": {
+          },
+          "attributes": {
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56"
+          },
+          "port_directions": {
+            "CE": "input",
+            "CLK": "input",
+            "D": "input",
+            "Q": "output"
+          },
+          "connections": {
+            "CE": [ 72 ],
+            "CLK": [ 5 ],
+            "D": [ 173 ],
+            "Q": [ 174 ]
+          }
+        },
+        "_42_LUT4_I0": {
+          "hide_name": 0,
+          "type": "LUT4",
+          "parameters": {
+            "INIT": "1010110011001100"
+          },
+          "attributes": {
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/usr/bin/../share/yosys/gowin/cells_map.v:153.41-153.66|/usr/bin/../share/yosys/gowin/cells_map.v:147.23-148.48"
+          },
+          "port_directions": {
+            "F": "output",
+            "I0": "input",
+            "I1": "input",
+            "I2": "input",
+            "I3": "input"
+          },
+          "connections": {
+            "F": [ 257 ],
+            "I0": [ 174 ],
+            "I1": [ 258 ],
+            "I2": [ 280 ],
+            "I3": [ 64 ]
+          }
+        },
+        "_43_DFFE_Q": {
+          "hide_name": 0,
+          "type": "DFFE",
+          "parameters": {
+          },
+          "attributes": {
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56"
+          },
+          "port_directions": {
+            "CE": "input",
+            "CLK": "input",
+            "D": "input",
+            "Q": "output"
+          },
+          "connections": {
+            "CE": [ 72 ],
+            "CLK": [ 5 ],
+            "D": [ 171 ],
+            "Q": [ 217 ]
+          }
+        },
+        "_43_LUT4_I0": {
+          "hide_name": 0,
+          "type": "LUT4",
+          "parameters": {
+            "INIT": "1010110011001100"
+          },
+          "attributes": {
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/usr/bin/../share/yosys/gowin/cells_map.v:153.41-153.66|/usr/bin/../share/yosys/gowin/cells_map.v:147.23-148.48"
+          },
+          "port_directions": {
+            "F": "output",
+            "I0": "input",
+            "I1": "input",
+            "I2": "input",
+            "I3": "input"
+          },
+          "connections": {
+            "F": [ 261 ],
+            "I0": [ 217 ],
+            "I1": [ 262 ],
+            "I2": [ 280 ],
+            "I3": [ 64 ]
+          }
+        },
+        "_44_DFFE_Q": {
+          "hide_name": 0,
+          "type": "DFFE",
+          "parameters": {
+          },
+          "attributes": {
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56"
+          },
+          "port_directions": {
+            "CE": "input",
+            "CLK": "input",
+            "D": "input",
+            "Q": "output"
+          },
+          "connections": {
+            "CE": [ 72 ],
+            "CLK": [ 5 ],
+            "D": [ 230 ],
+            "Q": [ 153 ]
+          }
+        },
+        "_44_LUT4_I1": {
+          "hide_name": 0,
+          "type": "LUT4",
+          "parameters": {
+            "INIT": "1100101010101010"
+          },
+          "attributes": {
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/usr/bin/../share/yosys/gowin/cells_map.v:153.41-153.66|/usr/bin/../share/yosys/gowin/cells_map.v:147.23-148.48"
+          },
+          "port_directions": {
+            "F": "output",
+            "I0": "input",
+            "I1": "input",
+            "I2": "input",
+            "I3": "input"
+          },
+          "connections": {
+            "F": [ 265 ],
+            "I0": [ 266 ],
+            "I1": [ 153 ],
+            "I2": [ 280 ],
+            "I3": [ 64 ]
+          }
+        },
+        "_45_DFFE_Q": {
+          "hide_name": 0,
+          "type": "DFFE",
+          "parameters": {
+          },
+          "attributes": {
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56"
+          },
+          "port_directions": {
+            "CE": "input",
+            "CLK": "input",
+            "D": "input",
+            "Q": "output"
+          },
+          "connections": {
+            "CE": [ 72 ],
+            "CLK": [ 5 ],
+            "D": [ 169 ],
+            "Q": [ 151 ]
+          }
+        },
+        "_45_LUT4_I1": {
+          "hide_name": 0,
+          "type": "LUT4",
+          "parameters": {
+            "INIT": "1100101010101010"
+          },
+          "attributes": {
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/usr/bin/../share/yosys/gowin/cells_map.v:153.41-153.66|/usr/bin/../share/yosys/gowin/cells_map.v:147.23-148.48"
+          },
+          "port_directions": {
+            "F": "output",
+            "I0": "input",
+            "I1": "input",
+            "I2": "input",
+            "I3": "input"
+          },
+          "connections": {
+            "F": [ 269 ],
+            "I0": [ 270 ],
+            "I1": [ 151 ],
+            "I2": [ 280 ],
+            "I3": [ 64 ]
+          }
+        },
+        "_46_DFFSE_Q": {
+          "hide_name": 0,
+          "type": "DFFSE",
+          "parameters": {
+          },
+          "attributes": {
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:67.8-67.66"
+          },
+          "port_directions": {
+            "CE": "input",
+            "CLK": "input",
+            "D": "input",
+            "Q": "output",
+            "SET": "input"
+          },
+          "connections": {
+            "CE": [ 72 ],
+            "CLK": [ 5 ],
+            "D": [ 167 ],
+            "Q": [ 227 ],
+            "SET": [ 34 ]
+          }
+        },
+        "_46_LUT4_I0": {
+          "hide_name": 0,
+          "type": "LUT4",
+          "parameters": {
+            "INIT": "1010110011001100"
+          },
+          "attributes": {
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/usr/bin/../share/yosys/gowin/cells_map.v:153.41-153.66|/usr/bin/../share/yosys/gowin/cells_map.v:147.23-148.48"
+          },
+          "port_directions": {
+            "F": "output",
+            "I0": "input",
+            "I1": "input",
+            "I2": "input",
+            "I3": "input"
+          },
+          "connections": {
+            "F": [ 273 ],
+            "I0": [ 227 ],
+            "I1": [ 274 ],
+            "I2": [ 280 ],
+            "I3": [ 64 ]
+          }
+        },
+        "_47_DFFE_Q": {
+          "hide_name": 0,
+          "type": "DFFE",
+          "parameters": {
+          },
+          "attributes": {
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56"
+          },
+          "port_directions": {
+            "CE": "input",
+            "CLK": "input",
+            "D": "input",
+            "Q": "output"
+          },
+          "connections": {
+            "CE": [ 72 ],
+            "CLK": [ 5 ],
+            "D": [ 229 ],
+            "Q": [ 226 ]
+          }
+        },
+        "_47_LUT4_I0": {
+          "hide_name": 0,
+          "type": "LUT4",
+          "parameters": {
+            "INIT": "1010110011001100"
+          },
+          "attributes": {
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/usr/bin/../share/yosys/gowin/cells_map.v:153.41-153.66|/usr/bin/../share/yosys/gowin/cells_map.v:147.23-148.48"
+          },
+          "port_directions": {
+            "F": "output",
+            "I0": "input",
+            "I1": "input",
+            "I2": "input",
+            "I3": "input"
+          },
+          "connections": {
+            "F": [ 277 ],
+            "I0": [ 226 ],
+            "I1": [ 248 ],
+            "I2": [ 280 ],
+            "I3": [ 64 ]
+          }
+        },
+        "_47_LUT4_I0_I2_LUT2_F": {
+          "hide_name": 0,
+          "type": "LUT2",
+          "parameters": {
+            "INIT": "1000"
+          },
+          "attributes": {
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/usr/bin/../share/yosys/gowin/cells_map.v:139.23-140.26"
+          },
+          "port_directions": {
+            "F": "output",
+            "I0": "input",
+            "I1": "input"
+          },
+          "connections": {
+            "F": [ 280 ],
+            "I0": [ 61 ],
+            "I1": [ 63 ]
+          }
+        },
+        "_47_LUT4_I0_I2_MUX2_LUT5_O": {
+          "hide_name": 0,
+          "type": "MUX2_LUT5",
+          "parameters": {
+          },
+          "attributes": {
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/usr/bin/../share/yosys/gowin/cells_map.v:154.14-154.54"
+          },
+          "port_directions": {
+            "I0": "input",
+            "I1": "input",
+            "O": "output",
+            "S0": "input"
+          },
+          "connections": {
+            "I0": [ 281 ],
+            "I1": [ 282 ],
+            "O": [ 253 ],
+            "S0": [ 62 ]
+          }
+        },
+        "_47_LUT4_I0_I2_MUX2_LUT5_O_I0_LUT4_F": {
+          "hide_name": 0,
+          "type": "LUT4",
+          "parameters": {
+            "INIT": "0000000000000001"
+          },
+          "attributes": {
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/usr/bin/../share/yosys/gowin/cells_map.v:152.41-152.66|/usr/bin/../share/yosys/gowin/cells_map.v:147.23-148.48"
+          },
+          "port_directions": {
+            "F": "output",
+            "I0": "input",
+            "I1": "input",
+            "I2": "input",
+            "I3": "input"
+          },
+          "connections": {
+            "F": [ 281 ],
+            "I0": [ 70 ],
+            "I1": [ 57 ],
+            "I2": [ 58 ],
+            "I3": [ 60 ]
+          }
+        },
+        "_47_LUT4_I0_I2_MUX2_LUT5_O_I1_LUT1_F": {
+          "hide_name": 0,
+          "type": "LUT1",
+          "parameters": {
+            "INIT": "00"
+          },
+          "attributes": {
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/usr/bin/../share/yosys/gowin/cells_map.v:153.41-153.66|/usr/bin/../share/yosys/gowin/cells_map.v:147.23-148.48"
+          },
+          "port_directions": {
+            "F": "output",
+            "I0": "input"
+          },
+          "connections": {
+            "F": [ 282 ],
+            "I0": [ 34 ]
+          }
+        },
+        "_48_DFFE_Q": {
+          "hide_name": 0,
+          "type": "DFFE",
+          "parameters": {
+          },
+          "attributes": {
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56"
+          },
+          "port_directions": {
+            "CE": "input",
+            "CLK": "input",
+            "D": "input",
+            "Q": "output"
+          },
+          "connections": {
+            "CE": [ 72 ],
+            "CLK": [ 5 ],
+            "D": [ 165 ],
+            "Q": [ 160 ]
+          }
+        },
+        "_48_LUT4_I0": {
+          "hide_name": 0,
+          "type": "LUT4",
+          "parameters": {
+            "INIT": "1110111111111111"
+          },
+          "attributes": {
+            "module_not_derived": "00000000000000000000000000000001",
+            "src": "/usr/bin/../share/yosys/gowin/cells_map.v:153.41-153.66|/usr/bin/../share/yosys/gowin/cells_map.v:147.23-148.48"
+          },
+          "port_directions": {
+            "F": "output",
+            "I0": "input",
+            "I1": "input",
+            "I2": "input",
+            "I3": "input"
+          },
+          "connections": {
+            "F": [ 279 ],
+            "I0": [ 160 ],
+            "I1": [ 70 ],
+            "I2": [ 56 ],
+            "I3": [ 59 ]
+          }
+        },
+        "_52_DFFRE_Q": {
           "hide_name": 0,
           "type": "DFFRE",
           "parameters": {
           },
           "attributes": {
             "module_not_derived": "00000000000000000000000000000001",
-            "src": "_build_fpga/led_test.v:101.5-107.8|/usr/bin/../share/yosys/gowin/cells_map.v:43.8-43.68"
+            "src": "_build_fpga/led_test.v:126.5-132.8|/usr/bin/../share/yosys/gowin/cells_map.v:43.8-43.68"
           },
           "port_directions": {
             "CE": "input",
@@ -24591,23 +24591,23 @@
         },
         "_1": {
           "hide_name": 0,
-          "bits": [ 219, 180, 178, 176, 174, 198, 172, 170, 220, 168, 218, 153, 151, 199, 232, 166, 165, 164, 221, 154, 152, 231, 230, 163, 161, 159, 228, 226, 157, 224, 222, 155, 162, 160, 229, 227, 158, 225, 223, 156, 216, 214, 212, 211, 209, 246, 207, 167, 217, 215, 213, 205, 210, 203, 208, 202, 245, 244, 243, 206, 200, 204, 242, 197, 196, 241, 194, 192, 201, 240, 239, 191, 190, 189, 195, 193, 188, 238, 237, 187, 185, 184, 236, 183, 182, 235, 234, 181, 186, 179, 177, 175, 173, 233, 171, 169 ],
+          "bits": [ 176, 173, 171, 230, 169, 167, 229, 165, 188, 174, 217, 153, 151, 227, 226, 160, 158, 156, 218, 154, 152, 224, 222, 161, 159, 157, 214, 212, 155, 225, 223, 211, 216, 221, 215, 213, 202, 232, 219, 162, 246, 245, 244, 210, 203, 208, 220, 163, 206, 204, 200, 198, 197, 209, 195, 194, 207, 205, 201, 199, 193, 243, 196, 192, 191, 190, 242, 241, 189, 240, 239, 187, 185, 184, 238, 237, 183, 236, 235, 182, 186, 181, 234, 179, 178, 233, 231, 177, 175, 172, 170, 180, 168, 166, 228, 164 ],
           "attributes": {
-            "src": "_build_fpga/led_test.v:15.17-15.19"
+            "src": "_build_fpga/led_test.v:22.17-22.19"
           }
         },
         "_10": {
           "hide_name": 0,
           "bits": [ 34, 34, 34, 34, 34, 34, 34, 34, 34, 34 ],
           "attributes": {
-            "src": "_build_fpga/led_test.v:25.16-25.19"
+            "src": "_build_fpga/led_test.v:34.16-34.19"
           }
         },
         "_11": {
           "hide_name": 0,
           "bits": [ 21, 20, 31, 18, 11, 16, 15, 14, 10, 7 ],
           "attributes": {
-            "src": "_build_fpga/led_test.v:31.15-31.18"
+            "src": "_build_fpga/led_test.v:40.15-40.18"
           }
         },
         "_11_DFFR_Q_1_D": {
@@ -24977,7 +24977,7 @@
           "hide_name": 0,
           "bits": [ 283, 34, 34, 34, 34, 34, 34, 34, 34, 34 ],
           "attributes": {
-            "src": "_build_fpga/led_test.v:24.16-24.19",
+            "src": "_build_fpga/led_test.v:33.16-33.19",
             "unused_bits": "0 "
           }
         },
@@ -24985,7 +24985,7 @@
           "hide_name": 0,
           "bits": [ 63, 62, 61, 60, 68, 67, 66, 65, 58, 57, 70 ],
           "attributes": {
-            "src": "_build_fpga/led_test.v:40.16-40.19"
+            "src": "_build_fpga/led_test.v:49.16-49.19"
           }
         },
         "_14_DFFRE_Q_10_D": {
@@ -25430,43 +25430,43 @@
           "hide_name": 0,
           "bits": [ 283, 34, 283, 34, 283, 34, 34, 34, 34, 34, 34 ],
           "attributes": {
-            "src": "_build_fpga/led_test.v:23.17-23.20",
+            "src": "_build_fpga/led_test.v:32.17-32.20",
             "unused_bits": "0 2 4"
           }
         },
         "_18": {
           "hide_name": 0,
-          "bits": [ 220, 168, 218, 153, 151, 199, 232, 166, 165, 164, 221, 154, 152, 231, 230, 163, 161, 159, 228, 226, 157, 224, 222, 155, 162, 160, 229, 227, 158, 225, 223, 156, 216, 214, 212, 211, 209, 246, 207, 167, 217, 215, 213, 205, 210, 203, 208, 202, 245, 244, 243, 206, 200, 204, 242, 197, 196, 241, 194, 192, 201, 240, 239, 191, 190, 189, 195, 193, 188, 238, 237, 187, 185, 184, 236, 183, 182, 235, 234, 181, 186, 179, 177, 175, 173, 233, 171, 169, 219, 180, 178, 176, 174, 198, 172, 170 ],
+          "bits": [ 188, 174, 217, 153, 151, 227, 226, 160, 158, 156, 218, 154, 152, 224, 222, 161, 159, 157, 214, 212, 155, 225, 223, 211, 216, 221, 215, 213, 202, 232, 219, 162, 246, 245, 244, 210, 203, 208, 220, 163, 206, 204, 200, 198, 197, 209, 195, 194, 207, 205, 201, 199, 193, 243, 196, 192, 191, 190, 242, 241, 189, 240, 239, 187, 185, 184, 238, 237, 183, 236, 235, 182, 186, 181, 234, 179, 178, 233, 231, 177, 175, 172, 170, 180, 168, 166, 228, 164, 176, 173, 171, 230, 169, 167, 229, 165 ],
           "attributes": {
-            "src": "_build_fpga/led_test.v:16.16-16.19"
+            "src": "_build_fpga/led_test.v:23.16-23.19"
           }
         },
         "_19": {
           "hide_name": 0,
-          "bits": [ 220, 168, 218, 153, 151, 199, 232, 166, 165, 164, 221, 154, 152, 231, 230, 163, 161, 159, 228, 226, 157, 224, 222, 155, 162, 160, 229, 227, 158, 225, 223, 156, 216, 214, 212, 211, 209, 246, 207, 167, 217, 215, 213, 205, 210, 203, 208, 202, 245, 244, 243, 206, 200, 204, 242, 197, 196, 241, 194, 192, 201, 240, 239, 191, 190, 189, 195, 193, 188, 238, 237, 187, 185, 184, 236, 183, 182, 235, 234, 181, 186, 179, 177, 175, 173, 233, 171, 169 ],
+          "bits": [ 188, 174, 217, 153, 151, 227, 226, 160, 158, 156, 218, 154, 152, 224, 222, 161, 159, 157, 214, 212, 155, 225, 223, 211, 216, 221, 215, 213, 202, 232, 219, 162, 246, 245, 244, 210, 203, 208, 220, 163, 206, 204, 200, 198, 197, 209, 195, 194, 207, 205, 201, 199, 193, 243, 196, 192, 191, 190, 242, 241, 189, 240, 239, 187, 185, 184, 238, 237, 183, 236, 235, 182, 186, 181, 234, 179, 178, 233, 231, 177, 175, 172, 170, 180, 168, 166, 228, 164 ],
           "attributes": {
-            "src": "_build_fpga/led_test.v:13.17-13.20"
+            "src": "_build_fpga/led_test.v:20.17-20.20"
           }
         },
         "_20": {
           "hide_name": 0,
-          "bits": [ 219, 180, 178, 176, 174, 198, 172, 170 ],
+          "bits": [ 176, 173, 171, 230, 169, 167, 229, 165 ],
           "attributes": {
-            "src": "_build_fpga/led_test.v:12.16-12.19"
+            "src": "_build_fpga/led_test.v:19.16-19.19"
           }
         },
         "_21": {
           "hide_name": 0,
-          "bits": [ 219, 180, 178, 176, 174, 198, 172, 170, 220, 168, 218, 153, 151, 199, 232, 166, 165, 164, 221, 154, 152, 231, 230, 163, 161, 159, 228, 226, 157, 224, 222, 155, 162, 160, 229, 227, 158, 225, 223, 156, 216, 214, 212, 211, 209, 246, 207, 167, 217, 215, 213, 205, 210, 203, 208, 202, 245, 244, 243, 206, 200, 204, 242, 197, 196, 241, 194, 192, 201, 240, 239, 191, 190, 189, 195, 193, 188, 238, 237, 187, 185, 184, 236, 183, 182, 235, 234, 181, 186, 179, 177, 175, 173, 233, 171, 169 ],
+          "bits": [ 176, 173, 171, 230, 169, 167, 229, 165, 188, 174, 217, 153, 151, 227, 226, 160, 158, 156, 218, 154, 152, 224, 222, 161, 159, 157, 214, 212, 155, 225, 223, 211, 216, 221, 215, 213, 202, 232, 219, 162, 246, 245, 244, 210, 203, 208, 220, 163, 206, 204, 200, 198, 197, 209, 195, 194, 207, 205, 201, 199, 193, 243, 196, 192, 191, 190, 242, 241, 189, 240, 239, 187, 185, 184, 238, 237, 183, 236, 235, 182, 186, 181, 234, 179, 178, 233, 231, 177, 175, 172, 170, 180, 168, 166, 228, 164 ],
           "attributes": {
-            "src": "_build_fpga/led_test.v:14.17-14.20"
+            "src": "_build_fpga/led_test.v:21.17-21.20"
           }
         },
         "_22": {
           "hide_name": 0,
           "bits": [ 283, 34, 34, 283, 34, 283, 283, 283, 34, 34 ],
           "attributes": {
-            "src": "_build_fpga/led_test.v:27.16-27.19",
+            "src": "_build_fpga/led_test.v:36.16-36.19",
             "unused_bits": "0 3 5 6 7"
           }
         },
@@ -25474,7 +25474,7 @@
           "hide_name": 0,
           "bits": [ 283, 34, 34, 34, 34, 34, 34, 34, 34, 34, 34 ],
           "attributes": {
-            "src": "_build_fpga/led_test.v:35.17-35.20",
+            "src": "_build_fpga/led_test.v:44.17-44.20",
             "unused_bits": "0 "
           }
         },
@@ -25487,9 +25487,9 @@
         },
         "_35": {
           "hide_name": 0,
-          "bits": [ 248, 277, 273, 269, 265, 261, 254, 250, 4 ],
+          "bits": [ 248, 274, 270, 266, 262, 258, 254, 250, 4 ],
           "attributes": {
-            "src": "_build_fpga/led_test.v:44.15-44.18"
+            "src": "_build_fpga/led_test.v:53.15-53.18"
           }
         },
         "_35_DFFE_Q_1_D": {
@@ -25505,153 +25505,82 @@
             "src": "/usr/bin/../share/yosys/gowin/cells_map.v:151.9-151.11"
           }
         },
-        "_35_DFFE_Q_1_D_MUX2_LUT5_O_I1": {
+        "_35_DFFE_Q_2_D": {
           "hide_name": 0,
-          "bits": [ 252 ],
+          "bits": [ 255 ],
           "attributes": {
-            "src": "/usr/bin/../share/yosys/gowin/cells_map.v:151.13-151.15"
           }
         },
-        "_35_DFFE_Q_1_D_MUX2_LUT5_O_S0": {
-          "hide_name": 0,
-          "bits": [ 254, 166, 255, 64, 253 ],
-          "attributes": {
-            "force_downto": "00000000000000000000000000000001",
-            "src": "/usr/bin/../share/yosys/gowin/cells_map.v:130.20-130.21"
-          }
-        },
-        "_35_DFFE_Q_1_D_MUX2_LUT5_O_S0_MUX2_LUT5_O_I0": {
+        "_35_DFFE_Q_2_D_MUX2_LUT5_O_I0": {
           "hide_name": 0,
           "bits": [ 256 ],
           "attributes": {
             "src": "/usr/bin/../share/yosys/gowin/cells_map.v:151.9-151.11"
           }
         },
-        "_35_DFFE_Q_1_D_MUX2_LUT5_O_S0_MUX2_LUT5_O_I1": {
-          "hide_name": 0,
-          "bits": [ 257 ],
-          "attributes": {
-            "src": "/usr/bin/../share/yosys/gowin/cells_map.v:151.13-151.15"
-          }
-        },
-        "_35_DFFE_Q_2_D": {
-          "hide_name": 0,
-          "bits": [ 258 ],
-          "attributes": {
-          }
-        },
-        "_35_DFFE_Q_2_D_MUX2_LUT5_O_I0": {
-          "hide_name": 0,
-          "bits": [ 259 ],
-          "attributes": {
-            "src": "/usr/bin/../share/yosys/gowin/cells_map.v:151.9-151.11"
-          }
-        },
-        "_35_DFFE_Q_2_D_MUX2_LUT5_O_I1": {
-          "hide_name": 0,
-          "bits": [ 260 ],
-          "attributes": {
-            "src": "/usr/bin/../share/yosys/gowin/cells_map.v:151.13-151.15"
-          }
-        },
         "_35_DFFE_Q_3_D": {
           "hide_name": 0,
-          "bits": [ 262 ],
+          "bits": [ 259 ],
           "attributes": {
           }
         },
         "_35_DFFE_Q_3_D_MUX2_LUT5_O_I0": {
           "hide_name": 0,
-          "bits": [ 263 ],
+          "bits": [ 260 ],
           "attributes": {
             "src": "/usr/bin/../share/yosys/gowin/cells_map.v:151.9-151.11"
           }
         },
-        "_35_DFFE_Q_3_D_MUX2_LUT5_O_I1": {
-          "hide_name": 0,
-          "bits": [ 264 ],
-          "attributes": {
-            "src": "/usr/bin/../share/yosys/gowin/cells_map.v:151.13-151.15"
-          }
-        },
         "_35_DFFE_Q_4_D": {
           "hide_name": 0,
-          "bits": [ 266 ],
+          "bits": [ 263 ],
           "attributes": {
           }
         },
         "_35_DFFE_Q_4_D_MUX2_LUT5_O_I0": {
           "hide_name": 0,
-          "bits": [ 267 ],
+          "bits": [ 264 ],
           "attributes": {
             "src": "/usr/bin/../share/yosys/gowin/cells_map.v:151.9-151.11"
           }
         },
-        "_35_DFFE_Q_4_D_MUX2_LUT5_O_I1": {
-          "hide_name": 0,
-          "bits": [ 268 ],
-          "attributes": {
-            "src": "/usr/bin/../share/yosys/gowin/cells_map.v:151.13-151.15"
-          }
-        },
         "_35_DFFE_Q_5_D": {
           "hide_name": 0,
-          "bits": [ 270 ],
+          "bits": [ 267 ],
           "attributes": {
           }
         },
         "_35_DFFE_Q_5_D_MUX2_LUT5_O_I0": {
           "hide_name": 0,
-          "bits": [ 271 ],
+          "bits": [ 268 ],
           "attributes": {
             "src": "/usr/bin/../share/yosys/gowin/cells_map.v:151.9-151.11"
           }
         },
-        "_35_DFFE_Q_5_D_MUX2_LUT5_O_I1": {
-          "hide_name": 0,
-          "bits": [ 272 ],
-          "attributes": {
-            "src": "/usr/bin/../share/yosys/gowin/cells_map.v:151.13-151.15"
-          }
-        },
         "_35_DFFE_Q_6_D": {
           "hide_name": 0,
-          "bits": [ 274 ],
+          "bits": [ 271 ],
           "attributes": {
           }
         },
         "_35_DFFE_Q_6_D_MUX2_LUT5_O_I0": {
           "hide_name": 0,
-          "bits": [ 275 ],
+          "bits": [ 272 ],
           "attributes": {
             "src": "/usr/bin/../share/yosys/gowin/cells_map.v:151.9-151.11"
           }
         },
-        "_35_DFFE_Q_6_D_MUX2_LUT5_O_I1": {
-          "hide_name": 0,
-          "bits": [ 276 ],
-          "attributes": {
-            "src": "/usr/bin/../share/yosys/gowin/cells_map.v:151.13-151.15"
-          }
-        },
         "_35_DFFE_Q_7_D": {
           "hide_name": 0,
-          "bits": [ 278 ],
+          "bits": [ 275 ],
           "attributes": {
           }
         },
         "_35_DFFE_Q_7_D_MUX2_LUT5_O_I0": {
           "hide_name": 0,
-          "bits": [ 279 ],
+          "bits": [ 276 ],
           "attributes": {
             "src": "/usr/bin/../share/yosys/gowin/cells_map.v:151.9-151.11"
-          }
-        },
-        "_35_DFFE_Q_7_D_MUX2_LUT5_O_I1": {
-          "hide_name": 0,
-          "bits": [ 280 ],
-          "attributes": {
-            "src": "/usr/bin/../share/yosys/gowin/cells_map.v:151.13-151.15"
           }
         },
         "_35_DFFE_Q_D": {
@@ -25662,38 +25591,38 @@
         },
         "_35_DFFE_Q_D_MUX2_LUT5_O_I0": {
           "hide_name": 0,
-          "bits": [ 281 ],
+          "bits": [ 278 ],
           "attributes": {
             "src": "/usr/bin/../share/yosys/gowin/cells_map.v:151.9-151.11"
           }
         },
         "_35_DFFE_Q_D_MUX2_LUT5_O_I1": {
           "hide_name": 0,
-          "bits": [ 282 ],
+          "bits": [ 279 ],
           "attributes": {
             "src": "/usr/bin/../share/yosys/gowin/cells_map.v:151.13-151.15"
           }
         },
         "_36": {
           "hide_name": 0,
-          "bits": [ 248, 277, 273, 269, 265, 261, 254, 250 ],
+          "bits": [ 248, 274, 270, 266, 262, 258, 254, 250 ],
           "attributes": {
-            "src": "_build_fpga/led_test.v:21.16-21.19"
+            "src": "_build_fpga/led_test.v:30.16-30.19"
           }
         },
         "_37": {
           "hide_name": 0,
           "bits": [ 283 ],
           "attributes": {
-            "src": "_build_fpga/led_test.v:20.10-20.13",
+            "src": "_build_fpga/led_test.v:29.10-29.13",
             "unused_bits": "0 "
           }
         },
         "_38": {
           "hide_name": 0,
-          "bits": [ 283, 248, 277, 273, 269, 265, 261, 254, 250 ],
+          "bits": [ 283, 248, 274, 270, 266, 262, 258, 254, 250 ],
           "attributes": {
-            "src": "_build_fpga/led_test.v:22.16-22.19",
+            "src": "_build_fpga/led_test.v:31.16-31.19",
             "unused_bits": "0 "
           }
         },
@@ -25701,7 +25630,7 @@
           "hide_name": 0,
           "bits": [ 34 ],
           "attributes": {
-            "src": "_build_fpga/led_test.v:18.10-18.13"
+            "src": "_build_fpga/led_test.v:27.10-27.13"
           }
         },
         "_39_LUT1_I0_F": {
@@ -25713,30 +25642,143 @@
         },
         "_40": {
           "hide_name": 0,
-          "bits": [ 220, 168, 218, 153, 151, 199, 232, 166 ],
+          "bits": [ 188, 174, 217, 153, 151, 227, 226, 160 ],
           "attributes": {
-            "src": "_build_fpga/led_test.v:17.16-17.19"
+            "src": "_build_fpga/led_test.v:24.16-24.19"
           }
         },
         "_41": {
           "hide_name": 0,
-          "bits": [ 220, 168, 218, 153, 151, 199, 232, 166, 34 ],
+          "bits": [ 188 ],
           "attributes": {
-            "src": "_build_fpga/led_test.v:19.16-19.19"
+            "src": "_build_fpga/led_test.v:25.10-25.13"
+          }
+        },
+        "_41_LUT4_I0_F": {
+          "hide_name": 0,
+          "bits": [ 252 ],
+          "attributes": {
+            "src": "/usr/bin/../share/yosys/gowin/cells_map.v:151.13-151.15"
           }
         },
         "_42": {
           "hide_name": 0,
-          "bits": [ "x", 284, 285, 286, 287, 288, 289, 290 ],
+          "bits": [ 174 ],
           "attributes": {
-            "unused_bits": "1 2 3 4 5 6 7"
+            "src": "_build_fpga/led_test.v:16.10-16.13"
+          }
+        },
+        "_42_LUT4_I0_F": {
+          "hide_name": 0,
+          "bits": [ 257 ],
+          "attributes": {
+            "src": "/usr/bin/../share/yosys/gowin/cells_map.v:151.13-151.15"
           }
         },
         "_43": {
           "hide_name": 0,
-          "bits": [ 4 ],
+          "bits": [ 217 ],
           "attributes": {
-            "src": "_build_fpga/led_test.v:45.10-45.13"
+            "src": "_build_fpga/led_test.v:15.10-15.13"
+          }
+        },
+        "_43_LUT4_I0_F": {
+          "hide_name": 0,
+          "bits": [ 261 ],
+          "attributes": {
+            "src": "/usr/bin/../share/yosys/gowin/cells_map.v:151.13-151.15"
+          }
+        },
+        "_44": {
+          "hide_name": 0,
+          "bits": [ 153 ],
+          "attributes": {
+            "src": "_build_fpga/led_test.v:14.10-14.13"
+          }
+        },
+        "_44_LUT4_I1_F": {
+          "hide_name": 0,
+          "bits": [ 265 ],
+          "attributes": {
+            "src": "/usr/bin/../share/yosys/gowin/cells_map.v:151.13-151.15"
+          }
+        },
+        "_45": {
+          "hide_name": 0,
+          "bits": [ 151 ],
+          "attributes": {
+            "src": "_build_fpga/led_test.v:13.10-13.13"
+          }
+        },
+        "_45_LUT4_I1_F": {
+          "hide_name": 0,
+          "bits": [ 269 ],
+          "attributes": {
+            "src": "/usr/bin/../share/yosys/gowin/cells_map.v:151.13-151.15"
+          }
+        },
+        "_46": {
+          "hide_name": 0,
+          "bits": [ 227 ],
+          "attributes": {
+            "src": "_build_fpga/led_test.v:12.10-12.13"
+          }
+        },
+        "_46_LUT4_I0_F": {
+          "hide_name": 0,
+          "bits": [ 273 ],
+          "attributes": {
+            "src": "/usr/bin/../share/yosys/gowin/cells_map.v:151.13-151.15"
+          }
+        },
+        "_47": {
+          "hide_name": 0,
+          "bits": [ 226 ],
+          "attributes": {
+            "src": "_build_fpga/led_test.v:11.10-11.13"
+          }
+        },
+        "_47_LUT4_I0_F": {
+          "hide_name": 0,
+          "bits": [ 277 ],
+          "attributes": {
+            "src": "/usr/bin/../share/yosys/gowin/cells_map.v:151.13-151.15"
+          }
+        },
+        "_47_LUT4_I0_I2": {
+          "hide_name": 0,
+          "bits": [ 188, 254, 280, 64, 253 ],
+          "attributes": {
+            "force_downto": "00000000000000000000000000000001",
+            "src": "/usr/bin/../share/yosys/gowin/cells_map.v:130.20-130.21"
+          }
+        },
+        "_47_LUT4_I0_I2_MUX2_LUT5_O_I0": {
+          "hide_name": 0,
+          "bits": [ 281 ],
+          "attributes": {
+            "src": "/usr/bin/../share/yosys/gowin/cells_map.v:151.9-151.11"
+          }
+        },
+        "_47_LUT4_I0_I2_MUX2_LUT5_O_I1": {
+          "hide_name": 0,
+          "bits": [ 282 ],
+          "attributes": {
+            "src": "/usr/bin/../share/yosys/gowin/cells_map.v:151.13-151.15"
+          }
+        },
+        "_48": {
+          "hide_name": 0,
+          "bits": [ 160 ],
+          "attributes": {
+            "src": "_build_fpga/led_test.v:10.10-10.13"
+          }
+        },
+        "_49": {
+          "hide_name": 0,
+          "bits": [ 160, 226, 227, 151, 153, 217, 174, 188 ],
+          "attributes": {
+            "src": "_build_fpga/led_test.v:26.16-26.19"
           }
         },
         "_5": {
@@ -25746,18 +25788,39 @@
             "unused_bits": "1 2 3 4 5 6 7"
           }
         },
+        "_50": {
+          "hide_name": 0,
+          "bits": [ 160, 226, 227, 151, 153, 217, 174, 188, 34 ],
+          "attributes": {
+            "src": "_build_fpga/led_test.v:28.16-28.19"
+          }
+        },
+        "_51": {
+          "hide_name": 0,
+          "bits": [ "x", 284, 285, 286, 287, 288, 289, 290 ],
+          "attributes": {
+            "unused_bits": "1 2 3 4 5 6 7"
+          }
+        },
+        "_52": {
+          "hide_name": 0,
+          "bits": [ 4 ],
+          "attributes": {
+            "src": "_build_fpga/led_test.v:54.10-54.13"
+          }
+        },
         "_8": {
           "hide_name": 0,
           "bits": [ 34, 34, 34, 34, 34, 34, 34, 34, 34, 34, 34, 34, 34, 34, 34, 34, 34, 34, 34, 34, 34, 34, 34, 34, 34, 34, 34, 34, 34, 34, 34, 34, 34, 34, 34, 34, 34, 34, 34, 34, 34, 34, 34, 34, 34, 34, 34, 34, 34, 34, 34, 34, 34, 34, 34, 34, 34, 34, 34, 34, 34, 34, 34, 34, 34, 34, 34, 34, 34, 34, 34, 34, 34, 34, 34, 34, 34, 34, 34, 34, 34, 34, 34, 34, 34, 34, 34, 34, 34, 34, 34, 34, 34, 34, 34, 34 ],
           "attributes": {
-            "src": "_build_fpga/led_test.v:11.17-11.19"
+            "src": "_build_fpga/led_test.v:18.17-18.19"
           }
         },
         "_9": {
           "hide_name": 0,
           "bits": [ 34, 34, 34, 34, 34, 34, 34, 34, 34, 34, 34 ],
           "attributes": {
-            "src": "_build_fpga/led_test.v:33.17-33.19"
+            "src": "_build_fpga/led_test.v:42.17-42.19"
           }
         },
         "clock": {
@@ -25777,7 +25840,7 @@
           "hide_name": 0,
           "bits": [ 34 ],
           "attributes": {
-            "src": "_build_fpga/led_test.v:34.10-34.13"
+            "src": "_build_fpga/led_test.v:43.10-43.13"
           }
         }
       }

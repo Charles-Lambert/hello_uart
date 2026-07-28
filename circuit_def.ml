@@ -56,7 +56,7 @@ let text_buffer =
         ~width:(12 * 8)
         ~f:(fun d -> rotl d ~by:8)
 
-let payload = select text_buffer ~high:(8 - 1) ~low:0
+let payload =reverse( select text_buffer ~high:(8 - 1) ~low:0)
 
 let frame = 
         of_string "0" @: payload
@@ -70,7 +70,7 @@ let buffer =
   ~initialize_to:(Bits.zero 9)
   ~f:(fun d -> mux2 frame_flag
                  frame
-                 ((lsbs d) @: of_string "1"))
+                 ((lsbs d) @: (of_string "1") ))
 
 let current_bit = msb buffer
 
