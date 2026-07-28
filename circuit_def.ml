@@ -55,7 +55,6 @@ let frame input=
 let buffer input= 
   reg_fb
   (spec)
-(*  ~reset_to: (to_bits payload) *)
   ~enable:enable_flag
   ~width:9
   ~initialize_to:(Bits.zero 9)
