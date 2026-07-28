@@ -1,8 +1,8 @@
 echo on
-read -sv _build_fpga/led_test.v
-hierarchy -top $abstract\led_counter
+read -sv _build_fpga/uart_test.v
+hierarchy -top $abstract\uart_test
 write_rtlil
 proc; opt
 techmap; opt
-synth_gowin -json _build_fpga/led_test.json -family gw2a
+synth_gowin -json _build_fpga/uart_test.json -family gw2a
 clean

@@ -39,8 +39,8 @@
       },
       "attributes": {
         "top": "00000000000000000000000000000001",
-        "src": "_build_fpga/led_test.v:1.1-136.10",
-        "hdlname": "led_counter"
+        "src": "_build_fpga/uart_test.v:1.1-136.10",
+        "hdlname": "uart_test"
       },
       "ports": {
         "clock": {
@@ -2222,7 +2222,7 @@
           "attributes": {
             "BEL_STRENGTH": "00000000000000000000000000000101",
             "NEXTPNR_BEL": "X0Y6/IOBA",
-            "src": "_build_fpga/led_test.v:6.11-6.16",
+            "src": "_build_fpga/uart_test.v:6.11-6.16",
             "&PULL_MODE=UP": "00000000000000000000000000000001",
             "&IO_TYPE=LVCMOS33": "00000000000000000000000000000001",
             "keep": "00000000000000000000000000000001"
@@ -2244,7 +2244,7 @@
           "attributes": {
             "BEL_STRENGTH": "00000000000000000000000000000001",
             "NEXTPNR_BEL": "X45Y1/DFF1",
-            "src": "_build_fpga/led_test.v:126.5-132.8|/usr/bin/../share/yosys/gowin/cells_map.v:43.8-43.68",
+            "src": "_build_fpga/uart_test.v:126.5-132.8|/usr/bin/../share/yosys/gowin/cells_map.v:43.8-43.68",
             "module_not_derived": "00000000000000000000000000000001"
           },
           "port_directions": {
@@ -2297,7 +2297,7 @@
           "attributes": {
             "BEL_STRENGTH": "00000000000000000000000000000001",
             "NEXTPNR_BEL": "X43Y3/DFF4",
-            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56",
+            "src": "_build_fpga/uart_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56",
             "module_not_derived": "00000000000000000000000000000001"
           },
           "port_directions": {
@@ -2443,7 +2443,7 @@
           "attributes": {
             "BEL_STRENGTH": "00000000000000000000000000000001",
             "NEXTPNR_BEL": "X40Y2/DFF5",
-            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56",
+            "src": "_build_fpga/uart_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56",
             "module_not_derived": "00000000000000000000000000000001"
           },
           "port_directions": {
@@ -2494,7 +2494,7 @@
           "attributes": {
             "BEL_STRENGTH": "00000000000000000000000000000001",
             "NEXTPNR_BEL": "X41Y3/DFF4",
-            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:67.8-67.66",
+            "src": "_build_fpga/uart_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:67.8-67.66",
             "module_not_derived": "00000000000000000000000000000001"
           },
           "port_directions": {
@@ -2547,7 +2547,7 @@
           "attributes": {
             "BEL_STRENGTH": "00000000000000000000000000000001",
             "NEXTPNR_BEL": "X45Y4/DFF1",
-            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56",
+            "src": "_build_fpga/uart_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56",
             "module_not_derived": "00000000000000000000000000000001"
           },
           "port_directions": {
@@ -2598,7 +2598,7 @@
           "attributes": {
             "BEL_STRENGTH": "00000000000000000000000000000001",
             "NEXTPNR_BEL": "X42Y4/DFF1",
-            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56",
+            "src": "_build_fpga/uart_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56",
             "module_not_derived": "00000000000000000000000000000001"
           },
           "port_directions": {
@@ -2649,7 +2649,7 @@
           "attributes": {
             "BEL_STRENGTH": "00000000000000000000000000000001",
             "NEXTPNR_BEL": "X41Y3/DFF1",
-            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56",
+            "src": "_build_fpga/uart_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56",
             "module_not_derived": "00000000000000000000000000000001"
           },
           "port_directions": {
@@ -2700,7 +2700,7 @@
           "attributes": {
             "BEL_STRENGTH": "00000000000000000000000000000001",
             "NEXTPNR_BEL": "X44Y5/DFF5",
-            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56",
+            "src": "_build_fpga/uart_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56",
             "module_not_derived": "00000000000000000000000000000001"
           },
           "port_directions": {
@@ -2751,7 +2751,7 @@
           "attributes": {
             "BEL_STRENGTH": "00000000000000000000000000000001",
             "NEXTPNR_BEL": "X45Y2/DFF4",
-            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:67.8-67.66",
+            "src": "_build_fpga/uart_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:67.8-67.66",
             "module_not_derived": "00000000000000000000000000000001"
           },
           "port_directions": {
@@ -2904,7 +2904,7 @@
           "attributes": {
             "BEL_STRENGTH": "00000000000000000000000000000001",
             "NEXTPNR_BEL": "X42Y3/DFF0",
-            "src": "_build_fpga/led_test.v:126.5-132.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56",
+            "src": "_build_fpga/uart_test.v:126.5-132.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56",
             "module_not_derived": "00000000000000000000000000000001"
           },
           "port_directions": {
@@ -2973,7 +2973,7 @@
           "attributes": {
             "BEL_STRENGTH": "00000000000000000000000000000001",
             "NEXTPNR_BEL": "X42Y3/DFF1",
-            "src": "_build_fpga/led_test.v:126.5-132.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56",
+            "src": "_build_fpga/uart_test.v:126.5-132.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56",
             "module_not_derived": "00000000000000000000000000000001"
           },
           "port_directions": {
@@ -3042,7 +3042,7 @@
           "attributes": {
             "BEL_STRENGTH": "00000000000000000000000000000001",
             "NEXTPNR_BEL": "X41Y3/DFF2",
-            "src": "_build_fpga/led_test.v:126.5-132.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56",
+            "src": "_build_fpga/uart_test.v:126.5-132.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56",
             "module_not_derived": "00000000000000000000000000000001"
           },
           "port_directions": {
@@ -3111,7 +3111,7 @@
           "attributes": {
             "BEL_STRENGTH": "00000000000000000000000000000001",
             "NEXTPNR_BEL": "X41Y3/DFF3",
-            "src": "_build_fpga/led_test.v:126.5-132.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56",
+            "src": "_build_fpga/uart_test.v:126.5-132.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56",
             "module_not_derived": "00000000000000000000000000000001"
           },
           "port_directions": {
@@ -3180,7 +3180,7 @@
           "attributes": {
             "BEL_STRENGTH": "00000000000000000000000000000001",
             "NEXTPNR_BEL": "X42Y3/DFF2",
-            "src": "_build_fpga/led_test.v:126.5-132.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56",
+            "src": "_build_fpga/uart_test.v:126.5-132.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56",
             "module_not_derived": "00000000000000000000000000000001"
           },
           "port_directions": {
@@ -3249,7 +3249,7 @@
           "attributes": {
             "BEL_STRENGTH": "00000000000000000000000000000001",
             "NEXTPNR_BEL": "X44Y3/DFF2",
-            "src": "_build_fpga/led_test.v:126.5-132.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56",
+            "src": "_build_fpga/uart_test.v:126.5-132.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56",
             "module_not_derived": "00000000000000000000000000000001"
           },
           "port_directions": {
@@ -3318,7 +3318,7 @@
           "attributes": {
             "BEL_STRENGTH": "00000000000000000000000000000001",
             "NEXTPNR_BEL": "X45Y1/DFF4",
-            "src": "_build_fpga/led_test.v:126.5-132.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56",
+            "src": "_build_fpga/uart_test.v:126.5-132.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56",
             "module_not_derived": "00000000000000000000000000000001"
           },
           "port_directions": {
@@ -3342,7 +3342,7 @@
           "attributes": {
             "BEL_STRENGTH": "00000000000000000000000000000001",
             "NEXTPNR_BEL": "X42Y3/DFF3",
-            "src": "_build_fpga/led_test.v:126.5-132.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56",
+            "src": "_build_fpga/uart_test.v:126.5-132.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56",
             "module_not_derived": "00000000000000000000000000000001"
           },
           "port_directions": {
@@ -3366,7 +3366,7 @@
           "attributes": {
             "BEL_STRENGTH": "00000000000000000000000000000001",
             "NEXTPNR_BEL": "X45Y3/DFF3",
-            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:67.8-67.66",
+            "src": "_build_fpga/uart_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:67.8-67.66",
             "module_not_derived": "00000000000000000000000000000001"
           },
           "port_directions": {
@@ -3392,7 +3392,7 @@
           "attributes": {
             "BEL_STRENGTH": "00000000000000000000000000000001",
             "NEXTPNR_BEL": "X41Y4/DFF5",
-            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:67.8-67.66",
+            "src": "_build_fpga/uart_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:67.8-67.66",
             "module_not_derived": "00000000000000000000000000000001"
           },
           "port_directions": {
@@ -3418,7 +3418,7 @@
           "attributes": {
             "BEL_STRENGTH": "00000000000000000000000000000001",
             "NEXTPNR_BEL": "X39Y3/DFF5",
-            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:67.8-67.66",
+            "src": "_build_fpga/uart_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:67.8-67.66",
             "module_not_derived": "00000000000000000000000000000001"
           },
           "port_directions": {
@@ -3444,7 +3444,7 @@
           "attributes": {
             "BEL_STRENGTH": "00000000000000000000000000000001",
             "NEXTPNR_BEL": "X45Y3/DFF2",
-            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:67.8-67.66",
+            "src": "_build_fpga/uart_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:67.8-67.66",
             "module_not_derived": "00000000000000000000000000000001"
           },
           "port_directions": {
@@ -3470,7 +3470,7 @@
           "attributes": {
             "BEL_STRENGTH": "00000000000000000000000000000001",
             "NEXTPNR_BEL": "X43Y5/DFF0",
-            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:67.8-67.66",
+            "src": "_build_fpga/uart_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:67.8-67.66",
             "module_not_derived": "00000000000000000000000000000001"
           },
           "port_directions": {
@@ -3496,7 +3496,7 @@
           "attributes": {
             "BEL_STRENGTH": "00000000000000000000000000000001",
             "NEXTPNR_BEL": "X45Y2/DFF5",
-            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:67.8-67.66",
+            "src": "_build_fpga/uart_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:67.8-67.66",
             "module_not_derived": "00000000000000000000000000000001"
           },
           "port_directions": {
@@ -3522,7 +3522,7 @@
           "attributes": {
             "BEL_STRENGTH": "00000000000000000000000000000001",
             "NEXTPNR_BEL": "X43Y4/DFF0",
-            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:67.8-67.66",
+            "src": "_build_fpga/uart_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:67.8-67.66",
             "module_not_derived": "00000000000000000000000000000001"
           },
           "port_directions": {
@@ -3548,7 +3548,7 @@
           "attributes": {
             "BEL_STRENGTH": "00000000000000000000000000000001",
             "NEXTPNR_BEL": "X39Y3/DFF4",
-            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:67.8-67.66",
+            "src": "_build_fpga/uart_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:67.8-67.66",
             "module_not_derived": "00000000000000000000000000000001"
           },
           "port_directions": {
@@ -3574,7 +3574,7 @@
           "attributes": {
             "BEL_STRENGTH": "00000000000000000000000000000001",
             "NEXTPNR_BEL": "X39Y3/DFF2",
-            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:67.8-67.66",
+            "src": "_build_fpga/uart_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:67.8-67.66",
             "module_not_derived": "00000000000000000000000000000001"
           },
           "port_directions": {
@@ -3600,7 +3600,7 @@
           "attributes": {
             "BEL_STRENGTH": "00000000000000000000000000000001",
             "NEXTPNR_BEL": "X45Y5/DFF4",
-            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:67.8-67.66",
+            "src": "_build_fpga/uart_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:67.8-67.66",
             "module_not_derived": "00000000000000000000000000000001"
           },
           "port_directions": {
@@ -3626,7 +3626,7 @@
           "attributes": {
             "BEL_STRENGTH": "00000000000000000000000000000001",
             "NEXTPNR_BEL": "X40Y3/DFF2",
-            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:67.8-67.66",
+            "src": "_build_fpga/uart_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:67.8-67.66",
             "module_not_derived": "00000000000000000000000000000001"
           },
           "port_directions": {
@@ -3652,7 +3652,7 @@
           "attributes": {
             "BEL_STRENGTH": "00000000000000000000000000000001",
             "NEXTPNR_BEL": "X40Y3/DFF1",
-            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:67.8-67.66",
+            "src": "_build_fpga/uart_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:67.8-67.66",
             "module_not_derived": "00000000000000000000000000000001"
           },
           "port_directions": {
@@ -3678,7 +3678,7 @@
           "attributes": {
             "BEL_STRENGTH": "00000000000000000000000000000001",
             "NEXTPNR_BEL": "X44Y3/DFF5",
-            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:67.8-67.66",
+            "src": "_build_fpga/uart_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:67.8-67.66",
             "module_not_derived": "00000000000000000000000000000001"
           },
           "port_directions": {
@@ -3704,7 +3704,7 @@
           "attributes": {
             "BEL_STRENGTH": "00000000000000000000000000000001",
             "NEXTPNR_BEL": "X43Y4/DFF1",
-            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:67.8-67.66",
+            "src": "_build_fpga/uart_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:67.8-67.66",
             "module_not_derived": "00000000000000000000000000000001"
           },
           "port_directions": {
@@ -3730,7 +3730,7 @@
           "attributes": {
             "BEL_STRENGTH": "00000000000000000000000000000001",
             "NEXTPNR_BEL": "X40Y4/DFF3",
-            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:67.8-67.66",
+            "src": "_build_fpga/uart_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:67.8-67.66",
             "module_not_derived": "00000000000000000000000000000001"
           },
           "port_directions": {
@@ -3756,7 +3756,7 @@
           "attributes": {
             "BEL_STRENGTH": "00000000000000000000000000000001",
             "NEXTPNR_BEL": "X42Y5/DFF2",
-            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:67.8-67.66",
+            "src": "_build_fpga/uart_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:67.8-67.66",
             "module_not_derived": "00000000000000000000000000000001"
           },
           "port_directions": {
@@ -3782,7 +3782,7 @@
           "attributes": {
             "BEL_STRENGTH": "00000000000000000000000000000001",
             "NEXTPNR_BEL": "X40Y3/DFF3",
-            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:67.8-67.66",
+            "src": "_build_fpga/uart_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:67.8-67.66",
             "module_not_derived": "00000000000000000000000000000001"
           },
           "port_directions": {
@@ -3808,7 +3808,7 @@
           "attributes": {
             "BEL_STRENGTH": "00000000000000000000000000000001",
             "NEXTPNR_BEL": "X40Y1/DFF0",
-            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:67.8-67.66",
+            "src": "_build_fpga/uart_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:67.8-67.66",
             "module_not_derived": "00000000000000000000000000000001"
           },
           "port_directions": {
@@ -3834,7 +3834,7 @@
           "attributes": {
             "BEL_STRENGTH": "00000000000000000000000000000001",
             "NEXTPNR_BEL": "X40Y4/DFF5",
-            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:67.8-67.66",
+            "src": "_build_fpga/uart_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:67.8-67.66",
             "module_not_derived": "00000000000000000000000000000001"
           },
           "port_directions": {
@@ -3860,7 +3860,7 @@
           "attributes": {
             "BEL_STRENGTH": "00000000000000000000000000000001",
             "NEXTPNR_BEL": "X41Y4/DFF3",
-            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:67.8-67.66",
+            "src": "_build_fpga/uart_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:67.8-67.66",
             "module_not_derived": "00000000000000000000000000000001"
           },
           "port_directions": {
@@ -3886,7 +3886,7 @@
           "attributes": {
             "BEL_STRENGTH": "00000000000000000000000000000001",
             "NEXTPNR_BEL": "X42Y5/DFF0",
-            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:67.8-67.66",
+            "src": "_build_fpga/uart_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:67.8-67.66",
             "module_not_derived": "00000000000000000000000000000001"
           },
           "port_directions": {
@@ -3912,7 +3912,7 @@
           "attributes": {
             "BEL_STRENGTH": "00000000000000000000000000000001",
             "NEXTPNR_BEL": "X40Y2/DFF3",
-            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:67.8-67.66",
+            "src": "_build_fpga/uart_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:67.8-67.66",
             "module_not_derived": "00000000000000000000000000000001"
           },
           "port_directions": {
@@ -3938,7 +3938,7 @@
           "attributes": {
             "BEL_STRENGTH": "00000000000000000000000000000001",
             "NEXTPNR_BEL": "X40Y1/DFF2",
-            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:67.8-67.66",
+            "src": "_build_fpga/uart_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:67.8-67.66",
             "module_not_derived": "00000000000000000000000000000001"
           },
           "port_directions": {
@@ -3964,7 +3964,7 @@
           "attributes": {
             "BEL_STRENGTH": "00000000000000000000000000000001",
             "NEXTPNR_BEL": "X40Y4/DFF2",
-            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:67.8-67.66",
+            "src": "_build_fpga/uart_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:67.8-67.66",
             "module_not_derived": "00000000000000000000000000000001"
           },
           "port_directions": {
@@ -3990,7 +3990,7 @@
           "attributes": {
             "BEL_STRENGTH": "00000000000000000000000000000001",
             "NEXTPNR_BEL": "X42Y5/DFF1",
-            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:67.8-67.66",
+            "src": "_build_fpga/uart_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:67.8-67.66",
             "module_not_derived": "00000000000000000000000000000001"
           },
           "port_directions": {
@@ -4016,7 +4016,7 @@
           "attributes": {
             "BEL_STRENGTH": "00000000000000000000000000000001",
             "NEXTPNR_BEL": "X40Y2/DFF2",
-            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:67.8-67.66",
+            "src": "_build_fpga/uart_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:67.8-67.66",
             "module_not_derived": "00000000000000000000000000000001"
           },
           "port_directions": {
@@ -4042,7 +4042,7 @@
           "attributes": {
             "BEL_STRENGTH": "00000000000000000000000000000001",
             "NEXTPNR_BEL": "X40Y1/DFF1",
-            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:67.8-67.66",
+            "src": "_build_fpga/uart_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:67.8-67.66",
             "module_not_derived": "00000000000000000000000000000001"
           },
           "port_directions": {
@@ -4068,7 +4068,7 @@
           "attributes": {
             "BEL_STRENGTH": "00000000000000000000000000000001",
             "NEXTPNR_BEL": "X44Y3/DFF4",
-            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:67.8-67.66",
+            "src": "_build_fpga/uart_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:67.8-67.66",
             "module_not_derived": "00000000000000000000000000000001"
           },
           "port_directions": {
@@ -4094,7 +4094,7 @@
           "attributes": {
             "BEL_STRENGTH": "00000000000000000000000000000001",
             "NEXTPNR_BEL": "X40Y4/DFF4",
-            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:67.8-67.66",
+            "src": "_build_fpga/uart_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:67.8-67.66",
             "module_not_derived": "00000000000000000000000000000001"
           },
           "port_directions": {
@@ -4120,7 +4120,7 @@
           "attributes": {
             "BEL_STRENGTH": "00000000000000000000000000000001",
             "NEXTPNR_BEL": "X40Y2/DFF1",
-            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:67.8-67.66",
+            "src": "_build_fpga/uart_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:67.8-67.66",
             "module_not_derived": "00000000000000000000000000000001"
           },
           "port_directions": {
@@ -4146,7 +4146,7 @@
           "attributes": {
             "BEL_STRENGTH": "00000000000000000000000000000001",
             "NEXTPNR_BEL": "X41Y4/DFF4",
-            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:67.8-67.66",
+            "src": "_build_fpga/uart_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:67.8-67.66",
             "module_not_derived": "00000000000000000000000000000001"
           },
           "port_directions": {
@@ -4172,7 +4172,7 @@
           "attributes": {
             "BEL_STRENGTH": "00000000000000000000000000000001",
             "NEXTPNR_BEL": "X40Y1/DFF3",
-            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:67.8-67.66",
+            "src": "_build_fpga/uart_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:67.8-67.66",
             "module_not_derived": "00000000000000000000000000000001"
           },
           "port_directions": {
@@ -4198,7 +4198,7 @@
           "attributes": {
             "BEL_STRENGTH": "00000000000000000000000000000001",
             "NEXTPNR_BEL": "X42Y4/DFF5",
-            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:67.8-67.66",
+            "src": "_build_fpga/uart_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:67.8-67.66",
             "module_not_derived": "00000000000000000000000000000001"
           },
           "port_directions": {
@@ -4224,7 +4224,7 @@
           "attributes": {
             "BEL_STRENGTH": "00000000000000000000000000000001",
             "NEXTPNR_BEL": "X40Y2/DFF0",
-            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:67.8-67.66",
+            "src": "_build_fpga/uart_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:67.8-67.66",
             "module_not_derived": "00000000000000000000000000000001"
           },
           "port_directions": {
@@ -4250,7 +4250,7 @@
           "attributes": {
             "BEL_STRENGTH": "00000000000000000000000000000001",
             "NEXTPNR_BEL": "X41Y2/DFF5",
-            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:67.8-67.66",
+            "src": "_build_fpga/uart_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:67.8-67.66",
             "module_not_derived": "00000000000000000000000000000001"
           },
           "port_directions": {
@@ -4276,7 +4276,7 @@
           "attributes": {
             "BEL_STRENGTH": "00000000000000000000000000000001",
             "NEXTPNR_BEL": "X40Y3/DFF0",
-            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:67.8-67.66",
+            "src": "_build_fpga/uart_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:67.8-67.66",
             "module_not_derived": "00000000000000000000000000000001"
           },
           "port_directions": {
@@ -4302,7 +4302,7 @@
           "attributes": {
             "BEL_STRENGTH": "00000000000000000000000000000001",
             "NEXTPNR_BEL": "X41Y3/DFF5",
-            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:67.8-67.66",
+            "src": "_build_fpga/uart_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:67.8-67.66",
             "module_not_derived": "00000000000000000000000000000001"
           },
           "port_directions": {
@@ -4328,7 +4328,7 @@
           "attributes": {
             "BEL_STRENGTH": "00000000000000000000000000000001",
             "NEXTPNR_BEL": "X42Y4/DFF4",
-            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:67.8-67.66",
+            "src": "_build_fpga/uart_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:67.8-67.66",
             "module_not_derived": "00000000000000000000000000000001"
           },
           "port_directions": {
@@ -4354,7 +4354,7 @@
           "attributes": {
             "BEL_STRENGTH": "00000000000000000000000000000001",
             "NEXTPNR_BEL": "X41Y4/DFF2",
-            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:67.8-67.66",
+            "src": "_build_fpga/uart_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:67.8-67.66",
             "module_not_derived": "00000000000000000000000000000001"
           },
           "port_directions": {
@@ -4380,7 +4380,7 @@
           "attributes": {
             "BEL_STRENGTH": "00000000000000000000000000000001",
             "NEXTPNR_BEL": "X39Y3/DFF0",
-            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:67.8-67.66",
+            "src": "_build_fpga/uart_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:67.8-67.66",
             "module_not_derived": "00000000000000000000000000000001"
           },
           "port_directions": {
@@ -4406,7 +4406,7 @@
           "attributes": {
             "BEL_STRENGTH": "00000000000000000000000000000001",
             "NEXTPNR_BEL": "X43Y5/DFF1",
-            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:67.8-67.66",
+            "src": "_build_fpga/uart_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:67.8-67.66",
             "module_not_derived": "00000000000000000000000000000001"
           },
           "port_directions": {
@@ -4432,7 +4432,7 @@
           "attributes": {
             "BEL_STRENGTH": "00000000000000000000000000000001",
             "NEXTPNR_BEL": "X39Y3/DFF1",
-            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:67.8-67.66",
+            "src": "_build_fpga/uart_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:67.8-67.66",
             "module_not_derived": "00000000000000000000000000000001"
           },
           "port_directions": {
@@ -4458,7 +4458,7 @@
           "attributes": {
             "BEL_STRENGTH": "00000000000000000000000000000001",
             "NEXTPNR_BEL": "X41Y2/DFF4",
-            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:67.8-67.66",
+            "src": "_build_fpga/uart_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:67.8-67.66",
             "module_not_derived": "00000000000000000000000000000001"
           },
           "port_directions": {
@@ -4484,7 +4484,7 @@
           "attributes": {
             "BEL_STRENGTH": "00000000000000000000000000000001",
             "NEXTPNR_BEL": "X43Y4/DFF4",
-            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56",
+            "src": "_build_fpga/uart_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56",
             "module_not_derived": "00000000000000000000000000000001"
           },
           "port_directions": {
@@ -4508,7 +4508,7 @@
           "attributes": {
             "BEL_STRENGTH": "00000000000000000000000000000001",
             "NEXTPNR_BEL": "X45Y3/DFF4",
-            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56",
+            "src": "_build_fpga/uart_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56",
             "module_not_derived": "00000000000000000000000000000001"
           },
           "port_directions": {
@@ -4532,7 +4532,7 @@
           "attributes": {
             "BEL_STRENGTH": "00000000000000000000000000000001",
             "NEXTPNR_BEL": "X39Y4/DFF2",
-            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56",
+            "src": "_build_fpga/uart_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56",
             "module_not_derived": "00000000000000000000000000000001"
           },
           "port_directions": {
@@ -4556,7 +4556,7 @@
           "attributes": {
             "BEL_STRENGTH": "00000000000000000000000000000001",
             "NEXTPNR_BEL": "X41Y4/DFF0",
-            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56",
+            "src": "_build_fpga/uart_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56",
             "module_not_derived": "00000000000000000000000000000001"
           },
           "port_directions": {
@@ -4580,7 +4580,7 @@
           "attributes": {
             "BEL_STRENGTH": "00000000000000000000000000000001",
             "NEXTPNR_BEL": "X43Y4/DFF5",
-            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56",
+            "src": "_build_fpga/uart_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56",
             "module_not_derived": "00000000000000000000000000000001"
           },
           "port_directions": {
@@ -4604,7 +4604,7 @@
           "attributes": {
             "BEL_STRENGTH": "00000000000000000000000000000001",
             "NEXTPNR_BEL": "X41Y4/DFF1",
-            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56",
+            "src": "_build_fpga/uart_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56",
             "module_not_derived": "00000000000000000000000000000001"
           },
           "port_directions": {
@@ -4628,7 +4628,7 @@
           "attributes": {
             "BEL_STRENGTH": "00000000000000000000000000000001",
             "NEXTPNR_BEL": "X40Y3/DFF5",
-            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56",
+            "src": "_build_fpga/uart_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56",
             "module_not_derived": "00000000000000000000000000000001"
           },
           "port_directions": {
@@ -4652,7 +4652,7 @@
           "attributes": {
             "BEL_STRENGTH": "00000000000000000000000000000001",
             "NEXTPNR_BEL": "X44Y4/DFF3",
-            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56",
+            "src": "_build_fpga/uart_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56",
             "module_not_derived": "00000000000000000000000000000001"
           },
           "port_directions": {
@@ -4676,7 +4676,7 @@
           "attributes": {
             "BEL_STRENGTH": "00000000000000000000000000000001",
             "NEXTPNR_BEL": "X45Y3/DFF0",
-            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56",
+            "src": "_build_fpga/uart_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56",
             "module_not_derived": "00000000000000000000000000000001"
           },
           "port_directions": {
@@ -4700,7 +4700,7 @@
           "attributes": {
             "BEL_STRENGTH": "00000000000000000000000000000001",
             "NEXTPNR_BEL": "X43Y5/DFF4",
-            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56",
+            "src": "_build_fpga/uart_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56",
             "module_not_derived": "00000000000000000000000000000001"
           },
           "port_directions": {
@@ -4724,7 +4724,7 @@
           "attributes": {
             "BEL_STRENGTH": "00000000000000000000000000000001",
             "NEXTPNR_BEL": "X45Y4/DFF2",
-            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56",
+            "src": "_build_fpga/uart_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56",
             "module_not_derived": "00000000000000000000000000000001"
           },
           "port_directions": {
@@ -4748,7 +4748,7 @@
           "attributes": {
             "BEL_STRENGTH": "00000000000000000000000000000001",
             "NEXTPNR_BEL": "X39Y4/DFF5",
-            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56",
+            "src": "_build_fpga/uart_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56",
             "module_not_derived": "00000000000000000000000000000001"
           },
           "port_directions": {
@@ -4772,7 +4772,7 @@
           "attributes": {
             "BEL_STRENGTH": "00000000000000000000000000000001",
             "NEXTPNR_BEL": "X42Y4/DFF2",
-            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56",
+            "src": "_build_fpga/uart_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56",
             "module_not_derived": "00000000000000000000000000000001"
           },
           "port_directions": {
@@ -4796,7 +4796,7 @@
           "attributes": {
             "BEL_STRENGTH": "00000000000000000000000000000001",
             "NEXTPNR_BEL": "X45Y4/DFF4",
-            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56",
+            "src": "_build_fpga/uart_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56",
             "module_not_derived": "00000000000000000000000000000001"
           },
           "port_directions": {
@@ -4820,7 +4820,7 @@
           "attributes": {
             "BEL_STRENGTH": "00000000000000000000000000000001",
             "NEXTPNR_BEL": "X40Y1/DFF5",
-            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56",
+            "src": "_build_fpga/uart_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56",
             "module_not_derived": "00000000000000000000000000000001"
           },
           "port_directions": {
@@ -4844,7 +4844,7 @@
           "attributes": {
             "BEL_STRENGTH": "00000000000000000000000000000001",
             "NEXTPNR_BEL": "X44Y4/DFF4",
-            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56",
+            "src": "_build_fpga/uart_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56",
             "module_not_derived": "00000000000000000000000000000001"
           },
           "port_directions": {
@@ -4868,7 +4868,7 @@
           "attributes": {
             "BEL_STRENGTH": "00000000000000000000000000000001",
             "NEXTPNR_BEL": "X45Y4/DFF3",
-            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56",
+            "src": "_build_fpga/uart_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56",
             "module_not_derived": "00000000000000000000000000000001"
           },
           "port_directions": {
@@ -4892,7 +4892,7 @@
           "attributes": {
             "BEL_STRENGTH": "00000000000000000000000000000001",
             "NEXTPNR_BEL": "X44Y4/DFF0",
-            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56",
+            "src": "_build_fpga/uart_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56",
             "module_not_derived": "00000000000000000000000000000001"
           },
           "port_directions": {
@@ -4916,7 +4916,7 @@
           "attributes": {
             "BEL_STRENGTH": "00000000000000000000000000000001",
             "NEXTPNR_BEL": "X44Y3/DFF0",
-            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56",
+            "src": "_build_fpga/uart_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56",
             "module_not_derived": "00000000000000000000000000000001"
           },
           "port_directions": {
@@ -4940,7 +4940,7 @@
           "attributes": {
             "BEL_STRENGTH": "00000000000000000000000000000001",
             "NEXTPNR_BEL": "X44Y4/DFF2",
-            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56",
+            "src": "_build_fpga/uart_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56",
             "module_not_derived": "00000000000000000000000000000001"
           },
           "port_directions": {
@@ -4964,7 +4964,7 @@
           "attributes": {
             "BEL_STRENGTH": "00000000000000000000000000000001",
             "NEXTPNR_BEL": "X46Y3/DFF2",
-            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56",
+            "src": "_build_fpga/uart_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56",
             "module_not_derived": "00000000000000000000000000000001"
           },
           "port_directions": {
@@ -4988,7 +4988,7 @@
           "attributes": {
             "BEL_STRENGTH": "00000000000000000000000000000001",
             "NEXTPNR_BEL": "X45Y2/DFF2",
-            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56",
+            "src": "_build_fpga/uart_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56",
             "module_not_derived": "00000000000000000000000000000001"
           },
           "port_directions": {
@@ -5012,7 +5012,7 @@
           "attributes": {
             "BEL_STRENGTH": "00000000000000000000000000000001",
             "NEXTPNR_BEL": "X44Y4/DFF5",
-            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56",
+            "src": "_build_fpga/uart_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56",
             "module_not_derived": "00000000000000000000000000000001"
           },
           "port_directions": {
@@ -5036,7 +5036,7 @@
           "attributes": {
             "BEL_STRENGTH": "00000000000000000000000000000001",
             "NEXTPNR_BEL": "X44Y3/DFF1",
-            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56",
+            "src": "_build_fpga/uart_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56",
             "module_not_derived": "00000000000000000000000000000001"
           },
           "port_directions": {
@@ -5060,7 +5060,7 @@
           "attributes": {
             "BEL_STRENGTH": "00000000000000000000000000000001",
             "NEXTPNR_BEL": "X44Y5/DFF4",
-            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56",
+            "src": "_build_fpga/uart_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56",
             "module_not_derived": "00000000000000000000000000000001"
           },
           "port_directions": {
@@ -5084,7 +5084,7 @@
           "attributes": {
             "BEL_STRENGTH": "00000000000000000000000000000001",
             "NEXTPNR_BEL": "X46Y3/DFF5",
-            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56",
+            "src": "_build_fpga/uart_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56",
             "module_not_derived": "00000000000000000000000000000001"
           },
           "port_directions": {
@@ -5108,7 +5108,7 @@
           "attributes": {
             "BEL_STRENGTH": "00000000000000000000000000000001",
             "NEXTPNR_BEL": "X44Y4/DFF1",
-            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56",
+            "src": "_build_fpga/uart_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56",
             "module_not_derived": "00000000000000000000000000000001"
           },
           "port_directions": {
@@ -5132,7 +5132,7 @@
           "attributes": {
             "BEL_STRENGTH": "00000000000000000000000000000001",
             "NEXTPNR_BEL": "X44Y5/DFF1",
-            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56",
+            "src": "_build_fpga/uart_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56",
             "module_not_derived": "00000000000000000000000000000001"
           },
           "port_directions": {
@@ -5156,7 +5156,7 @@
           "attributes": {
             "BEL_STRENGTH": "00000000000000000000000000000001",
             "NEXTPNR_BEL": "X43Y5/DFF3",
-            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56",
+            "src": "_build_fpga/uart_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56",
             "module_not_derived": "00000000000000000000000000000001"
           },
           "port_directions": {
@@ -5180,7 +5180,7 @@
           "attributes": {
             "BEL_STRENGTH": "00000000000000000000000000000001",
             "NEXTPNR_BEL": "X46Y3/DFF4",
-            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56",
+            "src": "_build_fpga/uart_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56",
             "module_not_derived": "00000000000000000000000000000001"
           },
           "port_directions": {
@@ -5204,7 +5204,7 @@
           "attributes": {
             "BEL_STRENGTH": "00000000000000000000000000000001",
             "NEXTPNR_BEL": "X43Y4/DFF2",
-            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56",
+            "src": "_build_fpga/uart_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56",
             "module_not_derived": "00000000000000000000000000000001"
           },
           "port_directions": {
@@ -5228,7 +5228,7 @@
           "attributes": {
             "BEL_STRENGTH": "00000000000000000000000000000001",
             "NEXTPNR_BEL": "X45Y3/DFF1",
-            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56",
+            "src": "_build_fpga/uart_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56",
             "module_not_derived": "00000000000000000000000000000001"
           },
           "port_directions": {
@@ -5252,7 +5252,7 @@
           "attributes": {
             "BEL_STRENGTH": "00000000000000000000000000000001",
             "NEXTPNR_BEL": "X44Y5/DFF0",
-            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56",
+            "src": "_build_fpga/uart_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56",
             "module_not_derived": "00000000000000000000000000000001"
           },
           "port_directions": {
@@ -5276,7 +5276,7 @@
           "attributes": {
             "BEL_STRENGTH": "00000000000000000000000000000001",
             "NEXTPNR_BEL": "X44Y5/DFF3",
-            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56",
+            "src": "_build_fpga/uart_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56",
             "module_not_derived": "00000000000000000000000000000001"
           },
           "port_directions": {
@@ -5300,7 +5300,7 @@
           "attributes": {
             "BEL_STRENGTH": "00000000000000000000000000000001",
             "NEXTPNR_BEL": "X40Y3/DFF4",
-            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56",
+            "src": "_build_fpga/uart_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56",
             "module_not_derived": "00000000000000000000000000000001"
           },
           "port_directions": {
@@ -5324,7 +5324,7 @@
           "attributes": {
             "BEL_STRENGTH": "00000000000000000000000000000001",
             "NEXTPNR_BEL": "X46Y4/DFF1",
-            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56",
+            "src": "_build_fpga/uart_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56",
             "module_not_derived": "00000000000000000000000000000001"
           },
           "port_directions": {
@@ -5348,7 +5348,7 @@
           "attributes": {
             "BEL_STRENGTH": "00000000000000000000000000000001",
             "NEXTPNR_BEL": "X41Y3/DFF0",
-            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56",
+            "src": "_build_fpga/uart_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56",
             "module_not_derived": "00000000000000000000000000000001"
           },
           "port_directions": {
@@ -5372,7 +5372,7 @@
           "attributes": {
             "BEL_STRENGTH": "00000000000000000000000000000001",
             "NEXTPNR_BEL": "X43Y3/DFF5",
-            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56",
+            "src": "_build_fpga/uart_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56",
             "module_not_derived": "00000000000000000000000000000001"
           },
           "port_directions": {
@@ -5396,7 +5396,7 @@
           "attributes": {
             "BEL_STRENGTH": "00000000000000000000000000000001",
             "NEXTPNR_BEL": "X43Y4/DFF3",
-            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56",
+            "src": "_build_fpga/uart_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56",
             "module_not_derived": "00000000000000000000000000000001"
           },
           "port_directions": {
@@ -5420,7 +5420,7 @@
           "attributes": {
             "BEL_STRENGTH": "00000000000000000000000000000001",
             "NEXTPNR_BEL": "X42Y4/DFF0",
-            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56",
+            "src": "_build_fpga/uart_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56",
             "module_not_derived": "00000000000000000000000000000001"
           },
           "port_directions": {
@@ -5444,7 +5444,7 @@
           "attributes": {
             "BEL_STRENGTH": "00000000000000000000000000000001",
             "NEXTPNR_BEL": "X45Y2/DFF3",
-            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56",
+            "src": "_build_fpga/uart_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56",
             "module_not_derived": "00000000000000000000000000000001"
           },
           "port_directions": {
@@ -5468,7 +5468,7 @@
           "attributes": {
             "BEL_STRENGTH": "00000000000000000000000000000001",
             "NEXTPNR_BEL": "X43Y5/DFF5",
-            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56",
+            "src": "_build_fpga/uart_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56",
             "module_not_derived": "00000000000000000000000000000001"
           },
           "port_directions": {
@@ -5492,7 +5492,7 @@
           "attributes": {
             "BEL_STRENGTH": "00000000000000000000000000000001",
             "NEXTPNR_BEL": "X45Y3/DFF5",
-            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56",
+            "src": "_build_fpga/uart_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56",
             "module_not_derived": "00000000000000000000000000000001"
           },
           "port_directions": {
@@ -5516,7 +5516,7 @@
           "attributes": {
             "BEL_STRENGTH": "00000000000000000000000000000001",
             "NEXTPNR_BEL": "X42Y4/DFF3",
-            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56",
+            "src": "_build_fpga/uart_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56",
             "module_not_derived": "00000000000000000000000000000001"
           },
           "port_directions": {
@@ -5540,7 +5540,7 @@
           "attributes": {
             "BEL_STRENGTH": "00000000000000000000000000000001",
             "NEXTPNR_BEL": "X45Y4/DFF5",
-            "src": "_build_fpga/led_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56",
+            "src": "_build_fpga/uart_test.v:70.5-76.8|/usr/bin/../share/yosys/gowin/cells_map.v:19.7-19.56",
             "module_not_derived": "00000000000000000000000000000001"
           },
           "port_directions": {
@@ -6289,7 +6289,7 @@
           "attributes": {
             "BEL_STRENGTH": "00000000000000000000000000000001",
             "NEXTPNR_BEL": "X41Y1/DFF4",
-            "src": "_build_fpga/led_test.v:116.5-122.8|/usr/bin/../share/yosys/gowin/cells_map.v:43.8-43.68",
+            "src": "_build_fpga/uart_test.v:116.5-122.8|/usr/bin/../share/yosys/gowin/cells_map.v:43.8-43.68",
             "module_not_derived": "00000000000000000000000000000001"
           },
           "port_directions": {
@@ -6340,7 +6340,7 @@
           "attributes": {
             "BEL_STRENGTH": "00000000000000000000000000000001",
             "NEXTPNR_BEL": "X42Y3/DFF4",
-            "src": "_build_fpga/led_test.v:116.5-122.8|/usr/bin/../share/yosys/gowin/cells_map.v:43.8-43.68",
+            "src": "_build_fpga/uart_test.v:116.5-122.8|/usr/bin/../share/yosys/gowin/cells_map.v:43.8-43.68",
             "module_not_derived": "00000000000000000000000000000001"
           },
           "port_directions": {
@@ -6393,7 +6393,7 @@
           "attributes": {
             "BEL_STRENGTH": "00000000000000000000000000000001",
             "NEXTPNR_BEL": "X42Y3/DFF5",
-            "src": "_build_fpga/led_test.v:116.5-122.8|/usr/bin/../share/yosys/gowin/cells_map.v:43.8-43.68",
+            "src": "_build_fpga/uart_test.v:116.5-122.8|/usr/bin/../share/yosys/gowin/cells_map.v:43.8-43.68",
             "module_not_derived": "00000000000000000000000000000001"
           },
           "port_directions": {
@@ -6442,7 +6442,7 @@
           "attributes": {
             "BEL_STRENGTH": "00000000000000000000000000000001",
             "NEXTPNR_BEL": "X42Y2/DFF4",
-            "src": "_build_fpga/led_test.v:116.5-122.8|/usr/bin/../share/yosys/gowin/cells_map.v:43.8-43.68",
+            "src": "_build_fpga/uart_test.v:116.5-122.8|/usr/bin/../share/yosys/gowin/cells_map.v:43.8-43.68",
             "module_not_derived": "00000000000000000000000000000001"
           },
           "port_directions": {
@@ -6493,7 +6493,7 @@
           "attributes": {
             "BEL_STRENGTH": "00000000000000000000000000000001",
             "NEXTPNR_BEL": "X43Y2/DFF5",
-            "src": "_build_fpga/led_test.v:116.5-122.8|/usr/bin/../share/yosys/gowin/cells_map.v:43.8-43.68",
+            "src": "_build_fpga/uart_test.v:116.5-122.8|/usr/bin/../share/yosys/gowin/cells_map.v:43.8-43.68",
             "module_not_derived": "00000000000000000000000000000001"
           },
           "port_directions": {
@@ -6573,7 +6573,7 @@
           "attributes": {
             "BEL_STRENGTH": "00000000000000000000000000000001",
             "NEXTPNR_BEL": "X45Y1/DFF0",
-            "src": "_build_fpga/led_test.v:116.5-122.8|/usr/bin/../share/yosys/gowin/cells_map.v:43.8-43.68",
+            "src": "_build_fpga/uart_test.v:116.5-122.8|/usr/bin/../share/yosys/gowin/cells_map.v:43.8-43.68",
             "module_not_derived": "00000000000000000000000000000001"
           },
           "port_directions": {
@@ -6671,7 +6671,7 @@
           "attributes": {
             "BEL_STRENGTH": "00000000000000000000000000000001",
             "NEXTPNR_BEL": "X46Y3/DFF0",
-            "src": "_build_fpga/led_test.v:116.5-122.8|/usr/bin/../share/yosys/gowin/cells_map.v:43.8-43.68",
+            "src": "_build_fpga/uart_test.v:116.5-122.8|/usr/bin/../share/yosys/gowin/cells_map.v:43.8-43.68",
             "module_not_derived": "00000000000000000000000000000001"
           },
           "port_directions": {
@@ -6859,7 +6859,7 @@
           "attributes": {
             "BEL_STRENGTH": "00000000000000000000000000000001",
             "NEXTPNR_BEL": "X46Y3/DFF1",
-            "src": "_build_fpga/led_test.v:116.5-122.8|/usr/bin/../share/yosys/gowin/cells_map.v:43.8-43.68",
+            "src": "_build_fpga/uart_test.v:116.5-122.8|/usr/bin/../share/yosys/gowin/cells_map.v:43.8-43.68",
             "module_not_derived": "00000000000000000000000000000001"
           },
           "port_directions": {
@@ -7248,7 +7248,7 @@
           "attributes": {
             "BEL_STRENGTH": "00000000000000000000000000000001",
             "NEXTPNR_BEL": "X41Y2/DFF2",
-            "src": "_build_fpga/led_test.v:116.5-122.8|/usr/bin/../share/yosys/gowin/cells_map.v:43.8-43.68",
+            "src": "_build_fpga/uart_test.v:116.5-122.8|/usr/bin/../share/yosys/gowin/cells_map.v:43.8-43.68",
             "module_not_derived": "00000000000000000000000000000001"
           },
           "port_directions": {
@@ -7274,7 +7274,7 @@
           "attributes": {
             "BEL_STRENGTH": "00000000000000000000000000000001",
             "NEXTPNR_BEL": "X43Y2/DFF4",
-            "src": "_build_fpga/led_test.v:116.5-122.8|/usr/bin/../share/yosys/gowin/cells_map.v:43.8-43.68",
+            "src": "_build_fpga/uart_test.v:116.5-122.8|/usr/bin/../share/yosys/gowin/cells_map.v:43.8-43.68",
             "module_not_derived": "00000000000000000000000000000001"
           },
           "port_directions": {
@@ -7300,7 +7300,7 @@
           "attributes": {
             "BEL_STRENGTH": "00000000000000000000000000000001",
             "NEXTPNR_BEL": "X41Y2/DFF3",
-            "src": "_build_fpga/led_test.v:116.5-122.8|/usr/bin/../share/yosys/gowin/cells_map.v:43.8-43.68",
+            "src": "_build_fpga/uart_test.v:116.5-122.8|/usr/bin/../share/yosys/gowin/cells_map.v:43.8-43.68",
             "module_not_derived": "00000000000000000000000000000001"
           },
           "port_directions": {
@@ -7491,7 +7491,7 @@
           "attributes": {
             "BEL_STRENGTH": "00000000000000000000000000000001",
             "NEXTPNR_BEL": "X45Y2/DFF0",
-            "src": "_build_fpga/led_test.v:102.5-107.8|/usr/bin/../share/yosys/gowin/cells_map.v:31.7-31.59",
+            "src": "_build_fpga/uart_test.v:102.5-107.8|/usr/bin/../share/yosys/gowin/cells_map.v:31.7-31.59",
             "module_not_derived": "00000000000000000000000000000001"
           },
           "port_directions": {
@@ -7538,7 +7538,7 @@
           "attributes": {
             "BEL_STRENGTH": "00000000000000000000000000000001",
             "NEXTPNR_BEL": "X46Y1/DFF4",
-            "src": "_build_fpga/led_test.v:102.5-107.8|/usr/bin/../share/yosys/gowin/cells_map.v:31.7-31.59",
+            "src": "_build_fpga/uart_test.v:102.5-107.8|/usr/bin/../share/yosys/gowin/cells_map.v:31.7-31.59",
             "module_not_derived": "00000000000000000000000000000001"
           },
           "port_directions": {
@@ -7587,7 +7587,7 @@
           "attributes": {
             "BEL_STRENGTH": "00000000000000000000000000000001",
             "NEXTPNR_BEL": "X46Y1/DFF5",
-            "src": "_build_fpga/led_test.v:102.5-107.8|/usr/bin/../share/yosys/gowin/cells_map.v:31.7-31.59",
+            "src": "_build_fpga/uart_test.v:102.5-107.8|/usr/bin/../share/yosys/gowin/cells_map.v:31.7-31.59",
             "module_not_derived": "00000000000000000000000000000001"
           },
           "port_directions": {
@@ -7638,7 +7638,7 @@
           "attributes": {
             "BEL_STRENGTH": "00000000000000000000000000000001",
             "NEXTPNR_BEL": "X45Y1/DFF2",
-            "src": "_build_fpga/led_test.v:102.5-107.8|/usr/bin/../share/yosys/gowin/cells_map.v:31.7-31.59",
+            "src": "_build_fpga/uart_test.v:102.5-107.8|/usr/bin/../share/yosys/gowin/cells_map.v:31.7-31.59",
             "module_not_derived": "00000000000000000000000000000001"
           },
           "port_directions": {
@@ -7685,7 +7685,7 @@
           "attributes": {
             "BEL_STRENGTH": "00000000000000000000000000000001",
             "NEXTPNR_BEL": "X46Y1/DFF3",
-            "src": "_build_fpga/led_test.v:102.5-107.8|/usr/bin/../share/yosys/gowin/cells_map.v:31.7-31.59",
+            "src": "_build_fpga/uart_test.v:102.5-107.8|/usr/bin/../share/yosys/gowin/cells_map.v:31.7-31.59",
             "module_not_derived": "00000000000000000000000000000001"
           },
           "port_directions": {
@@ -7734,7 +7734,7 @@
           "attributes": {
             "BEL_STRENGTH": "00000000000000000000000000000001",
             "NEXTPNR_BEL": "X46Y2/DFF0",
-            "src": "_build_fpga/led_test.v:102.5-107.8|/usr/bin/../share/yosys/gowin/cells_map.v:31.7-31.59",
+            "src": "_build_fpga/uart_test.v:102.5-107.8|/usr/bin/../share/yosys/gowin/cells_map.v:31.7-31.59",
             "module_not_derived": "00000000000000000000000000000001"
           },
           "port_directions": {
@@ -7812,7 +7812,7 @@
           "attributes": {
             "BEL_STRENGTH": "00000000000000000000000000000001",
             "NEXTPNR_BEL": "X46Y2/DFF1",
-            "src": "_build_fpga/led_test.v:102.5-107.8|/usr/bin/../share/yosys/gowin/cells_map.v:31.7-31.59",
+            "src": "_build_fpga/uart_test.v:102.5-107.8|/usr/bin/../share/yosys/gowin/cells_map.v:31.7-31.59",
             "module_not_derived": "00000000000000000000000000000001"
           },
           "port_directions": {
@@ -7908,7 +7908,7 @@
           "attributes": {
             "BEL_STRENGTH": "00000000000000000000000000000001",
             "NEXTPNR_BEL": "X46Y2/DFF4",
-            "src": "_build_fpga/led_test.v:102.5-107.8|/usr/bin/../share/yosys/gowin/cells_map.v:31.7-31.59",
+            "src": "_build_fpga/uart_test.v:102.5-107.8|/usr/bin/../share/yosys/gowin/cells_map.v:31.7-31.59",
             "module_not_derived": "00000000000000000000000000000001"
           },
           "port_directions": {
@@ -8885,7 +8885,7 @@
           "attributes": {
             "BEL_STRENGTH": "00000000000000000000000000000001",
             "NEXTPNR_BEL": "X46Y1/DFF2",
-            "src": "_build_fpga/led_test.v:102.5-107.8|/usr/bin/../share/yosys/gowin/cells_map.v:31.7-31.59",
+            "src": "_build_fpga/uart_test.v:102.5-107.8|/usr/bin/../share/yosys/gowin/cells_map.v:31.7-31.59",
             "module_not_derived": "00000000000000000000000000000001"
           },
           "port_directions": {
@@ -8909,7 +8909,7 @@
           "attributes": {
             "BEL_STRENGTH": "00000000000000000000000000000001",
             "NEXTPNR_BEL": "X46Y2/DFF5",
-            "src": "_build_fpga/led_test.v:102.5-107.8|/usr/bin/../share/yosys/gowin/cells_map.v:31.7-31.59",
+            "src": "_build_fpga/uart_test.v:102.5-107.8|/usr/bin/../share/yosys/gowin/cells_map.v:31.7-31.59",
             "module_not_derived": "00000000000000000000000000000001"
           },
           "port_directions": {
@@ -8935,7 +8935,7 @@
           "attributes": {
             "BEL_STRENGTH": "00000000000000000000000000000101",
             "NEXTPNR_BEL": "X49Y0/IOBA",
-            "src": "_build_fpga/led_test.v:7.12-7.19",
+            "src": "_build_fpga/uart_test.v:7.12-7.19",
             "&IO_TYPE=LVCMOS33": "00000000000000000000000000000001",
             "keep": "00000000000000000000000000000001"
           },
@@ -9753,7 +9753,7 @@
           "bits": [ 9487 ] ,
           "attributes": {
             "ROUTING": " ",
-            "src": "_build_fpga/led_test.v:6.11-6.16"
+            "src": "_build_fpga/uart_test.v:6.11-6.16"
           }
         },
         "_47_LUT4_I0_I2_MUX2_LUT5_O_I1": {
@@ -9826,7 +9826,7 @@
           "attributes": {
             "ROUTING": "X42Y3/N130;X42Y3/N130/Q0;1;X42Y2/W230;X42Y2/W230/N131;1;X41Y2/B1;X41Y2/B1/W231;1;X41Y2/A0;X41Y2/A0/N271;1;X42Y3/Q0;;1;X42Y3/W130;X42Y3/W130/Q0;1;X41Y3/N270;X41Y3/N270/W131;1",
             "unused_bits": "0 ",
-            "src": "_build_fpga/led_test.v:31.16-31.19"
+            "src": "_build_fpga/uart_test.v:31.16-31.19"
           }
         },
         "_46_LUT4_I0_F": {
@@ -9858,7 +9858,7 @@
           "attributes": {
             "ROUTING": "X43Y2/A1;X43Y2/A1/X03;1;X43Y2/X03;X43Y2/X03/N261;1;X43Y2/A0;X43Y2/A0/X03;1;X43Y3/N260;X43Y3/N260/E121;1;X42Y3/EW20;X42Y3/EW20/Q1;1;X42Y3/Q1;;1",
             "unused_bits": "0 ",
-            "src": "_build_fpga/led_test.v:31.16-31.19"
+            "src": "_build_fpga/uart_test.v:31.16-31.19"
           }
         },
         "_45_LUT4_I1_F": {
@@ -9890,7 +9890,7 @@
           "attributes": {
             "ROUTING": "X41Y1/A0;X41Y1/A0/X01;1;X41Y3/Q2;;1;X41Y3/N220;X41Y3/N220/Q2;1;X41Y1/X01;X41Y1/X01/N222;1;X41Y1/A1;X41Y1/A1/X01;1",
             "unused_bits": "0 ",
-            "src": "_build_fpga/led_test.v:31.16-31.19"
+            "src": "_build_fpga/uart_test.v:31.16-31.19"
           }
         },
         "_44_LUT4_I1_F": {
@@ -9922,7 +9922,7 @@
           "attributes": {
             "ROUTING": "X41Y1/X02;X41Y1/X02/N232;1;X41Y1/A2;X41Y1/A2/X02;1;X41Y3/Q3;;1;X41Y3/N230;X41Y3/N230/Q3;1;X41Y1/B3;X41Y1/B3/N232;1",
             "unused_bits": "0 ",
-            "src": "_build_fpga/led_test.v:31.16-31.19"
+            "src": "_build_fpga/uart_test.v:31.16-31.19"
           }
         },
         "_43_LUT4_I0_F": {
@@ -9954,7 +9954,7 @@
           "attributes": {
             "ROUTING": "X43Y3/N210;X43Y3/N210/E111;1;X43Y2/B3;X43Y2/B3/N211;1;X43Y2/A2;X43Y2/A2/N251;1;X42Y3/Q2;;1;X42Y3/EW10;X42Y3/EW10/Q2;1;X43Y3/N250;X43Y3/N250/E111;1",
             "unused_bits": "0 ",
-            "src": "_build_fpga/led_test.v:31.16-31.19"
+            "src": "_build_fpga/uart_test.v:31.16-31.19"
           }
         },
         "_42_LUT4_I0_F": {
@@ -10021,7 +10021,7 @@
           "attributes": {
             "ROUTING": "X45Y1/Q4;;1;X45Y1/X03;X45Y1/X03/Q4;1;X45Y1/D1;X45Y1/D1/X03;1",
             "unused_bits": "0 ",
-            "src": "_build_fpga/led_test.v:31.16-31.19"
+            "src": "_build_fpga/uart_test.v:31.16-31.19"
           }
         },
         "_35_DFFE_Q_1_D": {
@@ -10037,7 +10037,7 @@
           "attributes": {
             "ROUTING": "X42Y3/N230;X42Y3/N230/Q3;1;X42Y2/B3;X42Y2/B3/N231;1;X42Y3/Q3;;1;X42Y3/SN10;X42Y3/SN10/Q3;1;X42Y2/A2;X42Y2/A2/N111;1",
             "unused_bits": "0 ",
-            "src": "_build_fpga/led_test.v:31.16-31.19"
+            "src": "_build_fpga/uart_test.v:31.16-31.19"
           }
         },
         "_35_DFFE_Q_D": {
@@ -10052,7 +10052,7 @@
           "bits": [ 10460 ] ,
           "attributes": {
             "ROUTING": "X45Y3/Q2;;1;X45Y3/E130;X45Y3/E130/Q2;1;X45Y3/N260;X45Y3/N260/E130;1;X45Y2/D5;X45Y2/D5/N261;1",
-            "src": "_build_fpga/led_test.v:21.17-21.20"
+            "src": "_build_fpga/uart_test.v:21.17-21.20"
           }
         },
         "_18[33]": {
@@ -10060,7 +10060,7 @@
           "bits": [ 10455 ] ,
           "attributes": {
             "ROUTING": "X43Y5/Q0;;1;X43Y5/N200;X43Y5/N200/Q0;1;X43Y4/D0;X43Y4/D0/N201;1",
-            "src": "_build_fpga/led_test.v:21.17-21.20"
+            "src": "_build_fpga/uart_test.v:21.17-21.20"
           }
         },
         "_18[34]": {
@@ -10068,7 +10068,7 @@
           "bits": [ 10449 ] ,
           "attributes": {
             "ROUTING": "X39Y3/Q2;;1;X39Y3/S100;X39Y3/S100/Q2;1;X39Y3/D4;X39Y3/D4/S100;1",
-            "src": "_build_fpga/led_test.v:21.17-21.20"
+            "src": "_build_fpga/uart_test.v:21.17-21.20"
           }
         },
         "_18[53]": {
@@ -10076,7 +10076,7 @@
           "bits": [ 10437 ] ,
           "attributes": {
             "ROUTING": "X40Y3/Q1;;1;X40Y3/X06;X40Y3/X06/Q1;1;X40Y3/D3;X40Y3/D3/X06;1",
-            "src": "_build_fpga/led_test.v:21.17-21.20"
+            "src": "_build_fpga/uart_test.v:21.17-21.20"
           }
         },
         "_18[58]": {
@@ -10084,7 +10084,7 @@
           "bits": [ 10431 ] ,
           "attributes": {
             "ROUTING": "X40Y4/Q3;;1;X40Y4/X02;X40Y4/X02/Q3;1;X40Y4/D5;X40Y4/D5/X02;1",
-            "src": "_build_fpga/led_test.v:21.17-21.20"
+            "src": "_build_fpga/uart_test.v:21.17-21.20"
           }
         },
         "_18[59]": {
@@ -10092,7 +10092,7 @@
           "bits": [ 10425 ] ,
           "attributes": {
             "ROUTING": "X42Y5/Q2;;1;X42Y5/W100;X42Y5/W100/Q2;1;X42Y5/D0;X42Y5/D0/W100;1",
-            "src": "_build_fpga/led_test.v:21.17-21.20"
+            "src": "_build_fpga/uart_test.v:21.17-21.20"
           }
         },
         "_18[61]": {
@@ -10100,7 +10100,7 @@
           "bits": [ 10420 ] ,
           "attributes": {
             "ROUTING": "X40Y3/Q3;;1;X40Y3/N100;X40Y3/N100/Q3;1;X40Y2/D3;X40Y2/D3/N101;1",
-            "src": "_build_fpga/led_test.v:21.17-21.20"
+            "src": "_build_fpga/uart_test.v:21.17-21.20"
           }
         },
         "_18[62]": {
@@ -10108,7 +10108,7 @@
           "bits": [ 10415 ] ,
           "attributes": {
             "ROUTING": "X40Y1/Q0;;1;X40Y1/W130;X40Y1/W130/Q0;1;X40Y1/D2;X40Y1/D2/W130;1",
-            "src": "_build_fpga/led_test.v:21.17-21.20"
+            "src": "_build_fpga/uart_test.v:21.17-21.20"
           }
         },
         "_18[66]": {
@@ -10116,7 +10116,7 @@
           "bits": [ 10410 ] ,
           "attributes": {
             "ROUTING": "X40Y4/Q5;;1;X40Y4/X08;X40Y4/X08/Q5;1;X40Y4/D2;X40Y4/D2/X08;1",
-            "src": "_build_fpga/led_test.v:21.17-21.20"
+            "src": "_build_fpga/uart_test.v:21.17-21.20"
           }
         },
         "_18[67]": {
@@ -10124,7 +10124,7 @@
           "bits": [ 10405 ] ,
           "attributes": {
             "ROUTING": "X42Y5/Q0;;1;X42Y5/W130;X42Y5/W130/Q0;1;X42Y5/E270;X42Y5/E270/W130;1;X42Y5/D1;X42Y5/D1/E270;1",
-            "src": "_build_fpga/led_test.v:21.17-21.20"
+            "src": "_build_fpga/uart_test.v:21.17-21.20"
           }
         },
         "_18[69]": {
@@ -10132,7 +10132,7 @@
           "bits": [ 10400 ] ,
           "attributes": {
             "ROUTING": "X40Y2/Q3;;1;X40Y2/X06;X40Y2/X06/Q3;1;X40Y2/D2;X40Y2/D2/X06;1",
-            "src": "_build_fpga/led_test.v:21.17-21.20"
+            "src": "_build_fpga/uart_test.v:21.17-21.20"
           }
         },
         "_18[70]": {
@@ -10140,7 +10140,7 @@
           "bits": [ 10395 ] ,
           "attributes": {
             "ROUTING": "X40Y1/Q2;;1;X40Y1/W100;X40Y1/W100/Q2;1;X40Y1/D1;X40Y1/D1/W100;1",
-            "src": "_build_fpga/led_test.v:21.17-21.20"
+            "src": "_build_fpga/uart_test.v:21.17-21.20"
           }
         },
         "_18[74]": {
@@ -10148,7 +10148,7 @@
           "bits": [ 10389 ] ,
           "attributes": {
             "ROUTING": "X40Y4/Q2;;1;X40Y4/S100;X40Y4/S100/Q2;1;X40Y4/D4;X40Y4/D4/S100;1",
-            "src": "_build_fpga/led_test.v:21.17-21.20"
+            "src": "_build_fpga/uart_test.v:21.17-21.20"
           }
         },
         "_18[77]": {
@@ -10156,7 +10156,7 @@
           "bits": [ 10384 ] ,
           "attributes": {
             "ROUTING": "X40Y2/Q2;;1;X40Y2/W100;X40Y2/W100/Q2;1;X40Y2/D1;X40Y2/D1/W100;1",
-            "src": "_build_fpga/led_test.v:21.17-21.20"
+            "src": "_build_fpga/uart_test.v:21.17-21.20"
           }
         },
         "_18[29]": {
@@ -10164,7 +10164,7 @@
           "bits": [ 10379 ] ,
           "attributes": {
             "ROUTING": "X41Y4/Q5;;1;X41Y4/X04;X41Y4/X04/Q5;1;X41Y4/D4;X41Y4/D4/X04;1",
-            "src": "_build_fpga/led_test.v:21.17-21.20"
+            "src": "_build_fpga/uart_test.v:21.17-21.20"
           }
         },
         "_18[78]": {
@@ -10172,7 +10172,7 @@
           "bits": [ 10374 ] ,
           "attributes": {
             "ROUTING": "X40Y1/Q1;;1;X40Y1/X06;X40Y1/X06/Q1;1;X40Y1/D3;X40Y1/D3/X06;1",
-            "src": "_build_fpga/led_test.v:21.17-21.20"
+            "src": "_build_fpga/uart_test.v:21.17-21.20"
           }
         },
         "_18[91]": {
@@ -10180,7 +10180,7 @@
           "bits": [ 10369 ] ,
           "attributes": {
             "ROUTING": "X42Y4/Q5;;1;X42Y4/X08;X42Y4/X08/Q5;1;X42Y4/D1;X42Y4/D1/X08;1",
-            "src": "_build_fpga/led_test.v:21.17-21.20"
+            "src": "_build_fpga/uart_test.v:21.17-21.20"
           }
         },
         "_18[94]": {
@@ -10188,7 +10188,7 @@
           "bits": [ 10364 ] ,
           "attributes": {
             "ROUTING": "X40Y2/Q0;;1;X40Y2/S100;X40Y2/S100/Q0;1;X40Y2/D5;X40Y2/D5/S100;1",
-            "src": "_build_fpga/led_test.v:21.17-21.20"
+            "src": "_build_fpga/uart_test.v:21.17-21.20"
           }
         },
         "_18[86]": {
@@ -10196,7 +10196,7 @@
           "bits": [ 10360 ] ,
           "attributes": {
             "ROUTING": "X40Y1/Q3;;1;X40Y1/SN20;X40Y1/SN20/Q3;1;X40Y2/D0;X40Y2/D0/S121;1",
-            "src": "_build_fpga/led_test.v:21.17-21.20"
+            "src": "_build_fpga/uart_test.v:21.17-21.20"
           }
         },
         "_18[5]": {
@@ -10204,7 +10204,7 @@
           "bits": [ 10351 ] ,
           "attributes": {
             "ROUTING": "X41Y3/SN10;X41Y3/SN10/Q4;1;X41Y2/A1;X41Y2/A1/N111;1;X41Y3/Q4;;1;X41Y3/N240;X41Y3/N240/Q4;1;X41Y2/D5;X41Y2/D5/N241;1",
-            "src": "_build_fpga/led_test.v:28.16-28.19"
+            "src": "_build_fpga/uart_test.v:28.16-28.19"
           }
         },
         "_18[6]": {
@@ -10212,7 +10212,7 @@
           "bits": [ 10342 ] ,
           "attributes": {
             "ROUTING": "X40Y2/E250;X40Y2/E250/Q5;1;X42Y2/A3;X42Y2/A3/E252;1;X40Y2/Q5;;1;X40Y2/SN20;X40Y2/SN20/Q5;1;X40Y3/D0;X40Y3/D0/S121;1",
-            "src": "_build_fpga/led_test.v:28.16-28.19"
+            "src": "_build_fpga/uart_test.v:28.16-28.19"
           }
         },
         "_18[21]": {
@@ -10220,7 +10220,7 @@
           "bits": [ 10335 ] ,
           "attributes": {
             "ROUTING": "X41Y4/Q2;;1;X41Y4/S100;X41Y4/S100/Q2;1;X41Y4/D5;X41Y4/D5/S100;1",
-            "src": "_build_fpga/led_test.v:21.17-21.20"
+            "src": "_build_fpga/uart_test.v:21.17-21.20"
           }
         },
         "_18[13]": {
@@ -10228,7 +10228,7 @@
           "bits": [ 10331 ] ,
           "attributes": {
             "ROUTING": "X41Y2/Q5;;1;X41Y2/S250;X41Y2/S250/Q5;1;X41Y4/X08;X41Y4/X08/S252;1;X41Y4/D2;X41Y4/D2/X08;1",
-            "src": "_build_fpga/led_test.v:21.17-21.20"
+            "src": "_build_fpga/uart_test.v:21.17-21.20"
           }
         },
         "_18[22]": {
@@ -10236,7 +10236,7 @@
           "bits": [ 10326 ] ,
           "attributes": {
             "ROUTING": "X39Y3/Q0;;1;X39Y3/W130;X39Y3/W130/Q0;1;X39Y3/W270;X39Y3/W270/W130;1;X39Y3/D5;X39Y3/D5/W270;1",
-            "src": "_build_fpga/led_test.v:21.17-21.20"
+            "src": "_build_fpga/uart_test.v:21.17-21.20"
           }
         },
         "_18[14]": {
@@ -10244,7 +10244,7 @@
           "bits": [ 10322 ] ,
           "attributes": {
             "ROUTING": "X40Y3/Q0;;1;X40Y3/EW20;X40Y3/EW20/Q0;1;X39Y3/D0;X39Y3/D0/W121;1",
-            "src": "_build_fpga/led_test.v:21.17-21.20"
+            "src": "_build_fpga/uart_test.v:21.17-21.20"
           }
         },
         "_18[25]": {
@@ -10252,7 +10252,7 @@
           "bits": [ 10317 ] ,
           "attributes": {
             "ROUTING": "X43Y5/Q1;;1;X43Y5/W100;X43Y5/W100/Q1;1;X43Y5/D0;X43Y5/D0/W100;1",
-            "src": "_build_fpga/led_test.v:21.17-21.20"
+            "src": "_build_fpga/uart_test.v:21.17-21.20"
           }
         },
         "_18[38]": {
@@ -10260,7 +10260,7 @@
           "bits": [ 10312 ] ,
           "attributes": {
             "ROUTING": "X39Y3/Q1;;1;X39Y3/E100;X39Y3/E100/Q1;1;X40Y3/D2;X40Y3/D2/E101;1",
-            "src": "_build_fpga/led_test.v:21.17-21.20"
+            "src": "_build_fpga/uart_test.v:21.17-21.20"
           }
         },
         "_18[30]": {
@@ -10268,7 +10268,7 @@
           "bits": [ 10308 ] ,
           "attributes": {
             "ROUTING": "X39Y3/Q5;;1;X39Y3/X08;X39Y3/X08/Q5;1;X39Y3/D1;X39Y3/D1/X08;1",
-            "src": "_build_fpga/led_test.v:21.17-21.20"
+            "src": "_build_fpga/uart_test.v:21.17-21.20"
           }
         },
         "_18[10]": {
@@ -10276,7 +10276,7 @@
           "bits": [ 10303 ] ,
           "attributes": {
             "ROUTING": "X41Y2/Q4;;1;X41Y2/S240;X41Y2/S240/Q4;1;X41Y3/D5;X41Y3/D5/S241;1",
-            "src": "_build_fpga/led_test.v:21.17-21.20"
+            "src": "_build_fpga/uart_test.v:21.17-21.20"
           }
         },
         "_18[2]": {
@@ -10284,7 +10284,7 @@
           "bits": [ 10295 ] ,
           "attributes": {
             "ROUTING": "X41Y2/D4;X41Y2/D4/N131;1;X41Y3/Q1;;1;X41Y3/N130;X41Y3/N130/Q1;1;X41Y2/N270;X41Y2/N270/N131;1;X41Y1/A3;X41Y1/A3/N271;1",
-            "src": "_build_fpga/led_test.v:28.16-28.19"
+            "src": "_build_fpga/uart_test.v:28.16-28.19"
           }
         },
         "_18[24]": {
@@ -10292,7 +10292,7 @@
           "bits": [ 10289 ] ,
           "attributes": {
             "ROUTING": "X45Y3/Q4;;1;X45Y3/X03;X45Y3/X03/Q4;1;X45Y3/D2;X45Y3/D2/X03;1",
-            "src": "_build_fpga/led_test.v:21.17-21.20"
+            "src": "_build_fpga/uart_test.v:21.17-21.20"
           }
         },
         "_18[26]": {
@@ -10300,7 +10300,7 @@
           "bits": [ 10284 ] ,
           "attributes": {
             "ROUTING": "X39Y4/Q2;;1;X39Y4/N100;X39Y4/N100/Q2;1;X39Y3/D2;X39Y3/D2/N101;1",
-            "src": "_build_fpga/led_test.v:21.17-21.20"
+            "src": "_build_fpga/uart_test.v:21.17-21.20"
           }
         },
         "_18[18]": {
@@ -10308,7 +10308,7 @@
           "bits": [ 10280 ] ,
           "attributes": {
             "ROUTING": "X41Y3/Q5;;1;X41Y3/SN20;X41Y3/SN20/Q5;1;X41Y4/W220;X41Y4/W220/S121;1;X39Y4/D2;X39Y4/D2/W222;1",
-            "src": "_build_fpga/led_test.v:21.17-21.20"
+            "src": "_build_fpga/uart_test.v:21.17-21.20"
           }
         },
         "_18[27]": {
@@ -10316,7 +10316,7 @@
           "bits": [ 10275 ] ,
           "attributes": {
             "ROUTING": "X41Y4/Q0;;1;X41Y4/W130;X41Y4/W130/Q0;1;X41Y4/D3;X41Y4/D3/W130;1",
-            "src": "_build_fpga/led_test.v:21.17-21.20"
+            "src": "_build_fpga/uart_test.v:21.17-21.20"
           }
         },
         "_18[19]": {
@@ -10324,7 +10324,7 @@
           "bits": [ 10271 ] ,
           "attributes": {
             "ROUTING": "X42Y4/Q4;;1;X42Y4/EW20;X42Y4/EW20/Q4;1;X41Y4/D0;X41Y4/D0/W121;1",
-            "src": "_build_fpga/led_test.v:21.17-21.20"
+            "src": "_build_fpga/uart_test.v:21.17-21.20"
           }
         },
         "_18[23]": {
@@ -10332,7 +10332,7 @@
           "bits": [ 10266 ] ,
           "attributes": {
             "ROUTING": "X43Y4/Q4;;1;X43Y4/S100;X43Y4/S100/Q4;1;X43Y4/D5;X43Y4/D5/S100;1",
-            "src": "_build_fpga/led_test.v:21.17-21.20"
+            "src": "_build_fpga/uart_test.v:21.17-21.20"
           }
         },
         "_18[35]": {
@@ -10340,7 +10340,7 @@
           "bits": [ 10261 ] ,
           "attributes": {
             "ROUTING": "X41Y4/Q3;;1;X41Y4/X06;X41Y4/X06/Q3;1;X41Y4/D1;X41Y4/D1/X06;1",
-            "src": "_build_fpga/led_test.v:21.17-21.20"
+            "src": "_build_fpga/uart_test.v:21.17-21.20"
           }
         },
         "_18[45]": {
@@ -10348,7 +10348,7 @@
           "bits": [ 10256 ] ,
           "attributes": {
             "ROUTING": "X40Y3/Q5;;1;X40Y3/W100;X40Y3/W100/Q5;1;X40Y3/D1;X40Y3/D1/W100;1",
-            "src": "_build_fpga/led_test.v:21.17-21.20"
+            "src": "_build_fpga/uart_test.v:21.17-21.20"
           }
         },
         "_18[37]": {
@@ -10356,7 +10356,7 @@
           "bits": [ 10252 ] ,
           "attributes": {
             "ROUTING": "X41Y4/Q4;;1;X41Y4/W100;X41Y4/W100/Q4;1;X40Y4/N240;X40Y4/N240/W101;1;X40Y3/D5;X40Y3/D5/N241;1",
-            "src": "_build_fpga/led_test.v:21.17-21.20"
+            "src": "_build_fpga/uart_test.v:21.17-21.20"
           }
         },
         "_18[48]": {
@@ -10364,7 +10364,7 @@
           "bits": [ 10246 ] ,
           "attributes": {
             "ROUTING": "X45Y3/Q0;;1;X45Y3/EW20;X45Y3/EW20/Q0;1;X44Y3/D5;X44Y3/D5/W121;1",
-            "src": "_build_fpga/led_test.v:21.17-21.20"
+            "src": "_build_fpga/uart_test.v:21.17-21.20"
           }
         },
         "_18[40]": {
@@ -10372,7 +10372,7 @@
           "bits": [ 10242 ] ,
           "attributes": {
             "ROUTING": "X45Y2/Q5;;1;X45Y2/S250;X45Y2/S250/Q5;1;X45Y3/X06;X45Y3/X06/S251;1;X45Y3/D0;X45Y3/D0/X06;1",
-            "src": "_build_fpga/led_test.v:21.17-21.20"
+            "src": "_build_fpga/uart_test.v:21.17-21.20"
           }
         },
         "_18[49]": {
@@ -10380,7 +10380,7 @@
           "bits": [ 10237 ] ,
           "attributes": {
             "ROUTING": "X43Y5/Q4;;1;X43Y5/N100;X43Y5/N100/Q4;1;X43Y4/D1;X43Y4/D1/N101;1",
-            "src": "_build_fpga/led_test.v:21.17-21.20"
+            "src": "_build_fpga/uart_test.v:21.17-21.20"
           }
         },
         "_18[41]": {
@@ -10388,7 +10388,7 @@
           "bits": [ 10233 ] ,
           "attributes": {
             "ROUTING": "X43Y4/Q0;;1;X43Y4/SN10;X43Y4/SN10/Q0;1;X43Y5/D4;X43Y5/D4/S111;1",
-            "src": "_build_fpga/led_test.v:21.17-21.20"
+            "src": "_build_fpga/uart_test.v:21.17-21.20"
           }
         },
         "_18[36]": {
@@ -10396,7 +10396,7 @@
           "bits": [ 10228 ] ,
           "attributes": {
             "ROUTING": "X45Y4/Q2;;1;X45Y4/SN10;X45Y4/SN10/Q2;1;X45Y5/D4;X45Y5/D4/S111;1",
-            "src": "_build_fpga/led_test.v:21.17-21.20"
+            "src": "_build_fpga/uart_test.v:21.17-21.20"
           }
         },
         "_18[28]": {
@@ -10404,7 +10404,7 @@
           "bits": [ 10224 ] ,
           "attributes": {
             "ROUTING": "X45Y3/Q3;;1;X45Y3/SN20;X45Y3/SN20/Q3;1;X45Y4/D2;X45Y4/D2/S121;1",
-            "src": "_build_fpga/led_test.v:21.17-21.20"
+            "src": "_build_fpga/uart_test.v:21.17-21.20"
           }
         },
         "_18[50]": {
@@ -10412,7 +10412,7 @@
           "bits": [ 10219 ] ,
           "attributes": {
             "ROUTING": "X39Y4/Q5;;1;X39Y4/E100;X39Y4/E100/Q5;1;X40Y4/D3;X40Y4/D3/E101;1",
-            "src": "_build_fpga/led_test.v:21.17-21.20"
+            "src": "_build_fpga/uart_test.v:21.17-21.20"
           }
         },
         "_18[42]": {
@@ -10420,7 +10420,7 @@
           "bits": [ 10215 ] ,
           "attributes": {
             "ROUTING": "X39Y3/Q4;;1;X39Y3/SN10;X39Y3/SN10/Q4;1;X39Y4/D5;X39Y4/D5/S111;1",
-            "src": "_build_fpga/led_test.v:21.17-21.20"
+            "src": "_build_fpga/uart_test.v:21.17-21.20"
           }
         },
         "_18[51]": {
@@ -10428,7 +10428,7 @@
           "bits": [ 10210 ] ,
           "attributes": {
             "ROUTING": "X42Y4/Q2;;1;X42Y4/SN20;X42Y4/SN20/Q2;1;X42Y5/D2;X42Y5/D2/S121;1",
-            "src": "_build_fpga/led_test.v:21.17-21.20"
+            "src": "_build_fpga/uart_test.v:21.17-21.20"
           }
         },
         "_18[43]": {
@@ -10436,7 +10436,7 @@
           "bits": [ 10206 ] ,
           "attributes": {
             "ROUTING": "X41Y4/Q1;;1;X41Y4/E100;X41Y4/E100/Q1;1;X42Y4/D2;X42Y4/D2/E101;1",
-            "src": "_build_fpga/led_test.v:21.17-21.20"
+            "src": "_build_fpga/uart_test.v:21.17-21.20"
           }
         },
         "_18[44]": {
@@ -10444,7 +10444,7 @@
           "bits": [ 10201 ] ,
           "attributes": {
             "ROUTING": "X45Y5/Q4;;1;X45Y5/N240;X45Y5/N240/Q4;1;X45Y4/D4;X45Y4/D4/N241;1",
-            "src": "_build_fpga/led_test.v:21.17-21.20"
+            "src": "_build_fpga/uart_test.v:21.17-21.20"
           }
         },
         "_18[54]": {
@@ -10452,7 +10452,7 @@
           "bits": [ 10196 ] ,
           "attributes": {
             "ROUTING": "X40Y1/Q5;;1;X40Y1/X08;X40Y1/X08/Q5;1;X40Y1/D0;X40Y1/D0/X08;1",
-            "src": "_build_fpga/led_test.v:21.17-21.20"
+            "src": "_build_fpga/uart_test.v:21.17-21.20"
           }
         },
         "_18[46]": {
@@ -10460,7 +10460,7 @@
           "bits": [ 10192 ] ,
           "attributes": {
             "ROUTING": "X40Y3/Q2;;1;X40Y3/N220;X40Y3/N220/Q2;1;X40Y1/X07;X40Y1/X07/N222;1;X40Y1/D5;X40Y1/D5/X07;1",
-            "src": "_build_fpga/led_test.v:21.17-21.20"
+            "src": "_build_fpga/uart_test.v:21.17-21.20"
           }
         },
         "_18[47]": {
@@ -10468,7 +10468,7 @@
           "bits": [ 10187 ] ,
           "attributes": {
             "ROUTING": "X44Y4/Q3;;1;X44Y4/X02;X44Y4/X02/Q3;1;X44Y4/D4;X44Y4/D4/X02;1",
-            "src": "_build_fpga/led_test.v:21.17-21.20"
+            "src": "_build_fpga/uart_test.v:21.17-21.20"
           }
         },
         "_18[52]": {
@@ -10476,7 +10476,7 @@
           "bits": [ 10182 ] ,
           "attributes": {
             "ROUTING": "X45Y4/Q4;;1;X45Y4/W130;X45Y4/W130/Q4;1;X45Y4/D3;X45Y4/D3/W130;1",
-            "src": "_build_fpga/led_test.v:21.17-21.20"
+            "src": "_build_fpga/uart_test.v:21.17-21.20"
           }
         },
         "_18[55]": {
@@ -10484,7 +10484,7 @@
           "bits": [ 10177 ] ,
           "attributes": {
             "ROUTING": "X44Y4/Q4;;1;X44Y4/W100;X44Y4/W100/Q4;1;X44Y4/D0;X44Y4/D0/W100;1",
-            "src": "_build_fpga/led_test.v:21.17-21.20"
+            "src": "_build_fpga/uart_test.v:21.17-21.20"
           }
         },
         "_18[56]": {
@@ -10492,7 +10492,7 @@
           "bits": [ 10172 ] ,
           "attributes": {
             "ROUTING": "X44Y3/Q5;;1;X44Y3/X08;X44Y3/X08/Q5;1;X44Y3/D0;X44Y3/D0/X08;1",
-            "src": "_build_fpga/led_test.v:21.17-21.20"
+            "src": "_build_fpga/uart_test.v:21.17-21.20"
           }
         },
         "_18[57]": {
@@ -10500,7 +10500,7 @@
           "bits": [ 10167 ] ,
           "attributes": {
             "ROUTING": "X43Y4/Q1;;1;X43Y4/E100;X43Y4/E100/Q1;1;X44Y4/D2;X44Y4/D2/E101;1",
-            "src": "_build_fpga/led_test.v:21.17-21.20"
+            "src": "_build_fpga/uart_test.v:21.17-21.20"
           }
         },
         "_18[60]": {
@@ -10508,7 +10508,7 @@
           "bits": [ 10162 ] ,
           "attributes": {
             "ROUTING": "X45Y4/Q3;;1;X45Y4/E100;X45Y4/E100/Q3;1;X46Y4/N200;X46Y4/N200/E101;1;X46Y3/D2;X46Y3/D2/N201;1",
-            "src": "_build_fpga/led_test.v:21.17-21.20"
+            "src": "_build_fpga/uart_test.v:21.17-21.20"
           }
         },
         "_18[0]": {
@@ -10517,7 +10517,7 @@
           "attributes": {
             "ROUTING": "X45Y2/EW10;X45Y2/EW10/Q4;1;X44Y2/W210;X44Y2/W210/W111;1;X44Y2/A5;X44Y2/A5/W210;1;X45Y2/Q4;;1;X45Y2/X03;X45Y2/X03/Q4;1;X45Y2/D2;X45Y2/D2/X03;1",
             "force_downto": "00000000000000000000000000000001",
-            "src": "_build_fpga/led_test.v:28.16-28.19"
+            "src": "_build_fpga/uart_test.v:28.16-28.19"
           }
         },
         "_18[63]": {
@@ -10525,7 +10525,7 @@
           "bits": [ 10147 ] ,
           "attributes": {
             "ROUTING": "X44Y4/Q0;;1;X44Y4/S100;X44Y4/S100/Q0;1;X44Y4/D5;X44Y4/D5/S100;1",
-            "src": "_build_fpga/led_test.v:21.17-21.20"
+            "src": "_build_fpga/uart_test.v:21.17-21.20"
           }
         },
         "_18[72]": {
@@ -10533,7 +10533,7 @@
           "bits": [ 10142 ] ,
           "attributes": {
             "ROUTING": "X44Y3/Q1;;1;X44Y3/X02;X44Y3/X02/Q1;1;X44Y3/D4;X44Y3/D4/X02;1",
-            "src": "_build_fpga/led_test.v:21.17-21.20"
+            "src": "_build_fpga/uart_test.v:21.17-21.20"
           }
         },
         "_18[64]": {
@@ -10541,7 +10541,7 @@
           "bits": [ 10138 ] ,
           "attributes": {
             "ROUTING": "X44Y3/Q0;;1;X44Y3/W100;X44Y3/W100/Q0;1;X44Y3/D1;X44Y3/D1/W100;1",
-            "src": "_build_fpga/led_test.v:21.17-21.20"
+            "src": "_build_fpga/uart_test.v:21.17-21.20"
           }
         },
         "_18[65]": {
@@ -10549,7 +10549,7 @@
           "bits": [ 10133 ] ,
           "attributes": {
             "ROUTING": "X44Y4/Q2;;1;X44Y4/SN10;X44Y4/SN10/Q2;1;X44Y5/D4;X44Y5/D4/S111;1",
-            "src": "_build_fpga/led_test.v:21.17-21.20"
+            "src": "_build_fpga/uart_test.v:21.17-21.20"
           }
         },
         "_18[68]": {
@@ -10557,7 +10557,7 @@
           "bits": [ 10128 ] ,
           "attributes": {
             "ROUTING": "X46Y3/Q2;;1;X46Y3/S100;X46Y3/S100/Q2;1;X46Y3/D5;X46Y3/D5/S100;1",
-            "src": "_build_fpga/led_test.v:21.17-21.20"
+            "src": "_build_fpga/uart_test.v:21.17-21.20"
           }
         },
         "_18[71]": {
@@ -10565,7 +10565,7 @@
           "bits": [ 10123 ] ,
           "attributes": {
             "ROUTING": "X44Y4/Q5;;1;X44Y4/X08;X44Y4/X08/Q5;1;X44Y4/D1;X44Y4/D1/X08;1",
-            "src": "_build_fpga/led_test.v:21.17-21.20"
+            "src": "_build_fpga/uart_test.v:21.17-21.20"
           }
         },
         "_18[73]": {
@@ -10573,7 +10573,7 @@
           "bits": [ 10118 ] ,
           "attributes": {
             "ROUTING": "X44Y5/Q4;;1;X44Y5/W100;X44Y5/W100/Q4;1;X44Y5/D1;X44Y5/D1/W100;1",
-            "src": "_build_fpga/led_test.v:21.17-21.20"
+            "src": "_build_fpga/uart_test.v:21.17-21.20"
           }
         },
         "_18[83]": {
@@ -10581,7 +10581,7 @@
           "bits": [ 10113 ] ,
           "attributes": {
             "ROUTING": "X43Y5/Q3;;1;X43Y5/EW20;X43Y5/EW20/Q3;1;X42Y5/N260;X42Y5/N260/W121;1;X42Y4/D5;X42Y4/D5/N261;1",
-            "src": "_build_fpga/led_test.v:21.17-21.20"
+            "src": "_build_fpga/uart_test.v:21.17-21.20"
           }
         },
         "_18[75]": {
@@ -10589,7 +10589,7 @@
           "bits": [ 10109 ] ,
           "attributes": {
             "ROUTING": "X42Y5/Q1;;1;X42Y5/E100;X42Y5/E100/Q1;1;X43Y5/D3;X43Y5/D3/E101;1",
-            "src": "_build_fpga/led_test.v:21.17-21.20"
+            "src": "_build_fpga/uart_test.v:21.17-21.20"
           }
         },
         "_18[76]": {
@@ -10597,7 +10597,7 @@
           "bits": [ 10104 ] ,
           "attributes": {
             "ROUTING": "X46Y3/Q5;;1;X46Y3/X04;X46Y3/X04/Q5;1;X46Y3/D4;X46Y3/D4/X04;1",
-            "src": "_build_fpga/led_test.v:21.17-21.20"
+            "src": "_build_fpga/uart_test.v:21.17-21.20"
           }
         },
         "_18[79]": {
@@ -10605,7 +10605,7 @@
           "bits": [ 10099 ] ,
           "attributes": {
             "ROUTING": "X44Y4/Q1;;1;X44Y4/EW20;X44Y4/EW20/Q1;1;X43Y4/D2;X43Y4/D2/W121;1",
-            "src": "_build_fpga/led_test.v:21.17-21.20"
+            "src": "_build_fpga/uart_test.v:21.17-21.20"
           }
         },
         "_18[88]": {
@@ -10613,7 +10613,7 @@
           "bits": [ 10094 ] ,
           "attributes": {
             "ROUTING": "X45Y3/Q1;;1;X45Y3/N130;X45Y3/N130/Q1;1;X45Y2/D4;X45Y2/D4/N131;1",
-            "src": "_build_fpga/led_test.v:21.17-21.20"
+            "src": "_build_fpga/uart_test.v:21.17-21.20"
           }
         },
         "_18[80]": {
@@ -10621,7 +10621,7 @@
           "bits": [ 10090 ] ,
           "attributes": {
             "ROUTING": "X44Y3/Q4;;1;X44Y3/E100;X44Y3/E100/Q4;1;X45Y3/D1;X45Y3/D1/E101;1",
-            "src": "_build_fpga/led_test.v:21.17-21.20"
+            "src": "_build_fpga/uart_test.v:21.17-21.20"
           }
         },
         "_18[1]": {
@@ -10629,7 +10629,7 @@
           "bits": [ 10081 ] ,
           "attributes": {
             "ROUTING": "X44Y5/X08;X44Y5/X08/Q5;1;X44Y5/D0;X44Y5/D0/X08;1;X44Y5/Q5;;1;X44Y5/N830;X44Y5/N830/Q5;1;X44Y2/W250;X44Y2/W250/S838;1;X43Y2/A3;X43Y2/A3/W251;1",
-            "src": "_build_fpga/led_test.v:28.16-28.19"
+            "src": "_build_fpga/uart_test.v:28.16-28.19"
           }
         },
         "_18[89]": {
@@ -10637,7 +10637,7 @@
           "bits": [ 10076 ] ,
           "attributes": {
             "ROUTING": "X44Y5/Q3;;1;X44Y5/X02;X44Y5/X02/Q3;1;X44Y5/D5;X44Y5/D5/X02;1",
-            "src": "_build_fpga/led_test.v:21.17-21.20"
+            "src": "_build_fpga/uart_test.v:21.17-21.20"
           }
         },
         "_18[81]": {
@@ -10645,7 +10645,7 @@
           "bits": [ 10072 ] ,
           "attributes": {
             "ROUTING": "X44Y5/Q1;;1;X44Y5/X06;X44Y5/X06/Q1;1;X44Y5/D3;X44Y5/D3/X06;1",
-            "src": "_build_fpga/led_test.v:21.17-21.20"
+            "src": "_build_fpga/uart_test.v:21.17-21.20"
           }
         },
         "_18[90]": {
@@ -10653,7 +10653,7 @@
           "bits": [ 10067 ] ,
           "attributes": {
             "ROUTING": "X40Y3/Q4;;1;X40Y3/E100;X40Y3/E100/Q4;1;X41Y3/D1;X41Y3/D1/E101;1",
-            "src": "_build_fpga/led_test.v:21.17-21.20"
+            "src": "_build_fpga/uart_test.v:21.17-21.20"
           }
         },
         "_18[82]": {
@@ -10661,7 +10661,7 @@
           "bits": [ 10063 ] ,
           "attributes": {
             "ROUTING": "X40Y4/Q4;;1;X40Y4/N130;X40Y4/N130/Q4;1;X40Y3/D4;X40Y3/D4/N131;1",
-            "src": "_build_fpga/led_test.v:21.17-21.20"
+            "src": "_build_fpga/uart_test.v:21.17-21.20"
           }
         },
         "_18[92]": {
@@ -10669,7 +10669,7 @@
           "bits": [ 10058 ] ,
           "attributes": {
             "ROUTING": "X46Y4/Q1;;1;X46Y4/EW20;X46Y4/EW20/Q1;1;X45Y4/D1;X45Y4/D1/W121;1",
-            "src": "_build_fpga/led_test.v:21.17-21.20"
+            "src": "_build_fpga/uart_test.v:21.17-21.20"
           }
         },
         "_18[84]": {
@@ -10677,7 +10677,7 @@
           "bits": [ 10054 ] ,
           "attributes": {
             "ROUTING": "X46Y3/Q4;;1;X46Y3/SN20;X46Y3/SN20/Q4;1;X46Y4/D1;X46Y4/D1/S121;1",
-            "src": "_build_fpga/led_test.v:21.17-21.20"
+            "src": "_build_fpga/uart_test.v:21.17-21.20"
           }
         },
         "_18[93]": {
@@ -10685,7 +10685,7 @@
           "bits": [ 10049 ] ,
           "attributes": {
             "ROUTING": "X41Y3/Q0;;1;X41Y3/S100;X41Y3/S100/Q0;1;X41Y3/D4;X41Y3/D4/S100;1",
-            "src": "_build_fpga/led_test.v:21.17-21.20"
+            "src": "_build_fpga/uart_test.v:21.17-21.20"
           }
         },
         "_18[85]": {
@@ -10693,7 +10693,7 @@
           "bits": [ 10045 ] ,
           "attributes": {
             "ROUTING": "X40Y2/Q1;;1;X40Y2/EW20;X40Y2/EW20/Q1;1;X41Y2/S220;X41Y2/S220/E121;1;X41Y3/D0;X41Y3/D0/S221;1",
-            "src": "_build_fpga/led_test.v:21.17-21.20"
+            "src": "_build_fpga/uart_test.v:21.17-21.20"
           }
         },
         "_18[95]": {
@@ -10701,7 +10701,7 @@
           "bits": [ 10040 ] ,
           "attributes": {
             "ROUTING": "X43Y3/Q5;;1;X43Y3/X04;X43Y3/X04/Q5;1;X43Y3/D4;X43Y3/D4/X04;1",
-            "src": "_build_fpga/led_test.v:21.17-21.20"
+            "src": "_build_fpga/uart_test.v:21.17-21.20"
           }
         },
         "_18[87]": {
@@ -10709,7 +10709,7 @@
           "bits": [ 10036 ] ,
           "attributes": {
             "ROUTING": "X43Y4/Q2;;1;X43Y4/N130;X43Y4/N130/Q2;1;X43Y3/D5;X43Y3/D5/N131;1",
-            "src": "_build_fpga/led_test.v:21.17-21.20"
+            "src": "_build_fpga/uart_test.v:21.17-21.20"
           }
         },
         "_18[39]": {
@@ -10717,7 +10717,7 @@
           "bits": [ 10031 ] ,
           "attributes": {
             "ROUTING": "X43Y4/Q3;;1;X43Y4/EW20;X43Y4/EW20/Q3;1;X44Y4/E260;X44Y4/E260/E121;1;X44Y4/D3;X44Y4/D3/E260;1",
-            "src": "_build_fpga/led_test.v:21.17-21.20"
+            "src": "_build_fpga/uart_test.v:21.17-21.20"
           }
         },
         "_18[31]": {
@@ -10725,7 +10725,7 @@
           "bits": [ 10027 ] ,
           "attributes": {
             "ROUTING": "X43Y4/Q5;;1;X43Y4/X08;X43Y4/X08/Q5;1;X43Y4/D3;X43Y4/D3/X08;1",
-            "src": "_build_fpga/led_test.v:21.17-21.20"
+            "src": "_build_fpga/uart_test.v:21.17-21.20"
           }
         },
         "_18[15]": {
@@ -10733,7 +10733,7 @@
           "bits": [ 10022 ] ,
           "attributes": {
             "ROUTING": "X42Y4/Q0;;1;X42Y4/E100;X42Y4/E100/Q0;1;X43Y4/D4;X43Y4/D4/E101;1",
-            "src": "_build_fpga/led_test.v:21.17-21.20"
+            "src": "_build_fpga/uart_test.v:21.17-21.20"
           }
         },
         "_18[7]": {
@@ -10741,7 +10741,7 @@
           "bits": [ 10014 ] ,
           "attributes": {
             "ROUTING": "X43Y3/W100;X43Y3/W100/Q4;1;X42Y3/S200;X42Y3/S200/W101;1;X42Y4/D0;X42Y4/D0/S201;1;X43Y3/Q4;;1;X43Y3/X03;X43Y3/X03/Q4;1;X43Y3/A1;X43Y3/A1/X03;1",
-            "src": "_build_fpga/led_test.v:28.16-28.19"
+            "src": "_build_fpga/uart_test.v:28.16-28.19"
           }
         },
         "_18[16]": {
@@ -10749,7 +10749,7 @@
           "bits": [ 10009 ] ,
           "attributes": {
             "ROUTING": "X45Y2/Q3;;1;X45Y2/SN10;X45Y2/SN10/Q3;1;X45Y3/D4;X45Y3/D4/S111;1",
-            "src": "_build_fpga/led_test.v:21.17-21.20"
+            "src": "_build_fpga/uart_test.v:21.17-21.20"
           }
         },
         "_18[8]": {
@@ -10757,7 +10757,7 @@
           "bits": [ 10005 ] ,
           "attributes": {
             "ROUTING": "X45Y2/Q2;;1;X45Y2/W130;X45Y2/W130/Q2;1;X45Y2/D3;X45Y2/D3/W130;1",
-            "src": "_build_fpga/led_test.v:21.17-21.20"
+            "src": "_build_fpga/uart_test.v:21.17-21.20"
           }
         },
         "_18[17]": {
@@ -10765,7 +10765,7 @@
           "bits": [ 10000 ] ,
           "attributes": {
             "ROUTING": "X43Y5/Q5;;1;X43Y5/X08;X43Y5/X08/Q5;1;X43Y5/D1;X43Y5/D1/X08;1",
-            "src": "_build_fpga/led_test.v:21.17-21.20"
+            "src": "_build_fpga/uart_test.v:21.17-21.20"
           }
         },
         "_18[9]": {
@@ -10773,7 +10773,7 @@
           "bits": [ 9996 ] ,
           "attributes": {
             "ROUTING": "X44Y5/Q0;;1;X44Y5/EW20;X44Y5/EW20/Q0;1;X43Y5/D5;X43Y5/D5/W121;1",
-            "src": "_build_fpga/led_test.v:21.17-21.20"
+            "src": "_build_fpga/uart_test.v:21.17-21.20"
           }
         },
         "_18[20]": {
@@ -10781,7 +10781,7 @@
           "bits": [ 9991 ] ,
           "attributes": {
             "ROUTING": "X45Y3/Q5;;1;X45Y3/X08;X45Y3/X08/Q5;1;X45Y3/D3;X45Y3/D3/X08;1",
-            "src": "_build_fpga/led_test.v:21.17-21.20"
+            "src": "_build_fpga/uart_test.v:21.17-21.20"
           }
         },
         "_18[11]": {
@@ -10789,7 +10789,7 @@
           "bits": [ 9986 ] ,
           "attributes": {
             "ROUTING": "X42Y4/Q3;;1;X42Y4/X02;X42Y4/X02/Q3;1;X42Y4/D4;X42Y4/D4/X02;1",
-            "src": "_build_fpga/led_test.v:21.17-21.20"
+            "src": "_build_fpga/uart_test.v:21.17-21.20"
           }
         },
         "_18[3]": {
@@ -10797,7 +10797,7 @@
           "bits": [ 9978 ] ,
           "attributes": {
             "ROUTING": "X42Y4/W100;X42Y4/W100/Q1;1;X41Y4/N200;X41Y4/N200/W101;1;X41Y2/N210;X41Y2/N210/N202;1;X41Y1/B1;X41Y1/B1/N211;1;X42Y4/Q1;;1;X42Y4/X06;X42Y4/X06/Q1;1;X42Y4/D3;X42Y4/D3/X06;1",
-            "src": "_build_fpga/led_test.v:28.16-28.19"
+            "src": "_build_fpga/uart_test.v:28.16-28.19"
           }
         },
         "_18[12]": {
@@ -10805,7 +10805,7 @@
           "bits": [ 9973 ] ,
           "attributes": {
             "ROUTING": "X45Y4/Q5;;1;X45Y4/N130;X45Y4/N130/Q5;1;X45Y3/D5;X45Y3/D5/N131;1",
-            "src": "_build_fpga/led_test.v:21.17-21.20"
+            "src": "_build_fpga/uart_test.v:21.17-21.20"
           }
         },
         "_18[4]": {
@@ -10813,7 +10813,7 @@
           "bits": [ 9965 ] ,
           "attributes": {
             "ROUTING": "X45Y4/N210;X45Y4/N210/Q1;1;X45Y2/W210;X45Y2/W210/N212;1;X43Y2/B1;X43Y2/B1/W212;1;X45Y4/Q1;;1;X45Y4/X02;X45Y4/X02/Q1;1;X45Y4/D5;X45Y4/D5/X02;1",
-            "src": "_build_fpga/led_test.v:28.16-28.19"
+            "src": "_build_fpga/uart_test.v:28.16-28.19"
           }
         },
         "_14_DFFRE_Q_D_MUX2_LUT8_O_I1_MUX2_LUT7_O_I1_MUX2_LUT6_O_I1_MUX2_LUT5_O_I1": {
@@ -11442,7 +11442,7 @@
           "bits": [ 9782 ] ,
           "attributes": {
             "ROUTING": "X43Y1/A6;X43Y1/A6/N231;1;X43Y2/S230;X43Y2/S230/E232;1;X43Y3/B1;X43Y3/B1/S231;1;X43Y1/A2;X43Y1/A2/E252;1;X41Y2/EW10;X41Y2/EW10/Q3;1;X42Y2/A0;X42Y2/A0/E111;1;X43Y1/A0;X43Y1/A0/E252;1;X42Y1/A6;X42Y1/A6/E251;1;X42Y1/A7;X42Y1/A7/E251;1;X42Y1/A0;X42Y1/A0/E251;1;X42Y1/A3;X42Y1/A3/E251;1;X42Y1/A5;X42Y1/A5/E251;1;X42Y1/A2;X42Y1/A2/E251;1;X42Y1/A1;X42Y1/A1/E251;1;X43Y1/A5;X43Y1/A5/E252;1;X41Y1/E250;X41Y1/E250/N111;1;X42Y1/A4;X42Y1/A4/E251;1;X43Y1/A4;X43Y1/A4/N231;1;X43Y1/A3;X43Y1/A3/X02;1;X41Y2/SN10;X41Y2/SN10/Q3;1;X41Y1/E210;X41Y1/E210/N111;1;X43Y1/X02;X43Y1/X02/E212;1;X43Y1/A1;X43Y1/A1/X02;1;X41Y2/E230;X41Y2/E230/Q3;1;X43Y2/N230;X43Y2/N230/E232;1;X43Y1/A7;X43Y1/A7/N231;1;X41Y2/Q3;;1;X41Y2/S130;X41Y2/S130/Q3;1;X41Y3/E270;X41Y3/E270/S131;1;X43Y3/A3;X43Y3/A3/E272;1",
-            "src": "_build_fpga/led_test.v:49.16-49.19",
+            "src": "_build_fpga/uart_test.v:49.16-49.19",
             "force_downto": "00000000000000000000000000000001"
           }
         },
@@ -11504,7 +11504,7 @@
           "bits": [ 9767 ] ,
           "attributes": {
             "ROUTING": "X41Y2/W130;X41Y2/W130/Q2;1;X41Y2/B7;X41Y2/B7/W130;1;X42Y2/S200;X42Y2/S200/E101;1;X42Y3/C4;X42Y3/C4/S201;1;X41Y2/N100;X41Y2/N100/Q2;1;X41Y1/B4;X41Y1/B4/N101;1;X41Y2/N130;X41Y2/N130/Q2;1;X41Y2/A2;X41Y2/A2/N130;1;X42Y3/D5;X42Y3/D5/S241;1;X42Y2/D5;X42Y2/D5/E101;1;X41Y2/Q2;;1;X41Y2/E100;X41Y2/E100/Q2;1;X42Y2/S240;X42Y2/S240/E101;1;X42Y3/D6;X42Y3/D6/S241;1",
-            "src": "_build_fpga/led_test.v:49.16-49.19"
+            "src": "_build_fpga/uart_test.v:49.16-49.19"
           }
         },
         "_14[1]": {
@@ -11512,7 +11512,7 @@
           "bits": [ 9766 ] ,
           "attributes": {
             "ROUTING": "X41Y1/E100;X41Y1/E100/Q4;1;X41Y1/A4;X41Y1/A4/E100;1;X41Y1/EW10;X41Y1/EW10/Q4;1;X42Y1/S250;X42Y1/S250/E111;1;X42Y3/B4;X42Y3/B4/S252;1;X41Y1/SN20;X41Y1/SN20/Q4;1;X41Y2/E260;X41Y2/E260/S121;1;X42Y2/SEL0;X42Y2/SEL0/E261;1;X42Y3/C5;X42Y3/C5/E241;1;X41Y1/S100;X41Y1/S100/Q4;1;X41Y2/E240;X41Y2/E240/S101;1;X42Y2/C5;X42Y2/C5/E241;1;X41Y1/Q4;;1;X41Y1/S240;X41Y1/S240/Q4;1;X41Y3/E240;X41Y3/E240/S242;1;X42Y3/C6;X42Y3/C6/E241;1",
-            "src": "_build_fpga/led_test.v:49.16-49.19"
+            "src": "_build_fpga/uart_test.v:49.16-49.19"
           }
         },
         "_14[2]": {
@@ -11520,7 +11520,7 @@
           "bits": [ 9765 ] ,
           "attributes": {
             "ROUTING": "X42Y2/W240;X42Y2/W240/N101;1;X41Y2/X03;X41Y2/X03/W241;1;X41Y2/A7;X41Y2/A7/X03;1;X42Y3/N100;X42Y3/N100/Q4;1;X42Y2/B5;X42Y2/B5/N101;1;X42Y3/B5;X42Y3/B5/X03;1;X42Y3/X07;X42Y3/X07/Q4;1;X42Y3/B6;X42Y3/B6/X07;1;X42Y3/Q4;;1;X42Y3/A4;X42Y3/A4/X07;1;X42Y3/X03;X42Y3/X03/Q4;1",
-            "src": "_build_fpga/led_test.v:49.16-49.19"
+            "src": "_build_fpga/uart_test.v:49.16-49.19"
           }
         },
         "_14[3]": {
@@ -11528,7 +11528,7 @@
           "bits": [ 9764 ] ,
           "attributes": {
             "ROUTING": "X42Y3/N250;X42Y3/N250/Q5;1;X42Y2/X06;X42Y2/X06/N251;1;X42Y2/D0;X42Y2/D0/X06;1;X42Y3/A6;X42Y3/A6/E130;1;X42Y3/E130;X42Y3/E130/Q5;1;X42Y3/A5;X42Y3/A5/Q5;1;X42Y3/Q5;;1;X42Y3/SN20;X42Y3/SN20/Q5;1;X42Y2/A5;X42Y2/A5/N121;1",
-            "src": "_build_fpga/led_test.v:49.16-49.19"
+            "src": "_build_fpga/uart_test.v:49.16-49.19"
           }
         },
         "_11_DFFR_Q_1_D_LUT4_F_I2_LUT3_F_1_I2_MUX2_LUT8_S0_O[2]": {
@@ -11545,7 +11545,7 @@
           "bits": [ 9761 ] ,
           "attributes": {
             "ROUTING": "X44Y2/A0;X44Y2/A0/W272;1;X42Y1/N220;X42Y1/N220/N222;1;X42Y1/C1;X42Y1/C1/N220;1;X46Y3/EW10;X46Y3/EW10/Q1;1;X45Y3/W210;X45Y3/W210/W111;1;X43Y3/B6;X43Y3/B6/W212;1;X44Y2/A2;X44Y2/A2/W272;1;X46Y3/N210;X46Y3/N210/Q1;1;X46Y1/W210;X46Y1/W210/N212;1;X44Y1/B1;X44Y1/B1/W212;1;X44Y2/A1;X44Y2/A1/W272;1;X46Y3/W810;X46Y3/W810/Q1;1;X42Y3/N220;X42Y3/N220/W814;1;X42Y2/X01;X42Y2/X01/N221;1;X42Y2/C0;X42Y2/C0/X01;1;X46Y3/Q1;;1;X46Y3/N130;X46Y3/N130/Q1;1;X46Y2/W270;X46Y2/W270/N131;1;X44Y2/A3;X44Y2/A3/W272;1",
-            "src": "_build_fpga/led_test.v:49.16-49.19"
+            "src": "_build_fpga/uart_test.v:49.16-49.19"
           }
         },
         "_14[9]": {
@@ -11553,7 +11553,7 @@
           "bits": [ 9760 ] ,
           "attributes": {
             "ROUTING": "X44Y1/A7;X44Y1/A7/E271;1;X43Y2/S100;X43Y2/S100/Q4;1;X43Y3/A6;X43Y3/A6/S101;1;X44Y1/A0;X44Y1/A0/E271;1;X44Y1/A4;X44Y1/A4/E271;1;X44Y1/A1;X44Y1/A1/E271;1;X44Y1/A5;X44Y1/A5/E271;1;X43Y2/EW10;X43Y2/EW10/Q4;1;X42Y2/B0;X42Y2/B0/W111;1;X43Y1/W230;X43Y1/W230/N131;1;X42Y1/B1;X42Y1/B1/W231;1;X44Y1/A2;X44Y1/A2/E271;1;X44Y1/A6;X44Y1/A6/E271;1;X43Y2/Q4;;1;X43Y2/N130;X43Y2/N130/Q4;1;X43Y1/E270;X43Y1/E270/N131;1;X44Y1/A3;X44Y1/A3/E271;1",
-            "src": "_build_fpga/led_test.v:49.16-49.19"
+            "src": "_build_fpga/uart_test.v:49.16-49.19"
           }
         },
         "_11_DFFR_Q_1_D_LUT4_F_I2_LUT3_F_1_I2_MUX2_LUT8_S0_O[1]": {
@@ -11844,7 +11844,7 @@
           "bits": [ 9529 ] ,
           "attributes": {
             "ROUTING": "X45Y1/B3;X45Y1/B3/N131;1;X45Y2/N130;X45Y2/N130/Q0;1;X45Y1/E230;X45Y1/E230/N131;1;X46Y1/B4;X46Y1/B4/E231;1;X46Y2/N220;X46Y2/N220/E121;1;X46Y1/C5;X46Y1/C5/N221;1;X45Y2/A0;X45Y2/A0/N100;1;X45Y2/N100;X45Y2/N100/Q0;1;X45Y1/D2;X45Y1/D2/N101;1;X45Y2/Q0;;1;X45Y2/EW20;X45Y2/EW20/Q0;1;X46Y2/N260;X46Y2/N260/E121;1;X46Y1/D6;X46Y1/D6/N261;1",
-            "src": "_build_fpga/led_test.v:40.15-40.18"
+            "src": "_build_fpga/uart_test.v:40.15-40.18"
           }
         },
         "_11[1]": {
@@ -11852,7 +11852,7 @@
           "bits": [ 9528 ] ,
           "attributes": {
             "ROUTING": "X46Y1/E100;X46Y1/E100/Q4;1;X46Y1/A4;X46Y1/A4/E100;1;X46Y1/W130;X46Y1/W130/Q4;1;X45Y1/A3;X45Y1/A3/W131;1;X46Y1/N240;X46Y1/N240/Q4;1;X46Y1/B5;X46Y1/B5/N240;1;X46Y1/N130;X46Y1/N130/Q4;1;X46Y1/C6;X46Y1/C6/N130;1;X46Y1/Q4;;1;X46Y1/W240;X46Y1/W240/Q4;1;X45Y1/C2;X45Y1/C2/W241;1",
-            "src": "_build_fpga/led_test.v:40.15-40.18"
+            "src": "_build_fpga/uart_test.v:40.15-40.18"
           }
         },
         "_11_DFFR_Q_1_D_LUT4_F_I2_LUT3_F_1_I2[7]": {
@@ -11869,7 +11869,7 @@
           "bits": [ 9525 ] ,
           "attributes": {
             "ROUTING": "X45Y1/E130;X45Y1/E130/Q2;1;X46Y1/B7;X46Y1/B7/E131;1;X46Y1/S250;X46Y1/S250/E111;1;X46Y2/B7;X46Y2/B7/S251;1;X45Y1/N130;X45Y1/N130/Q2;1;X45Y1/A2;X45Y1/A2/N130;1;X45Y1/Q2;;1;X45Y1/EW10;X45Y1/EW10/Q2;1;X46Y1/A6;X46Y1/A6/E111;1",
-            "src": "_build_fpga/led_test.v:40.15-40.18"
+            "src": "_build_fpga/uart_test.v:40.15-40.18"
           }
         },
         "_11_DFFR_Q_1_D_LUT4_F_I2[4]": {
@@ -11986,7 +11986,7 @@
           "bits": [ 9486 ] ,
           "attributes": {
             "ROUTING": " ",
-            "src": "_build_fpga/led_test.v:7.12-7.19"
+            "src": "_build_fpga/uart_test.v:7.12-7.19"
           }
         },
         "_35[8]": {
@@ -11994,7 +11994,7 @@
           "bits": [ 9493 ] ,
           "attributes": {
             "ROUTING": "X45Y1/Q1;;1;X45Y1/E810;X45Y1/E810/Q1;1;X49Y1/N220;X49Y1/N220/E814;1;X49Y0/X03;X49Y0/X03/S222;1;X49Y0/A0;X49Y0/A0/X03;1",
-            "src": "_build_fpga/led_test.v:54.10-54.13"
+            "src": "_build_fpga/uart_test.v:54.10-54.13"
           }
         }
       }

@@ -1,4 +1,4 @@
-module led_counter (
+module uart_test (
     clock,
     UART_tx
 );

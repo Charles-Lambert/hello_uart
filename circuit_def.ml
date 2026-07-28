@@ -76,5 +76,5 @@ let current_bit = msb buffer
 
 let tx = Hardcaml.Signal.output "UART_tx" (current_bit)
 
-let led_circuit = Hardcaml.Circuit.create_exn ~name:"led_counter" [tx]
+let uart_circuit = Hardcaml.Circuit.create_exn ~name:"uart_test" [tx]
 
