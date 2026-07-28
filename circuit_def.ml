@@ -39,29 +39,20 @@ let frame_flag = bit_counter ==:. cycles
 
 let text = Bits.of_ascii_string_msb "Hello World!"
 
-(* let payload =
-       reg_fb 
-        (spec)        
-       ~enable:(frame_flag &&: enable_flag)
-       ~initialize_to:(Bits.of_ascii_string_lsb "M") 
-       ~width:8
-       ~f:(fun d -> d +:. 0)
-*)
-
-let text_buffer = 
+let text_buffer input= 
         reg_fb 
         (spec)
         ~enable:(frame_flag &&: enable_flag)
-        ~initialize_to:text
+        ~initialize_to:input
         ~width:(12 * 8)
         ~f:(fun d -> rotl d ~by:8)
 
-let payload =reverse( select text_buffer ~high:(8 - 1) ~low:0)
+let payload input = reverse (select input ~high:(8 - 1) ~low:0)
 
-let frame = 
-        of_string "0" @: payload
+let frame input= 
+        of_string "0" @: input
 
-let buffer = 
+let buffer input= 
   reg_fb
   (spec)
 (*  ~reset_to: (to_bits payload) *)
@@ -69,10 +60,10 @@ let buffer =
   ~width:9
   ~initialize_to:(Bits.zero 9)
   ~f:(fun d -> mux2 frame_flag
-                 frame
+                 input
                  ((lsbs d) @: (of_string "1") ))
 
-let current_bit = msb buffer
+let current_bit = text |> text_buffer |> payload |> frame |> buffer |> msb
 
 let tx = Hardcaml.Signal.output "UART_tx" (current_bit)
 
